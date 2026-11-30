@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T12:36:42.715298+00:00",
+  "updated_at": "2026-11-30T13:37:39.928784+00:00",
   "version": "store-network-hu-v2.0-non-lidl-osm",
   "scope": "Hungarian FMCG store network from OSM + optional overrides",
   "method_note": "Ez a verzió Lidl nélkül építi a bolthálózatot. ALDI, SPAR, Tesco, Auchan és Penny OSM/Overpass alapján frissül. Ha egy láncra 0 találat jön, a script megtartja a korábbi store-network-hu.json adott láncra vonatkozó adatait. Lidl külön, saját üzletlista alapján kerül majd be.",
@@ -12612,8 +12612,8 @@
       "area": "Eger",
       "region": "Észak-Magyarország",
       "address": "3300 Eger, Barkóczy utca 4",
-      "lat": 47.901103,
-      "lon": 20.370751,
+      "lat": 47.90105,
+      "lon": 20.370743,
       "source": "openstreetmap_overpass",
       "osm_type": "node",
       "osm_id": 14393848260,
@@ -13127,27 +13127,6 @@
         "Spar",
         "SPAR Gödöllő",
         "2100 Gödöllő, Kossuth Lajos utca 46-48"
-      ]
-    },
-    {
-      "store_id": "spar_hajduboszormeny_spar_345575787",
-      "company": "SPAR",
-      "name": "Spar",
-      "city": "Hajdúböszörmény",
-      "area": "Hajdúböszörmény",
-      "region": "Észak-Alföld",
-      "address": "4220 Hajdúböszörmény",
-      "lat": 47.662374,
-      "lon": 21.515545,
-      "source": "openstreetmap_overpass",
-      "osm_type": "way",
-      "osm_id": 345575787,
-      "brand": "Spar",
-      "operator": "",
-      "keywords": [
-        "Spar",
-        "SPAR Hajdúböszörmény",
-        "4220 Hajdúböszörmény"
       ]
     },
     {
@@ -19703,6 +19682,27 @@
       ]
     },
     {
+      "store_id": "spar_na_spar_1586574176",
+      "company": "SPAR",
+      "name": "Spar",
+      "city": "n.a.",
+      "area": "n.a.",
+      "region": "n.a.",
+      "address": "n.a.",
+      "lat": 47.668296,
+      "lon": 21.511887,
+      "source": "openstreetmap_overpass",
+      "osm_type": "way",
+      "osm_id": 1586574176,
+      "brand": "Spar",
+      "operator": "",
+      "keywords": [
+        "Spar",
+        "SPAR n.a.",
+        "n.a."
+      ]
+    },
+    {
       "store_id": "spar_na_spar_express_1824657103",
       "company": "SPAR",
       "name": "Spar Express",
@@ -20249,27 +20249,6 @@
       ]
     },
     {
-      "store_id": "spar_na_spar_express_12488645022",
-      "company": "SPAR",
-      "name": "Spar Express",
-      "city": "n.a.",
-      "area": "n.a.",
-      "region": "n.a.",
-      "address": "n.a.",
-      "lat": 47.535049,
-      "lon": 19.180514,
-      "source": "openstreetmap_overpass",
-      "osm_type": "node",
-      "osm_id": 12488645022,
-      "brand": "Spar",
-      "operator": "",
-      "keywords": [
-        "Spar Express",
-        "SPAR n.a.",
-        "n.a."
-      ]
-    },
-    {
       "store_id": "spar_na_spar_express_12960759422",
       "company": "SPAR",
       "name": "Spar Express",
@@ -20648,9 +20627,9 @@
       ]
     },
     {
-      "store_id": "tesco_balassagyarmat_tesco_9769333",
+      "store_id": "tesco_balassagyarmat_tesco_extra_9769333",
       "company": "Tesco",
-      "name": "Tesco",
+      "name": "Tesco Extra",
       "city": "Balassagyarmat",
       "area": "Balassagyarmat",
       "region": "Észak-Magyarország",
@@ -20663,9 +20642,30 @@
       "brand": "Tesco",
       "operator": "TESCO-GLOBAL Áruházak Zrt.",
       "keywords": [
-        "Tesco",
+        "Tesco Extra",
         "Tesco Balassagyarmat",
         "2660 Balassagyarmat, Mikszáth Kálmán út 56"
+      ]
+    },
+    {
+      "store_id": "tesco_balatonalmadi_tesco_expressz_5549753139",
+      "company": "Tesco",
+      "name": "Tesco Expressz",
+      "city": "Balatonalmádi",
+      "area": "Balatonalmádi",
+      "region": "Közép-Dunántúl",
+      "address": "8220 Balatonalmádi, Balatonfűzfői út 55",
+      "lat": 47.037484,
+      "lon": 18.020555,
+      "source": "openstreetmap_overpass",
+      "osm_type": "node",
+      "osm_id": 5549753139,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco Expressz",
+        "Tesco Balatonalmádi",
+        "8220 Balatonalmádi, Balatonfűzfői út 55"
       ]
     },
     {
@@ -20690,9 +20690,9 @@
       ]
     },
     {
-      "store_id": "tesco_balatonfoldvar_tesco_1243306114",
+      "store_id": "tesco_balatonfoldvar_tesco_expressz_1243306114",
       "company": "Tesco",
-      "name": "Tesco",
+      "name": "Tesco Expressz",
       "city": "Balatonföldvár",
       "area": "Balatonföldvár",
       "region": "n.a.",
@@ -20705,7 +20705,7 @@
       "brand": "Tesco",
       "operator": "TESCO-GLOBAL Áruházak Zrt.",
       "keywords": [
-        "Tesco",
+        "Tesco Expressz",
         "Tesco Balatonföldvár",
         "8623 Balatonföldvár, Budapesti út 1"
       ]
@@ -20813,27 +20813,6 @@
         "Tesco Extra",
         "Tesco Budakeszi",
         "2092 Budakeszi, Bianka utca 1"
-      ]
-    },
-    {
-      "store_id": "tesco_budapest_tesco_2420796265",
-      "company": "Tesco",
-      "name": "Tesco",
-      "city": "Budapest",
-      "area": "Budapest",
-      "region": "Közép-Magyarország",
-      "address": "1036 Budapest, Kolosy tér 4",
-      "lat": 47.528045,
-      "lon": 19.038034,
-      "source": "openstreetmap_overpass",
-      "osm_type": "node",
-      "osm_id": 2420796265,
-      "brand": "Tesco",
-      "operator": "TESCO-GLOBAL Áruházak Zrt.",
-      "keywords": [
-        "Tesco",
-        "Tesco Budapest",
-        "1036 Budapest, Kolosy tér 4"
       ]
     },
     {
@@ -20984,6 +20963,27 @@
       ]
     },
     {
+      "store_id": "tesco_budapest_tesco_expressz_1326909818",
+      "company": "Tesco",
+      "name": "Tesco Expressz",
+      "city": "Budapest",
+      "area": "Budapest",
+      "region": "Közép-Magyarország",
+      "address": "1137 Budapest, Pozsonyi út 25",
+      "lat": 47.516,
+      "lon": 19.05028,
+      "source": "openstreetmap_overpass",
+      "osm_type": "node",
+      "osm_id": 1326909818,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco Expressz",
+        "Tesco Budapest",
+        "1137 Budapest, Pozsonyi út 25"
+      ]
+    },
+    {
       "store_id": "tesco_budapest_tesco_expressz_1704395738",
       "company": "Tesco",
       "name": "Tesco Expressz",
@@ -21086,6 +21086,27 @@
         "Tesco Expressz",
         "Tesco Budapest",
         "1028 Budapest, Galóca utca 22"
+      ]
+    },
+    {
+      "store_id": "tesco_budapest_tesco_expressz_2420796265",
+      "company": "Tesco",
+      "name": "Tesco Expressz",
+      "city": "Budapest",
+      "area": "Budapest",
+      "region": "Közép-Magyarország",
+      "address": "1036 Budapest, Kolosy tér 4",
+      "lat": 47.528045,
+      "lon": 19.038034,
+      "source": "openstreetmap_overpass",
+      "osm_type": "node",
+      "osm_id": 2420796265,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco Expressz",
+        "Tesco Budapest",
+        "1036 Budapest, Kolosy tér 4"
       ]
     },
     {
@@ -21284,7 +21305,7 @@
       "city": "Budapest",
       "area": "Budapest",
       "region": "Közép-Magyarország",
-      "address": "1044 Budapest, Erdősor út 5",
+      "address": "1046 Budapest, Erdősor út 5",
       "lat": 47.580053,
       "lon": 19.099042,
       "source": "openstreetmap_overpass",
@@ -21295,7 +21316,7 @@
       "keywords": [
         "Tesco Expressz",
         "Tesco Budapest",
-        "1044 Budapest, Erdősor út 5"
+        "1046 Budapest, Erdősor út 5"
       ]
     },
     {
@@ -21569,6 +21590,27 @@
         "Tesco Extra",
         "Tesco Budapest",
         "1202 Budapest, Mártírok útja 281"
+      ]
+    },
+    {
+      "store_id": "tesco_budapest_tesco_extra_190864591",
+      "company": "Tesco",
+      "name": "Tesco Extra",
+      "city": "Budapest",
+      "area": "Budapest",
+      "region": "Közép-Magyarország",
+      "address": "1037 Budapest, Bécsi út 258",
+      "lat": 47.562904,
+      "lon": 19.021566,
+      "source": "openstreetmap_overpass",
+      "osm_type": "way",
+      "osm_id": 190864591,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco Extra",
+        "Tesco Budapest",
+        "1037 Budapest, Bécsi út 258"
       ]
     },
     {
@@ -21929,6 +21971,27 @@
       ]
     },
     {
+      "store_id": "tesco_dunakeszi_tesco_305263988",
+      "company": "Tesco",
+      "name": "Tesco",
+      "city": "Dunakeszi",
+      "area": "Dunakeszi",
+      "region": "Közép-Magyarország",
+      "address": "2120 Dunakeszi, Fő út 190",
+      "lat": 47.656047,
+      "lon": 19.1299,
+      "source": "openstreetmap_overpass",
+      "osm_type": "way",
+      "osm_id": 305263988,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco",
+        "Tesco Dunakeszi",
+        "2120 Dunakeszi, Fő út 190"
+      ]
+    },
+    {
       "store_id": "tesco_dunakeszi_tesco_extra_161543325",
       "company": "Tesco",
       "name": "Tesco Extra",
@@ -21947,27 +22010,6 @@
         "Tesco Extra",
         "Tesco Dunakeszi",
         "2120 Dunakeszi, Fóti út 120"
-      ]
-    },
-    {
-      "store_id": "tesco_dunakeszi_tesco_extra_305263988",
-      "company": "Tesco",
-      "name": "Tesco Extra",
-      "city": "Dunakeszi",
-      "area": "Dunakeszi",
-      "region": "Közép-Magyarország",
-      "address": "2120 Dunakeszi, Fő út 190",
-      "lat": 47.656053,
-      "lon": 19.129865,
-      "source": "openstreetmap_overpass",
-      "osm_type": "way",
-      "osm_id": 305263988,
-      "brand": "Tesco",
-      "operator": "TESCO-GLOBAL Áruházak Zrt.",
-      "keywords": [
-        "Tesco Extra",
-        "Tesco Dunakeszi",
-        "2120 Dunakeszi, Fő út 190"
       ]
     },
     {
@@ -22538,27 +22580,6 @@
       ]
     },
     {
-      "store_id": "tesco_kecskemet_tesco_180176086",
-      "company": "Tesco",
-      "name": "Tesco",
-      "city": "Kecskemét",
-      "area": "Kecskemét",
-      "region": "Dél-Alföld",
-      "address": "6000 Kecskemét, 1",
-      "lat": 46.933054,
-      "lon": 19.666052,
-      "source": "openstreetmap_overpass",
-      "osm_type": "way",
-      "osm_id": 180176086,
-      "brand": "Tesco",
-      "operator": "TESCO-GLOBAL Áruházak Zrt.",
-      "keywords": [
-        "Tesco",
-        "Tesco Kecskemét",
-        "6000 Kecskemét, 1"
-      ]
-    },
-    {
       "store_id": "tesco_kecskemet_tesco_extra_1303961374",
       "company": "Tesco",
       "name": "Tesco Extra",
@@ -22577,6 +22598,27 @@
         "Tesco Extra",
         "Tesco Kecskemét",
         "6000 Kecskemét, Izsáki út 12/B"
+      ]
+    },
+    {
+      "store_id": "tesco_kecskemet_tesco_extra_180176086",
+      "company": "Tesco",
+      "name": "Tesco Extra",
+      "city": "Kecskemét",
+      "area": "Kecskemét",
+      "region": "Dél-Alföld",
+      "address": "6000 Kecskemét, 1",
+      "lat": 46.933054,
+      "lon": 19.666052,
+      "source": "openstreetmap_overpass",
+      "osm_type": "way",
+      "osm_id": 180176086,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco Extra",
+        "Tesco Kecskemét",
+        "6000 Kecskemét, 1"
       ]
     },
     {
@@ -22853,9 +22895,9 @@
       ]
     },
     {
-      "store_id": "tesco_marcali_tesco_270082696",
+      "store_id": "tesco_marcali_tesco_extra_270082696",
       "company": "Tesco",
-      "name": "Tesco",
+      "name": "Tesco Extra",
       "city": "Marcali",
       "area": "Marcali",
       "region": "n.a.",
@@ -22868,7 +22910,7 @@
       "brand": "Tesco",
       "operator": "TESCO-GLOBAL Áruházak Zrt.",
       "keywords": [
-        "Tesco",
+        "Tesco Extra",
         "Tesco Marcali",
         "8700 Marcali, Noszlopy Gáspár utca 177"
       ]
@@ -23042,9 +23084,9 @@
       ]
     },
     {
-      "store_id": "tesco_monor_tesco_1492382764",
+      "store_id": "tesco_monor_tesco_extra_1492382764",
       "company": "Tesco",
-      "name": "Tesco",
+      "name": "Tesco Extra",
       "city": "Monor",
       "area": "Monor",
       "region": "Közép-Magyarország",
@@ -23057,7 +23099,7 @@
       "brand": "Tesco",
       "operator": "TESCO-GLOBAL Áruházak Zrt.",
       "keywords": [
-        "Tesco",
+        "Tesco Extra",
         "Tesco Monor",
         "2200 Monor, 4. számú főközlekedési út"
       ]
@@ -23714,27 +23756,6 @@
       ]
     },
     {
-      "store_id": "tesco_szeged_tesco_2433857106",
-      "company": "Tesco",
-      "name": "Tesco",
-      "city": "Szeged",
-      "area": "Szeged",
-      "region": "Dél-Alföld",
-      "address": "6722 Szeged, Tisza Lajos körút 41",
-      "lat": 46.256064,
-      "lon": 20.147348,
-      "source": "openstreetmap_overpass",
-      "osm_type": "node",
-      "osm_id": 2433857106,
-      "brand": "Tesco",
-      "operator": "TESCO-GLOBAL Áruházak Zrt.",
-      "keywords": [
-        "Tesco",
-        "Tesco Szeged",
-        "6722 Szeged, Tisza Lajos körút 41"
-      ]
-    },
-    {
       "store_id": "tesco_szeged_tesco_153586778",
       "company": "Tesco",
       "name": "Tesco",
@@ -23753,6 +23774,27 @@
         "Tesco",
         "Tesco Szeged",
         "6723 Szeged, Makkosházi körút 4"
+      ]
+    },
+    {
+      "store_id": "tesco_szeged_tesco_expressz_2433857106",
+      "company": "Tesco",
+      "name": "Tesco Expressz",
+      "city": "Szeged",
+      "area": "Szeged",
+      "region": "Dél-Alföld",
+      "address": "6722 Szeged, Tisza Lajos körút 41",
+      "lat": 46.256064,
+      "lon": 20.147348,
+      "source": "openstreetmap_overpass",
+      "osm_type": "node",
+      "osm_id": 2433857106,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco Expressz",
+        "Tesco Szeged",
+        "6722 Szeged, Tisza Lajos körút 41"
       ]
     },
     {
@@ -23846,7 +23888,7 @@
       "city": "Szentes",
       "area": "Szentes",
       "region": "n.a.",
-      "address": "6600 Szentes, Alsórét 258",
+      "address": "6600 Szentes, Csongrádi út 65",
       "lat": 46.665453,
       "lon": 20.234461,
       "source": "openstreetmap_overpass",
@@ -23857,7 +23899,7 @@
       "keywords": [
         "Tesco Extra",
         "Tesco Szentes",
-        "6600 Szentes, Alsórét 258"
+        "6600 Szentes, Csongrádi út 65"
       ]
     },
     {
@@ -24161,7 +24203,7 @@
       "city": "Sümeg",
       "area": "Sümeg",
       "region": "n.a.",
-      "address": "8330 Sümeg, Baglyasszél utca 2",
+      "address": "8330 Sümeg, Baglyas tér 2",
       "lat": 46.985022,
       "lon": 17.285454,
       "source": "openstreetmap_overpass",
@@ -24172,7 +24214,7 @@
       "keywords": [
         "Tesco",
         "Tesco Sümeg",
-        "8330 Sümeg, Baglyasszél utca 2"
+        "8330 Sümeg, Baglyas tér 2"
       ]
     },
     {
@@ -24194,6 +24236,27 @@
         "Tesco",
         "Tesco Tahitótfalu",
         "2022 Tahitótfalu, Szentendrei út 5-15"
+      ]
+    },
+    {
+      "store_id": "tesco_tapolca_tesco_extra_10320676",
+      "company": "Tesco",
+      "name": "Tesco Extra",
+      "city": "Tapolca",
+      "area": "Tapolca",
+      "region": "n.a.",
+      "address": "8300 Tapolca, Veszprémi út 5",
+      "lat": 46.880605,
+      "lon": 17.45664,
+      "source": "openstreetmap_overpass",
+      "osm_type": "relation",
+      "osm_id": 10320676,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco Extra",
+        "Tesco Tapolca",
+        "8300 Tapolca, Veszprémi út 5"
       ]
     },
     {
@@ -24281,9 +24344,9 @@
       ]
     },
     {
-      "store_id": "tesco_tokol_tesco_20291144",
+      "store_id": "tesco_tokol_tesco_extra_20291144",
       "company": "Tesco",
-      "name": "Tesco",
+      "name": "Tesco Extra",
       "city": "Tököl",
       "area": "Tököl",
       "region": "n.a.",
@@ -24296,7 +24359,7 @@
       "brand": "Tesco",
       "operator": "TESCO-GLOBAL Áruházak Zrt.",
       "keywords": [
-        "Tesco",
+        "Tesco Extra",
         "Tesco Tököl",
         "2316 Tököl, Hermina út 1-3"
       ]
@@ -24362,6 +24425,27 @@
         "Tesco Extra",
         "Tesco Vecsés",
         "2220 Vecsés, Fő út 246-248"
+      ]
+    },
+    {
+      "store_id": "tesco_velence_tesco_expressz_16035491",
+      "company": "Tesco",
+      "name": "Tesco Expressz",
+      "city": "Velence",
+      "area": "Velence",
+      "region": "n.a.",
+      "address": "2481 Velence, Karnevál körút 7",
+      "lat": 47.245992,
+      "lon": 18.636908,
+      "source": "openstreetmap_overpass",
+      "osm_type": "relation",
+      "osm_id": 16035491,
+      "brand": "Tesco",
+      "operator": "TESCO-GLOBAL Áruházak Zrt.",
+      "keywords": [
+        "Tesco Expressz",
+        "Tesco Velence",
+        "2481 Velence, Karnevál körút 7"
       ]
     },
     {
