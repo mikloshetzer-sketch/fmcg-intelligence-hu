@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30T08:49:34.637300+00:00",
+  "updated_at": "2026-12-01T02:52:20.902453+00:00",
   "version": "social-signal-layer-v1.4-quality-topic-sentiment",
   "scope": "Hungarian FMCG retail chains",
   "method_note": "Ez social signal réteg, nem teljes social analytics. A mutató friss, nyílt forrású említésekből készül, company-profiles.json alapú magyar piaci relevancia-szűréssel. A V1.4 verzió csak dashboard és background relevanciájú elemeket számol az indexbe.",
   "intelligence_summary": {
-    "updated_at": "2026-11-30T08:49:34.637300+00:00",
+    "updated_at": "2026-12-01T02:52:20.902453+00:00",
     "leader_social": "Penny",
     "leader_social_index": 29,
     "dominant_social_topic": "árak és akciók",
@@ -13,53 +13,78 @@
   "items": [
     {
       "company": "Lidl",
-      "social_mentions": 2,
-      "raw_social_mentions": 2,
-      "dashboard_mentions": 0,
+      "social_mentions": 3,
+      "raw_social_mentions": 3,
+      "dashboard_mentions": 1,
       "background_mentions": 2,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 1.0,
-      "hu_relevant_mentions": 0,
+      "weighted_social_mentions": 2.0,
+      "hu_relevant_mentions": 1,
       "social_index": 16,
       "social_sources": {
         "reddit": 0,
         "youtube": 0,
-        "mastodon": 2
+        "mastodon": 3
       },
       "raw_social_sources": {
         "reddit": 0,
         "youtube": 0,
-        "mastodon": 2
+        "mastodon": 3
       },
       "dominant_social_topic": "digitalizáció és önkiszolgálás",
       "top_social_topics": [
         {
           "topic": "digitalizáció és önkiszolgálás",
-          "score": 1.0
+          "score": 2.0
         },
         {
           "topic": "munkaerő és foglalkoztatás",
-          "score": 0.5
+          "score": 1.5
+        },
+        {
+          "topic": "ellátási lánc és logisztika",
+          "score": 1.0
         }
       ],
       "topic_sentiment": {
         "munkaerő és foglalkoztatás": {
           "positive": 0.0,
-          "neutral": 0.5,
+          "neutral": 1.5,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
         },
         "digitalizáció és önkiszolgálás": {
           "positive": 0.0,
-          "neutral": 0.5,
+          "neutral": 1.5,
+          "negative": 0.0,
+          "mixed": 0.0,
+          "dominant": "neutral"
+        },
+        "ellátási lánc és logisztika": {
+          "positive": 0.0,
+          "neutral": 1.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
         }
       },
       "social_sentiment": "positive",
-      "latest_items": [],
+      "latest_items": [
+        {
+          "id": "c5f17149e80a471d",
+          "source": "mastodon",
+          "company": "Lidl",
+          "title": "",
+          "summary": "Lidl macht das Elektroauto-Laden und Tanken im Dezember günstiger Für Autofahrer gibt es zum Jahresende gleich zwei interessante Aktionen. Während Elektroautofahrer mit Lidl-Plus-App im Dezember an Lidl-Schnellladesäulen günstiger laden können, erhalten Nutzer der Lidl-Plus-App einen Rabatt auf Benzin und Diesel bei Shell. Die Angebote haben allerdings unterschiedliche Laufzeiten und Bedingungen. Lidl: DC-Schnellladen für 27 Cent pro kWh Wie aus einem aktuellen Deal bei mydealz hervorgeht, reduz",
+          "url": "https://troet.cafe/@Verfassungklage/117706417195546897",
+          "published": "Mon, 30 Nov 2026 16:49:51 +0000",
+          "query": "#lidl",
+          "hu_relevance": 1.0,
+          "relevance_bucket": "dashboard",
+          "item_sentiment": "neutral"
+        }
+      ],
       "background_items": [
         {
           "id": "21a613a361f442a5",
@@ -89,7 +114,7 @@
         }
       ],
       "quality_summary": {
-        "dashboard_items": 0,
+        "dashboard_items": 1,
         "background_items": 2,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
