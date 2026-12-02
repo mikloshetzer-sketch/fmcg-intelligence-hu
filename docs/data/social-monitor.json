@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T02:52:20.902453+00:00",
+  "updated_at": "2026-12-02T03:18:08.624790+00:00",
   "version": "social-signal-layer-v1.4-quality-topic-sentiment",
   "scope": "Hungarian FMCG retail chains",
   "method_note": "Ez social signal réteg, nem teljes social analytics. A mutató friss, nyílt forrású említésekből készül, company-profiles.json alapú magyar piaci relevancia-szűréssel. A V1.4 verzió csak dashboard és background relevanciájú elemeket számol az indexbe.",
   "intelligence_summary": {
-    "updated_at": "2026-12-01T02:52:20.902453+00:00",
+    "updated_at": "2026-12-02T03:18:08.624790+00:00",
     "leader_social": "Penny",
     "leader_social_index": 29,
     "dominant_social_topic": "árak és akciók",
@@ -13,23 +13,23 @@
   "items": [
     {
       "company": "Lidl",
-      "social_mentions": 3,
-      "raw_social_mentions": 3,
+      "social_mentions": 2,
+      "raw_social_mentions": 2,
       "dashboard_mentions": 1,
-      "background_mentions": 2,
+      "background_mentions": 1,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 2.0,
+      "weighted_social_mentions": 1.5,
       "hu_relevant_mentions": 1,
       "social_index": 16,
       "social_sources": {
         "reddit": 0,
         "youtube": 0,
-        "mastodon": 3
+        "mastodon": 2
       },
       "raw_social_sources": {
         "reddit": 0,
         "youtube": 0,
-        "mastodon": 3
+        "mastodon": 2
       },
       "dominant_social_topic": "digitalizáció és önkiszolgálás",
       "top_social_topics": [
@@ -69,7 +69,7 @@
           "dominant": "neutral"
         }
       },
-      "social_sentiment": "positive",
+      "social_sentiment": "neutral",
       "latest_items": [
         {
           "id": "c5f17149e80a471d",
@@ -98,24 +98,11 @@
           "hu_relevance": 0.5,
           "relevance_bucket": "background",
           "item_sentiment": "neutral"
-        },
-        {
-          "id": "066fc9d9ab1685cf",
-          "source": "mastodon",
-          "company": "Lidl",
-          "title": "",
-          "summary": "Grrr, le (peu) de nombre de fois où je vais à # LIDL car j'ai vu un produit intéressant, voir bon, dans leur # Prospectus à dates, et quand t'arrive sur place, y'en a pas car: \"on l'a pas reçu\", ils l'ont pas encore mis en rayon, ils l'ont mis la veille y'en a plus, ou photo non contractuelle c'est tout autre chose. Aujourd'hui, 1 heure après l'ouverture, y'en a plus...Il devait y'en avoir 4 pour tout le # Magasin ...vu l'offre surement acheté par le même client. # Consumérisme # Marketing # Arn",
-          "url": "https://mastodon.roflcopter.fr/@lbr59/117682422967559675",
-          "published": "Thu, 26 Nov 2026 11:07:48 +0000",
-          "query": "#lidl",
-          "hu_relevance": 0.5,
-          "relevance_bucket": "background",
-          "item_sentiment": "positive"
         }
       ],
       "quality_summary": {
         "dashboard_items": 1,
-        "background_items": 2,
+        "background_items": 1,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
         "background_relevance_threshold": 0.5
@@ -490,35 +477,35 @@
     },
     {
       "company": "CBA",
-      "social_mentions": 6,
-      "raw_social_mentions": 6,
-      "dashboard_mentions": 6,
+      "social_mentions": 5,
+      "raw_social_mentions": 5,
+      "dashboard_mentions": 5,
       "background_mentions": 0,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 6.0,
-      "hu_relevant_mentions": 6,
+      "weighted_social_mentions": 5.0,
+      "hu_relevant_mentions": 5,
       "social_index": 29,
       "social_sources": {
         "reddit": 0,
-        "youtube": 6,
+        "youtube": 5,
         "mastodon": 0
       },
       "raw_social_sources": {
         "reddit": 0,
-        "youtube": 6,
+        "youtube": 5,
         "mastodon": 0
       },
       "dominant_social_topic": "árak és akciók",
       "top_social_topics": [
         {
           "topic": "árak és akciók",
-          "score": 6.0
+          "score": 4.0
         }
       ],
       "topic_sentiment": {
         "árak és akciók": {
           "positive": 0.0,
-          "neutral": 6.0,
+          "neutral": 4.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
@@ -553,19 +540,6 @@
           "item_sentiment": "neutral"
         },
         {
-          "id": "213fe190f1f19c0c",
-          "source": "youtube",
-          "company": "CBA",
-          "title": "CBA Príma akciós újság 11.05. - 11.30. - YouTube",
-          "summary": "CBA Príma akciós újság 11.05. - 11.30. YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVVzNpQjRVQkRIOWI2Y2F6ZmxQWkxJdzFsb3p0NzZudjlrcW1nYjZ4WXk2My1YVHg3QWcyLVMxbUpISDJneThQNVk0TjU0S1hNc0YtcXdR?oc=5",
-          "published": "Thu, 05 Nov 2026 17:32:39 GMT",
-          "query": "site:youtube.com \"CBA Príma\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
-          "hu_relevance": 1.0,
-          "relevance_bucket": "dashboard",
-          "item_sentiment": "neutral"
-        },
-        {
           "id": "20afc4fe8149a548",
           "source": "youtube",
           "company": "CBA",
@@ -592,13 +566,13 @@
           "item_sentiment": "neutral"
         },
         {
-          "id": "924455cbd5c79007",
+          "id": "f3e40189898bb101",
           "source": "youtube",
           "company": "CBA",
-          "title": "CBA Príma akciós újság 08.05. - 08.31. - YouTube",
-          "summary": "CBA Príma akciós újság 08.05. - 08.31. YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CSEpBUTh0MVduZ2tZbTdPX0o1cHhBRDB5SW9Qc2UzMi1HZFQ1QkpiekUyS3FvZzcyMllnZndBdlgwZFBwUjRCTC1wZWRMcjN6LUpDTUtR?oc=5",
-          "published": "Tue, 04 Aug 2026 12:14:51 GMT",
+          "title": "CBA Príma Aktuális óriásplakátok 09.05. - 09.30. - YouTube",
+          "summary": "CBA Príma Aktuális óriásplakátok 09.05. - 09.30. YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VX1hXdkhYaDRhdmo2SjZJbzV6R1daalFFTW1Vcmd0WWllb1FRaUNzR2ctN3hlUTJjVC1fRW1ydmdzVTRPb1pTZ2JkUTI4RWtzSVBSRE9R?oc=5",
+          "published": "Tue, 01 Sep 2026 12:39:57 GMT",
           "query": "site:youtube.com \"CBA Príma\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
           "hu_relevance": 1.0,
           "relevance_bucket": "dashboard",
@@ -607,7 +581,7 @@
       ],
       "background_items": [],
       "quality_summary": {
-        "dashboard_items": 6,
+        "dashboard_items": 5,
         "background_items": 0,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
