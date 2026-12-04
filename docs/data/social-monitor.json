@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T08:00:03.951575+00:00",
+  "updated_at": "2026-12-04T08:05:19.445101+00:00",
   "version": "social-signal-layer-v1.4-quality-topic-sentiment",
   "scope": "Hungarian FMCG retail chains",
   "method_note": "Ez social signal réteg, nem teljes social analytics. A mutató friss, nyílt forrású említésekből készül, company-profiles.json alapú magyar piaci relevancia-szűréssel. A V1.4 verzió csak dashboard és background relevanciájú elemeket számol az indexbe.",
   "intelligence_summary": {
-    "updated_at": "2026-12-03T08:00:03.951575+00:00",
+    "updated_at": "2026-12-04T08:05:19.445101+00:00",
     "leader_social": "Penny",
     "leader_social_index": 29,
     "dominant_social_topic": "árak és akciók",
@@ -13,33 +13,33 @@
   "items": [
     {
       "company": "Lidl",
-      "social_mentions": 2,
-      "raw_social_mentions": 2,
+      "social_mentions": 1,
+      "raw_social_mentions": 1,
       "dashboard_mentions": 1,
-      "background_mentions": 1,
+      "background_mentions": 0,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 1.5,
+      "weighted_social_mentions": 1.0,
       "hu_relevant_mentions": 1,
       "social_index": 16,
       "social_sources": {
         "reddit": 0,
         "youtube": 0,
-        "mastodon": 2
+        "mastodon": 1
       },
       "raw_social_sources": {
         "reddit": 0,
         "youtube": 0,
-        "mastodon": 2
+        "mastodon": 1
       },
-      "dominant_social_topic": "digitalizáció és önkiszolgálás",
+      "dominant_social_topic": "munkaerő és foglalkoztatás",
       "top_social_topics": [
         {
-          "topic": "digitalizáció és önkiszolgálás",
-          "score": 2.0
+          "topic": "munkaerő és foglalkoztatás",
+          "score": 1.0
         },
         {
-          "topic": "munkaerő és foglalkoztatás",
-          "score": 1.5
+          "topic": "digitalizáció és önkiszolgálás",
+          "score": 1.0
         },
         {
           "topic": "ellátási lánc és logisztika",
@@ -49,14 +49,14 @@
       "topic_sentiment": {
         "munkaerő és foglalkoztatás": {
           "positive": 0.0,
-          "neutral": 1.5,
+          "neutral": 1.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
         },
         "digitalizáció és önkiszolgálás": {
           "positive": 0.0,
-          "neutral": 1.5,
+          "neutral": 1.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
@@ -85,24 +85,10 @@
           "item_sentiment": "neutral"
         }
       ],
-      "background_items": [
-        {
-          "id": "21a613a361f442a5",
-          "source": "mastodon",
-          "company": "Lidl",
-          "title": "",
-          "summary": "Flexibele Studenten Bijbaan | Promotor | Lidl Scan&Go – €17,5 Per Uur – Deeltijd – Geen Ervaring Bekijk hier de vacature: https:// vacatures-in-enschede.nl/vacat ure/flexibele-studenten-bijbaan-promotor-lidl-scan175-per-uur-deeltijd-geen-ervaring/ # vacature # enschede # lidl",
-          "url": "https://vacatureforum.nl/@enschede/117690679308046876",
-          "published": "Fri, 27 Nov 2026 22:07:30 +0000",
-          "query": "#lidl",
-          "hu_relevance": 0.5,
-          "relevance_bucket": "background",
-          "item_sentiment": "neutral"
-        }
-      ],
+      "background_items": [],
       "quality_summary": {
         "dashboard_items": 1,
-        "background_items": 1,
+        "background_items": 0,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
         "background_relevance_threshold": 0.5
@@ -112,32 +98,59 @@
     },
     {
       "company": "SPAR",
-      "social_mentions": 0,
-      "raw_social_mentions": 0,
-      "dashboard_mentions": 0,
+      "social_mentions": 1,
+      "raw_social_mentions": 1,
+      "dashboard_mentions": 1,
       "background_mentions": 0,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 0,
-      "hu_relevant_mentions": 0,
-      "social_index": 0,
+      "weighted_social_mentions": 1.0,
+      "hu_relevant_mentions": 1,
+      "social_index": 16,
       "social_sources": {
         "reddit": 0,
-        "youtube": 0,
+        "youtube": 1,
         "mastodon": 0
       },
       "raw_social_sources": {
         "reddit": 0,
-        "youtube": 0,
+        "youtube": 1,
         "mastodon": 0
       },
-      "dominant_social_topic": "általános vállalati említés",
-      "top_social_topics": [],
-      "topic_sentiment": {},
+      "dominant_social_topic": "árak és akciók",
+      "top_social_topics": [
+        {
+          "topic": "árak és akciók",
+          "score": 1.0
+        }
+      ],
+      "topic_sentiment": {
+        "árak és akciók": {
+          "positive": 0.0,
+          "neutral": 1.0,
+          "negative": 0.0,
+          "mixed": 0.0,
+          "dominant": "neutral"
+        }
+      },
       "social_sentiment": "neutral",
-      "latest_items": [],
+      "latest_items": [
+        {
+          "id": "910d3345b099a965",
+          "source": "youtube",
+          "company": "SPAR",
+          "title": "Spar akciós újság - 2026.11.05 - 2026.11.11 - YouTube",
+          "summary": "Spar akciós újság - 2026.11.05 - 2026.11.11 YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tNUw1bXZxSWM0angxSk9zV2lxWjduZzFJUU1xM1hiWDhjdmpqTU44QUJHWGVlekxWd3M1RzBYNE80WGJCcTlhbGhWU240NXpTZE5GaGZB?oc=5",
+          "published": "Fri, 30 Oct 2026 12:56:47 GMT",
+          "query": "site:youtube.com \"SPAR Magyarország\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
+          "hu_relevance": 1.0,
+          "relevance_bucket": "dashboard",
+          "item_sentiment": "neutral"
+        }
+      ],
       "background_items": [],
       "quality_summary": {
-        "dashboard_items": 0,
+        "dashboard_items": 1,
         "background_items": 0,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
@@ -450,35 +463,35 @@
     },
     {
       "company": "CBA",
-      "social_mentions": 5,
-      "raw_social_mentions": 5,
-      "dashboard_mentions": 5,
+      "social_mentions": 4,
+      "raw_social_mentions": 4,
+      "dashboard_mentions": 4,
       "background_mentions": 0,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 5.0,
-      "hu_relevant_mentions": 5,
+      "weighted_social_mentions": 4.0,
+      "hu_relevant_mentions": 4,
       "social_index": 29,
       "social_sources": {
         "reddit": 0,
-        "youtube": 5,
+        "youtube": 4,
         "mastodon": 0
       },
       "raw_social_sources": {
         "reddit": 0,
-        "youtube": 5,
+        "youtube": 4,
         "mastodon": 0
       },
       "dominant_social_topic": "árak és akciók",
       "top_social_topics": [
         {
           "topic": "árak és akciók",
-          "score": 5.0
+          "score": 4.0
         }
       ],
       "topic_sentiment": {
         "árak és akciók": {
           "positive": 0.0,
-          "neutral": 5.0,
+          "neutral": 4.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
@@ -494,7 +507,7 @@
           "summary": "CBA Príma akciós újság 11.19. - 11.25. YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zakpTWExrWTNMMkRjY2lrb3RJY09obm8yX3AxSElYY1Bod3Z3allSOHoxWHFhclZqZV9qOTRHRmJ3aTgwS05OOUlwaFJtXzZ3cGQtbWVB?oc=5",
           "published": "Mon, 16 Nov 2026 19:21:30 GMT",
-          "query": "site:youtube.com \"CBA Prima\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
+          "query": "site:youtube.com \"CBA Príma\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
           "hu_relevance": 1.0,
           "relevance_bucket": "dashboard",
           "item_sentiment": "neutral"
@@ -507,7 +520,7 @@
           "summary": "CBA Príma akciós újság 11.12. - 11.18. YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJVmdKUUd0VUxVWnZObWhEWFRMRUx3MkFqS0pjanBnOGpvU2YzX3lqZ1JNcFFySVdqTEpxZy16RVZabk45OVJrVlBTcEM1WnhPc0FNLUZR?oc=5",
           "published": "Mon, 09 Nov 2026 13:57:42 GMT",
-          "query": "site:youtube.com \"CBA Prima\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
+          "query": "site:youtube.com \"CBA Príma\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
           "hu_relevance": 1.0,
           "relevance_bucket": "dashboard",
           "item_sentiment": "neutral"
@@ -520,7 +533,7 @@
           "summary": "CBA Príma akciós újság 10.08. - 10.14. YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFX2E4aGRTbzhTVkswTXUybzFXUnFkN2p3OHQwM3VQclJheU5KYjRzc2VXYnI5elczcDllVi04Zl94QXY2dlBXbThjTXpHalQ4d2Zia29n?oc=5",
           "published": "Mon, 05 Oct 2026 18:16:23 GMT",
-          "query": "site:youtube.com \"CBA Prima\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
+          "query": "site:youtube.com \"CBA Príma\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
           "hu_relevance": 1.0,
           "relevance_bucket": "dashboard",
           "item_sentiment": "neutral"
@@ -533,20 +546,7 @@
           "summary": "CBA Príma akciós újság 09.17. - 09.23. YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EVEN5ejFqT3N5RUhLMG1KUDFibXVFZGw3NE1BMTJuelY0YXdabl94T3U2a25idjRyanVsSWdUYmRvaUp5UWprZkEzdy1WUGtpSWhITXRn?oc=5",
           "published": "Mon, 14 Sep 2026 15:03:33 GMT",
-          "query": "site:youtube.com \"CBA Prima\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
-          "hu_relevance": 1.0,
-          "relevance_bucket": "dashboard",
-          "item_sentiment": "neutral"
-        },
-        {
-          "id": "924455cbd5c79007",
-          "source": "youtube",
-          "company": "CBA",
-          "title": "CBA Príma akciós újság 08.05. - 08.31. - YouTube",
-          "summary": "CBA Príma akciós újság 08.05. - 08.31. YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CSEpBUTh0MVduZ2tZbTdPX0o1cHhBRDB5SW9Qc2UzMi1HZFQ1QkpiekUyS3FvZzcyMllnZndBdlgwZFBwUjRCTC1wZWRMcjN6LUpDTUtR?oc=5",
-          "published": "Tue, 04 Aug 2026 12:14:51 GMT",
-          "query": "site:youtube.com \"CBA Prima\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
+          "query": "site:youtube.com \"CBA Príma\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
           "hu_relevance": 1.0,
           "relevance_bucket": "dashboard",
           "item_sentiment": "neutral"
@@ -554,7 +554,7 @@
       ],
       "background_items": [],
       "quality_summary": {
-        "dashboard_items": 5,
+        "dashboard_items": 4,
         "background_items": 0,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
