@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:14:07Z",
+  "updated_at": "2026-12-04T04:51:51Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "basket_size": 25,
@@ -549,24 +549,14 @@
       "category": "Húsáru",
       "expected_unit": "kg",
       "prices": {
-        "Lidl": 1332.67,
         "Penny": 1398.0,
         "Auchan": 1554.0,
         "Tesco": 1748.75,
         "ALDI": 1598.0,
-        "SPAR": 1954.44
+        "SPAR": 1954.44,
+        "Lidl": 1732.67
       },
       "selected_products": {
-        "Lidl": {
-          "source_product_id": "lidl-0201483",
-          "source_product_name": "Metzgerfrisch Friss sertés darálthús 30%  zsírtartalommal, 1500g",
-          "amount": 1999.0,
-          "unit_amount": 1332.67,
-          "unit": "kg",
-          "unit_title": "csomag",
-          "packaging": "1.5",
-          "price_type": "NORMAL"
-        },
         "Penny": {
           "source_product_id": "penny-144",
           "source_product_name": "Kedvenc Hentese sertés darálthús 30% zsírtar",
@@ -615,6 +605,16 @@
           "unit": "kg",
           "unit_title": "csomag",
           "packaging": "0.9",
+          "price_type": "NORMAL"
+        },
+        "Lidl": {
+          "source_product_id": "lidl-0201483",
+          "source_product_name": "Metzgerfrisch Friss sertés darálthús 30%  zsírtartalommal, 1500g",
+          "amount": 2599.0,
+          "unit_amount": 1732.67,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1.5",
           "price_type": "NORMAL"
         }
       },
@@ -780,14 +780,24 @@
       "category": "Gyümölcs",
       "expected_unit": "kg",
       "prices": {
+        "SPAR": 299.0,
         "ALDI": 319.0,
         "Lidl": 319.0,
         "Tesco": 357.0,
         "Auchan": 405.0,
-        "Penny": 499.0,
-        "SPAR": 673.0
+        "Penny": 499.0
       },
       "selected_products": {
+        "SPAR": {
+          "source_product_id": "spar-54774001",
+          "source_product_name": "Alma idared kg",
+          "amount": 299.0,
+          "unit_amount": 299.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "ALDI": {
           "source_product_id": "aldi-484058",
           "source_product_name": "Alma piros lédig",
@@ -833,16 +843,6 @@
           "source_product_name": "Idared alma lédig kg",
           "amount": 499.0,
           "unit_amount": 499.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "SPAR": {
-          "source_product_id": "8585015406587",
-          "source_product_name": "Alma granny smith kg",
-          "amount": 673.0,
-          "unit_amount": 673.0,
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
@@ -935,9 +935,9 @@
       "expected_unit": "kg",
       "prices": {
         "Penny": 1198.0,
+        "SPAR": 899.0,
         "Auchan": 798.0,
         "Tesco": 899.0,
-        "SPAR": 899.0,
         "ALDI": 899.0,
         "Lidl": 899.0
       },
@@ -950,6 +950,16 @@
           "unit": "kg",
           "unit_title": "csomag",
           "packaging": "0.5",
+          "price_type": "NORMAL"
+        },
+        "SPAR": {
+          "source_product_id": "67302000",
+          "source_product_name": "Citrom lédig",
+          "amount": 899.0,
+          "unit_amount": 899.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
           "price_type": "NORMAL"
         },
         "Auchan": {
@@ -965,16 +975,6 @@
         "Tesco": {
           "source_product_id": "2850160000000",
           "source_product_name": "Citrom lédig    ",
-          "amount": 899.0,
-          "unit_amount": 899.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "SPAR": {
-          "source_product_id": "67302000",
-          "source_product_name": "Citrom lédig",
           "amount": 899.0,
           "unit_amount": 899.0,
           "unit": "kg",
