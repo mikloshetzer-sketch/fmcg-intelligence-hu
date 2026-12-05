@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T08:12:56.188809+00:00",
+  "updated_at": "2026-12-05T20:46:44.662599+00:00",
   "version": "social-signal-layer-v1.4-quality-topic-sentiment",
   "scope": "Hungarian FMCG retail chains",
   "method_note": "Ez social signal réteg, nem teljes social analytics. A mutató friss, nyílt forrású említésekből készül, company-profiles.json alapú magyar piaci relevancia-szűréssel. A V1.4 verzió csak dashboard és background relevanciájú elemeket számol az indexbe.",
   "intelligence_summary": {
-    "updated_at": "2026-12-05T08:12:56.188809+00:00",
+    "updated_at": "2026-12-05T20:46:44.662599+00:00",
     "leader_social": "Penny",
     "leader_social_index": 29,
     "dominant_social_topic": "árak és akciók",
@@ -13,81 +13,32 @@
   "items": [
     {
       "company": "Lidl",
-      "social_mentions": 1,
-      "raw_social_mentions": 1,
-      "dashboard_mentions": 1,
+      "social_mentions": 0,
+      "raw_social_mentions": 0,
+      "dashboard_mentions": 0,
       "background_mentions": 0,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 1.0,
-      "hu_relevant_mentions": 1,
-      "social_index": 16,
+      "weighted_social_mentions": 0,
+      "hu_relevant_mentions": 0,
+      "social_index": 0,
       "social_sources": {
         "reddit": 0,
         "youtube": 0,
-        "mastodon": 1
+        "mastodon": 0
       },
       "raw_social_sources": {
         "reddit": 0,
         "youtube": 0,
-        "mastodon": 1
+        "mastodon": 0
       },
-      "dominant_social_topic": "munkaerő és foglalkoztatás",
-      "top_social_topics": [
-        {
-          "topic": "munkaerő és foglalkoztatás",
-          "score": 1.0
-        },
-        {
-          "topic": "digitalizáció és önkiszolgálás",
-          "score": 1.0
-        },
-        {
-          "topic": "ellátási lánc és logisztika",
-          "score": 1.0
-        }
-      ],
-      "topic_sentiment": {
-        "munkaerő és foglalkoztatás": {
-          "positive": 0.0,
-          "neutral": 1.0,
-          "negative": 0.0,
-          "mixed": 0.0,
-          "dominant": "neutral"
-        },
-        "digitalizáció és önkiszolgálás": {
-          "positive": 0.0,
-          "neutral": 1.0,
-          "negative": 0.0,
-          "mixed": 0.0,
-          "dominant": "neutral"
-        },
-        "ellátási lánc és logisztika": {
-          "positive": 0.0,
-          "neutral": 1.0,
-          "negative": 0.0,
-          "mixed": 0.0,
-          "dominant": "neutral"
-        }
-      },
+      "dominant_social_topic": "általános vállalati említés",
+      "top_social_topics": [],
+      "topic_sentiment": {},
       "social_sentiment": "neutral",
-      "latest_items": [
-        {
-          "id": "c5f17149e80a471d",
-          "source": "mastodon",
-          "company": "Lidl",
-          "title": "",
-          "summary": "Lidl macht das Elektroauto-Laden und Tanken im Dezember günstiger Für Autofahrer gibt es zum Jahresende gleich zwei interessante Aktionen. Während Elektroautofahrer mit Lidl-Plus-App im Dezember an Lidl-Schnellladesäulen günstiger laden können, erhalten Nutzer der Lidl-Plus-App einen Rabatt auf Benzin und Diesel bei Shell. Die Angebote haben allerdings unterschiedliche Laufzeiten und Bedingungen. Lidl: DC-Schnellladen für 27 Cent pro kWh Wie aus einem aktuellen Deal bei mydealz hervorgeht, reduz",
-          "url": "https://troet.cafe/@Verfassungklage/117706417195546897",
-          "published": "Mon, 30 Nov 2026 16:49:51 +0000",
-          "query": "#lidl",
-          "hu_relevance": 1.0,
-          "relevance_bucket": "dashboard",
-          "item_sentiment": "neutral"
-        }
-      ],
+      "latest_items": [],
       "background_items": [],
       "quality_summary": {
-        "dashboard_items": 1,
+        "dashboard_items": 0,
         "background_items": 0,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
@@ -463,35 +414,35 @@
     },
     {
       "company": "CBA",
-      "social_mentions": 4,
-      "raw_social_mentions": 4,
-      "dashboard_mentions": 4,
+      "social_mentions": 5,
+      "raw_social_mentions": 5,
+      "dashboard_mentions": 5,
       "background_mentions": 0,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 4.0,
-      "hu_relevant_mentions": 4,
+      "weighted_social_mentions": 5.0,
+      "hu_relevant_mentions": 5,
       "social_index": 29,
       "social_sources": {
         "reddit": 0,
-        "youtube": 4,
+        "youtube": 5,
         "mastodon": 0
       },
       "raw_social_sources": {
         "reddit": 0,
-        "youtube": 4,
+        "youtube": 5,
         "mastodon": 0
       },
       "dominant_social_topic": "árak és akciók",
       "top_social_topics": [
         {
           "topic": "árak és akciók",
-          "score": 4.0
+          "score": 5.0
         }
       ],
       "topic_sentiment": {
         "árak és akciók": {
           "positive": 0.0,
-          "neutral": 4.0,
+          "neutral": 5.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
@@ -526,6 +477,19 @@
           "item_sentiment": "neutral"
         },
         {
+          "id": "213fe190f1f19c0c",
+          "source": "youtube",
+          "company": "CBA",
+          "title": "CBA Príma akciós újság 11.05. - 11.30. - YouTube",
+          "summary": "CBA Príma akciós újság 11.05. - 11.30. YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVVzNpQjRVQkRIOWI2Y2F6ZmxQWkxJdzFsb3p0NzZudjlrcW1nYjZ4WXk2My1YVHg3QWcyLVMxbUpISDJneThQNVk0TjU0S1hNc0YtcXdR?oc=5",
+          "published": "Thu, 05 Nov 2026 17:32:39 GMT",
+          "query": "site:youtube.com \"CBA Príma\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
+          "hu_relevance": 1.0,
+          "relevance_bucket": "dashboard",
+          "item_sentiment": "neutral"
+        },
+        {
           "id": "9e1db957c40e4984",
           "source": "youtube",
           "company": "CBA",
@@ -554,7 +518,7 @@
       ],
       "background_items": [],
       "quality_summary": {
-        "dashboard_items": 4,
+        "dashboard_items": 5,
         "background_items": 0,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
