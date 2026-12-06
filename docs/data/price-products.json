@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:43:31Z",
+  "updated_at": "2026-12-06T12:42:20Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "basket_size": 25,
@@ -243,7 +243,7 @@
       "prices": {
         "Lidl": 2390.0,
         "Auchan": 2190.0,
-        "SPAR": 2390.0,
+        "SPAR": 2190.0,
         "ALDI": 2390.0,
         "Penny": 2390.0,
         "Tesco": 2570.0
@@ -270,10 +270,10 @@
           "price_type": "NORMAL"
         },
         "SPAR": {
-          "source_product_id": "spar-507158006",
-          "source_product_name": "S-Budget félzsíros, félkemény trappista sajt ",
-          "amount": 2390.0,
-          "unit_amount": 2390.0,
+          "source_product_id": "spar-489724008",
+          "source_product_name": "Magyar Trappista Sajt zsíros, félkemény trappista sajt",
+          "amount": 2190.0,
+          "unit_amount": 2190.0,
           "unit": "kg",
           "unit_title": "db",
           "packaging": "1",
@@ -550,11 +550,11 @@
       "expected_unit": "kg",
       "prices": {
         "Penny": 1398.0,
-        "Lidl": 1549.0,
         "Auchan": 1554.0,
         "Tesco": 1748.75,
         "ALDI": 1598.0,
-        "SPAR": 1954.44
+        "SPAR": 1954.44,
+        "Lidl": 1732.67
       },
       "selected_products": {
         "Penny": {
@@ -565,16 +565,6 @@
           "unit": "kg",
           "unit_title": "csomag",
           "packaging": "0.5",
-          "price_type": "NORMAL"
-        },
-        "Lidl": {
-          "source_product_id": "lidl-0005545",
-          "source_product_name": "Húsfarm XXL Sertés darálthús 30%,  1000g",
-          "amount": 1549.0,
-          "unit_amount": 1549.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
           "price_type": "NORMAL"
         },
         "Auchan": {
@@ -615,6 +605,16 @@
           "unit": "kg",
           "unit_title": "csomag",
           "packaging": "0.9",
+          "price_type": "NORMAL"
+        },
+        "Lidl": {
+          "source_product_id": "lidl-0201483",
+          "source_product_name": "Metzgerfrisch Friss sertés darálthús 30%  zsírtartalommal, 1500g",
+          "amount": 2599.0,
+          "unit_amount": 1732.67,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1.5",
           "price_type": "NORMAL"
         }
       },
@@ -937,9 +937,9 @@
         "Penny": 1198.0,
         "SPAR": 899.0,
         "Auchan": 798.0,
+        "Lidl": 799.0,
         "Tesco": 899.0,
-        "ALDI": 899.0,
-        "Lidl": 899.0
+        "ALDI": 899.0
       },
       "selected_products": {
         "Penny": {
@@ -972,6 +972,16 @@
           "packaging": "0.5",
           "price_type": "NORMAL"
         },
+        "Lidl": {
+          "source_product_id": "lidl-0080160",
+          "source_product_name": "Citrom lédig",
+          "amount": 799.0,
+          "unit_amount": 799.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "Tesco": {
           "source_product_id": "2850160000000",
           "source_product_name": "Citrom lédig    ",
@@ -991,16 +1001,6 @@
           "unit_title": "kg",
           "packaging": "1",
           "price_type": "NORMAL"
-        },
-        "Lidl": {
-          "source_product_id": "lidl-0080160",
-          "source_product_name": "Citrom lédig",
-          "amount": 899.0,
-          "unit_amount": 899.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
         }
       },
       "coverage": 6
@@ -1012,8 +1012,8 @@
       "expected_unit": "kg",
       "prices": {
         "Lidl": 499.0,
+        "Tesco": 681.0,
         "Auchan": 684.0,
-        "Tesco": 707.0,
         "Penny": 799.0,
         "SPAR": 832.0,
         "ALDI": 899.0
@@ -1029,6 +1029,16 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
+        "Tesco": {
+          "source_product_id": "2809140000000",
+          "source_product_name": "FÜRTÖS PARADICSOM LÉDIG QQ",
+          "amount": 681.0,
+          "unit_amount": 681.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "Auchan": {
           "source_product_id": "5998985599686",
           "source_product_name": "Paradicsom 1 kg",
@@ -1036,16 +1046,6 @@
           "unit_amount": 684.0,
           "unit": "kg",
           "unit_title": "csomag",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Tesco": {
-          "source_product_id": "2809140000000",
-          "source_product_name": "FÜRTÖS PARADICSOM LÉDIG QQ",
-          "amount": 707.0,
-          "unit_amount": 707.0,
-          "unit": "kg",
-          "unit_title": "kg",
           "packaging": "1",
           "price_type": "NORMAL"
         },
@@ -1091,9 +1091,9 @@
         "ALDI": 899.0,
         "Penny": 969.0,
         "Lidl": 999.0,
+        "Tesco": 1123.0,
         "Auchan": 1131.0,
-        "SPAR": 1144.0,
-        "Tesco": 1157.0
+        "SPAR": 1144.0
       },
       "selected_products": {
         "ALDI": {
@@ -1126,6 +1126,16 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
+        "Tesco": {
+          "source_product_id": "2896050000000",
+          "source_product_name": "PAPRIKA LÉDIG QQ",
+          "amount": 1123.0,
+          "unit_amount": 1123.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "Auchan": {
           "source_product_id": "5999886964221",
           "source_product_name": "Étkezési paprika 1 kg",
@@ -1144,16 +1154,6 @@
           "unit": "kg",
           "unit_title": "csomag",
           "packaging": "0.75",
-          "price_type": "NORMAL"
-        },
-        "Tesco": {
-          "source_product_id": "2896050000000",
-          "source_product_name": "PAPRIKA LÉDIG QQ",
-          "amount": 1157.0,
-          "unit_amount": 1157.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
           "price_type": "NORMAL"
         }
       },
@@ -1560,7 +1560,7 @@
       "selected_products": {
         "Auchan": {
           "source_product_id": "4008671013004",
-          "source_product_name": "Sweet Family kristálycukor 1 kg",
+          "source_product_name": "Sweet Family Kristálycukor 1kg",
           "amount": 313.0,
           "unit_amount": 313.0,
           "unit": "kg",
@@ -1570,7 +1570,7 @@
         },
         "ALDI": {
           "source_product_id": "4008671013004",
-          "source_product_name": "Sweet Family kristálycukor 1 kg",
+          "source_product_name": "Sweet Family Kristálycukor 1kg",
           "amount": 315.0,
           "unit_amount": 315.0,
           "unit": "kg",
