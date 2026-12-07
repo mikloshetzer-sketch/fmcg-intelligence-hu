@@ -2,14 +2,14 @@
   {
     "id": "lidl",
     "company": "Lidl",
-    "snapshot_date": "2026-11-30",
-    "total_verified_ads": 113,
-    "parsed_postings_count": 19,
-    "external_count_hint": 113,
-    "store_jobs": 0,
-    "warehouse_jobs": 10,
+    "snapshot_date": "2026-12-07",
+    "total_verified_ads": 72,
+    "parsed_postings_count": 42,
+    "external_count_hint": 72,
+    "store_jobs": 13,
+    "warehouse_jobs": 15,
     "office_jobs": 5,
-    "management_jobs": 4,
+    "management_jobs": 9,
     "recruitment_events": 0,
     "unknown_jobs": 0,
     "salary_visible_ads": 0,
@@ -22,7 +22,7 @@
     "linkedin_jobs_present": true,
     "indeed_present": true,
     "career_site_active_ads": null,
-    "profession_active_ads": 113,
+    "profession_active_ads": 72,
     "linkedin_active_ads": null,
     "indeed_active_ads": null,
     "salary_visible_in_examples": false,
@@ -33,7 +33,7 @@
     "training_visible": true,
     "full_time_visible": null,
     "part_time_visible": null,
-    "source_confidence": "medium-stale",
+    "source_confidence": "medium",
     "labor_pressure_status": "automatikus gyűjtés előzetes, fallback védelemmel",
     "source_statuses": [
       {
@@ -46,9 +46,9 @@
       {
         "source_name": "Profession",
         "source_type": "job_portal",
-        "status": "fetch_failed",
-        "count_hint": null,
-        "error": "Nem sikerült letölteni az oldalt."
+        "status": "fetched",
+        "count_hint": 72,
+        "error": null
       },
       {
         "source_name": "LinkedIn Jobs",
@@ -65,19 +65,19 @@
         "error": "Nem sikerült letölteni az oldalt."
       }
     ],
-    "notes": "Profession aktuálisan nem volt letölthető, ezért az utolsó jó hirdetésszámot és kategóriabontást tartotta meg a rendszer."
+    "notes": "Automatikusan gyűjtött előzetes adat. A rendszer karrieroldalakat, Profession adatokat és fallback kategóriabontást használ."
   },
   {
     "id": "aldi",
     "company": "ALDI",
-    "snapshot_date": "2026-11-30",
-    "total_verified_ads": 3,
-    "parsed_postings_count": 1618,
-    "external_count_hint": 3,
-    "store_jobs": 778,
-    "warehouse_jobs": 421,
-    "office_jobs": 93,
-    "management_jobs": 326,
+    "snapshot_date": "2026-12-07",
+    "total_verified_ads": 6,
+    "parsed_postings_count": 11,
+    "external_count_hint": 6,
+    "store_jobs": 5,
+    "warehouse_jobs": 1,
+    "office_jobs": 0,
+    "management_jobs": 5,
     "recruitment_events": 0,
     "unknown_jobs": 0,
     "salary_visible_ads": 0,
@@ -90,7 +90,7 @@
     "linkedin_jobs_present": true,
     "indeed_present": false,
     "career_site_active_ads": null,
-    "profession_active_ads": 3,
+    "profession_active_ads": 6,
     "linkedin_active_ads": null,
     "indeed_active_ads": null,
     "salary_visible_in_examples": false,
@@ -101,7 +101,7 @@
     "training_visible": false,
     "full_time_visible": null,
     "part_time_visible": null,
-    "source_confidence": "medium-stale",
+    "source_confidence": "medium",
     "labor_pressure_status": "automatikus gyűjtés előzetes, fallback védelemmel",
     "source_statuses": [
       {
@@ -114,9 +114,9 @@
       {
         "source_name": "Profession",
         "source_type": "job_portal",
-        "status": "fetch_failed",
-        "count_hint": null,
-        "error": "Nem sikerült letölteni az oldalt."
+        "status": "fetched",
+        "count_hint": 6,
+        "error": null
       },
       {
         "source_name": "LinkedIn Jobs",
@@ -126,19 +126,19 @@
         "error": "Ez a forrás automatizáltan korlátozottan gyűjthető."
       }
     ],
-    "notes": "A mai részletes álláslista hiányos volt, ezért a rendszer az utolsó jó kategóriabontást és postinglistát tartotta meg."
+    "notes": "Automatikusan gyűjtött előzetes adat. A rendszer karrieroldalakat, Profession adatokat és fallback kategóriabontást használ."
   },
   {
     "id": "spar",
     "company": "SPAR",
-    "snapshot_date": "2026-11-30",
-    "total_verified_ads": 83,
-    "parsed_postings_count": 2627,
-    "external_count_hint": 83,
-    "store_jobs": 1197,
-    "warehouse_jobs": 249,
-    "office_jobs": 388,
-    "management_jobs": 793,
+    "snapshot_date": "2026-12-07",
+    "total_verified_ads": 56,
+    "parsed_postings_count": 15,
+    "external_count_hint": 56,
+    "store_jobs": 5,
+    "warehouse_jobs": 2,
+    "office_jobs": 3,
+    "management_jobs": 5,
     "recruitment_events": 0,
     "unknown_jobs": 0,
     "salary_visible_ads": 0,
@@ -151,7 +151,7 @@
     "linkedin_jobs_present": true,
     "indeed_present": false,
     "career_site_active_ads": null,
-    "profession_active_ads": 83,
+    "profession_active_ads": 56,
     "linkedin_active_ads": null,
     "indeed_active_ads": null,
     "salary_visible_in_examples": false,
@@ -162,7 +162,7 @@
     "training_visible": true,
     "full_time_visible": null,
     "part_time_visible": null,
-    "source_confidence": "medium-stale",
+    "source_confidence": "medium",
     "labor_pressure_status": "automatikus gyűjtés előzetes, fallback védelemmel",
     "source_statuses": [
       {
@@ -175,9 +175,9 @@
       {
         "source_name": "Profession",
         "source_type": "job_portal",
-        "status": "fetch_failed",
-        "count_hint": null,
-        "error": "Nem sikerült letölteni az oldalt."
+        "status": "fetched",
+        "count_hint": 56,
+        "error": null
       },
       {
         "source_name": "LinkedIn Jobs",
@@ -187,19 +187,19 @@
         "error": "Ez a forrás automatizáltan korlátozottan gyűjthető."
       }
     ],
-    "notes": "A mai részletes álláslista hiányos volt, ezért a rendszer az utolsó jó kategóriabontást és postinglistát tartotta meg."
+    "notes": "Automatikusan gyűjtött előzetes adat. A rendszer karrieroldalakat, Profession adatokat és fallback kategóriabontást használ."
   },
   {
     "id": "tesco",
     "company": "Tesco",
-    "snapshot_date": "2026-11-30",
-    "total_verified_ads": 51,
-    "parsed_postings_count": 2939,
-    "external_count_hint": 51,
-    "store_jobs": 1120,
-    "warehouse_jobs": 171,
-    "office_jobs": 793,
-    "management_jobs": 855,
+    "snapshot_date": "2026-12-07",
+    "total_verified_ads": 61,
+    "parsed_postings_count": 18,
+    "external_count_hint": 61,
+    "store_jobs": 5,
+    "warehouse_jobs": 1,
+    "office_jobs": 5,
+    "management_jobs": 7,
     "recruitment_events": 0,
     "unknown_jobs": 0,
     "salary_visible_ads": 0,
@@ -212,18 +212,18 @@
     "linkedin_jobs_present": true,
     "indeed_present": false,
     "career_site_active_ads": null,
-    "profession_active_ads": 51,
+    "profession_active_ads": 61,
     "linkedin_active_ads": null,
     "indeed_active_ads": null,
     "salary_visible_in_examples": false,
     "benefits_visible_in_examples": true,
     "commuting_support_visible": false,
-    "cafeteria_visible": true,
+    "cafeteria_visible": false,
     "bonus_visible": true,
     "training_visible": false,
     "full_time_visible": null,
     "part_time_visible": null,
-    "source_confidence": "medium-stale",
+    "source_confidence": "medium",
     "labor_pressure_status": "automatikus gyűjtés előzetes, fallback védelemmel",
     "source_statuses": [
       {
@@ -236,9 +236,9 @@
       {
         "source_name": "Profession",
         "source_type": "job_portal",
-        "status": "fetch_failed",
-        "count_hint": null,
-        "error": "Nem sikerült letölteni az oldalt."
+        "status": "fetched",
+        "count_hint": 61,
+        "error": null
       },
       {
         "source_name": "LinkedIn Jobs",
@@ -248,19 +248,19 @@
         "error": "Ez a forrás automatizáltan korlátozottan gyűjthető."
       }
     ],
-    "notes": "A mai részletes álláslista hiányos volt, ezért a rendszer az utolsó jó kategóriabontást és postinglistát tartotta meg."
+    "notes": "Automatikusan gyűjtött előzetes adat. A rendszer karrieroldalakat, Profession adatokat és fallback kategóriabontást használ."
   },
   {
     "id": "penny",
     "company": "PENNY",
-    "snapshot_date": "2026-11-30",
-    "total_verified_ads": 37,
-    "parsed_postings_count": 2,
-    "external_count_hint": 37,
-    "store_jobs": 0,
-    "warehouse_jobs": 1,
-    "office_jobs": 0,
-    "management_jobs": 0,
+    "snapshot_date": "2026-12-07",
+    "total_verified_ads": 60,
+    "parsed_postings_count": 28,
+    "external_count_hint": 60,
+    "store_jobs": 12,
+    "warehouse_jobs": 4,
+    "office_jobs": 4,
+    "management_jobs": 7,
     "recruitment_events": 1,
     "unknown_jobs": 0,
     "salary_visible_ads": 0,
@@ -273,7 +273,7 @@
     "linkedin_jobs_present": false,
     "indeed_present": false,
     "career_site_active_ads": null,
-    "profession_active_ads": 37,
+    "profession_active_ads": 60,
     "linkedin_active_ads": null,
     "indeed_active_ads": null,
     "salary_visible_in_examples": false,
@@ -284,7 +284,7 @@
     "training_visible": true,
     "full_time_visible": null,
     "part_time_visible": null,
-    "source_confidence": "medium-stale",
+    "source_confidence": "medium",
     "labor_pressure_status": "automatikus gyűjtés előzetes, fallback védelemmel",
     "source_statuses": [
       {
@@ -297,24 +297,24 @@
       {
         "source_name": "Profession",
         "source_type": "job_portal",
-        "status": "fetch_failed",
-        "count_hint": null,
-        "error": "Nem sikerült letölteni az oldalt."
+        "status": "fetched",
+        "count_hint": 60,
+        "error": null
       }
     ],
-    "notes": "Profession aktuálisan nem volt letölthető, ezért az utolsó jó hirdetésszámot és kategóriabontást tartotta meg a rendszer."
+    "notes": "Automatikusan gyűjtött előzetes adat. A rendszer karrieroldalakat, Profession adatokat és fallback kategóriabontást használ."
   },
   {
     "id": "auchan",
     "company": "Auchan",
-    "snapshot_date": "2026-11-30",
-    "total_verified_ads": 19,
-    "parsed_postings_count": 2970,
-    "external_count_hint": 19,
-    "store_jobs": 1417,
-    "warehouse_jobs": 481,
-    "office_jobs": 450,
-    "management_jobs": 622,
+    "snapshot_date": "2026-12-07",
+    "total_verified_ads": 11,
+    "parsed_postings_count": 13,
+    "external_count_hint": 11,
+    "store_jobs": 4,
+    "warehouse_jobs": 3,
+    "office_jobs": 4,
+    "management_jobs": 2,
     "recruitment_events": 0,
     "unknown_jobs": 0,
     "salary_visible_ads": 0,
@@ -327,7 +327,7 @@
     "linkedin_jobs_present": true,
     "indeed_present": false,
     "career_site_active_ads": null,
-    "profession_active_ads": 19,
+    "profession_active_ads": 11,
     "linkedin_active_ads": null,
     "indeed_active_ads": null,
     "salary_visible_in_examples": false,
@@ -338,7 +338,7 @@
     "training_visible": true,
     "full_time_visible": null,
     "part_time_visible": null,
-    "source_confidence": "medium-stale",
+    "source_confidence": "medium",
     "labor_pressure_status": "automatikus gyűjtés előzetes, fallback védelemmel",
     "source_statuses": [
       {
@@ -351,9 +351,9 @@
       {
         "source_name": "Profession",
         "source_type": "job_portal",
-        "status": "fetch_failed",
-        "count_hint": null,
-        "error": "Nem sikerült letölteni az oldalt."
+        "status": "fetched",
+        "count_hint": 11,
+        "error": null
       },
       {
         "source_name": "LinkedIn Jobs",
@@ -363,6 +363,6 @@
         "error": "Ez a forrás automatizáltan korlátozottan gyűjthető."
       }
     ],
-    "notes": "A mai részletes álláslista hiányos volt, ezért a rendszer az utolsó jó kategóriabontást és postinglistát tartotta meg."
+    "notes": "Automatikusan gyűjtött előzetes adat. A rendszer karrieroldalakat, Profession adatokat és fallback kategóriabontást használ."
   }
 ]
