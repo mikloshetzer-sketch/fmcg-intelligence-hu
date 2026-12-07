@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:37:39.928784+00:00",
+  "updated_at": "2026-12-07T13:22:14.971648+00:00",
   "status": "ok",
   "version": "store-network-hu-v2.0-non-lidl-osm",
   "source": "openstreetmap_overpass_non_lidl_plus_fallback_plus_optional_overrides",
@@ -17,22 +17,22 @@
   "companies": [
     {
       "company": "ALDI",
-      "source": "openstreetmap_overpass",
-      "status": "ok",
+      "source": "fallback_previous_store_network",
+      "status": "fallback_previous",
       "stores": 189,
       "brand_values": [
         "ALDI",
         "Aldi"
       ],
       "notes": [
-        "exact_brand=189 via https://overpass-api.de/api/interpreter",
-        "regex_brand=189 via https://overpass-api.de/api/interpreter"
+        "exact_brand_error=Expecting value: line 1 column 1 (char 0)",
+        "regex_brand_error=Expecting value: line 1 column 1 (char 0)"
       ]
     },
     {
       "company": "SPAR",
-      "source": "openstreetmap_overpass",
-      "status": "ok",
+      "source": "fallback_previous_store_network",
+      "status": "fallback_previous",
       "stores": 522,
       "brand_values": [
         "SPAR",
@@ -41,36 +41,36 @@
         "Interspar"
       ],
       "notes": [
-        "exact_brand=522 via https://overpass-api.de/api/interpreter",
-        "regex_brand_error=HTTPSConnectionPool(host='overpass.kumi.systems', port=443): Read timed out. (read timeout=150)"
+        "exact_brand_error=Expecting value: line 1 column 1 (char 0)",
+        "regex_brand_error=Expecting value: line 1 column 1 (char 0)"
       ]
     },
     {
       "company": "Tesco",
-      "source": "openstreetmap_overpass",
-      "status": "ok",
+      "source": "fallback_previous_store_network",
+      "status": "fallback_previous",
       "stores": 196,
       "brand_values": [
         "Tesco",
         "TESCO"
       ],
       "notes": [
-        "exact_brand_error=HTTPSConnectionPool(host='overpass.kumi.systems', port=443): Read timed out. (read timeout=150)",
-        "regex_brand=196 via https://overpass-api.de/api/interpreter"
+        "exact_brand_error=Expecting value: line 1 column 1 (char 0)",
+        "regex_brand_error=Expecting value: line 1 column 1 (char 0)"
       ]
     },
     {
       "company": "Auchan",
-      "source": "openstreetmap_overpass",
-      "status": "ok",
+      "source": "fallback_previous_store_network",
+      "status": "fallback_previous",
       "stores": 25,
       "brand_values": [
         "Auchan",
         "AUCHAN"
       ],
       "notes": [
-        "exact_brand=25 via https://overpass-api.de/api/interpreter",
-        "regex_brand=25 via https://overpass-api.de/api/interpreter"
+        "exact_brand_error=Expecting value: line 1 column 1 (char 0)",
+        "regex_brand_error=Expecting value: line 1 column 1 (char 0)"
       ]
     },
     {
@@ -85,8 +85,8 @@
         "PENNY Market"
       ],
       "notes": [
-        "exact_brand_error=HTTPSConnectionPool(host='overpass.kumi.systems', port=443): Read timed out. (read timeout=150)",
-        "regex_brand_error=HTTPSConnectionPool(host='overpass.kumi.systems', port=443): Read timed out. (read timeout=150)"
+        "exact_brand_error=Expecting value: line 1 column 1 (char 0)",
+        "regex_brand_error=Expecting value: line 1 column 1 (char 0)"
       ]
     }
   ],
