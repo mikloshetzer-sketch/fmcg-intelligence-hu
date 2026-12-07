@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:42:51Z",
+  "updated_at": "2026-12-07T20:11:29Z",
   "status": "ok",
   "source": "google_trends",
   "method": "pytrends_unofficial_best_effort_search_intent_v2_one_payload_per_company",
@@ -12,121 +12,90 @@
     {
       "id": "lidl",
       "company": "Lidl",
-      "data_status": "ok",
-      "dominant_intent": "store_access",
-      "dominant_intent_label": "Bolt / nyitvatartás",
-      "dominant_intent_score": 38,
-      "intent_share": [
-        {
-          "intent_id": "promotion",
-          "intent_label": "Akció / promóció",
-          "score": 5,
-          "share_pct": 7.7
-        },
-        {
-          "intent_id": "store_access",
-          "intent_label": "Bolt / nyitvatartás",
-          "score": 38,
-          "share_pct": 58.5
-        },
-        {
-          "intent_id": "price",
-          "intent_label": "Ár / drágulás",
-          "score": 6,
-          "share_pct": 9.2
-        },
-        {
-          "intent_id": "jobs",
-          "intent_label": "Állás / karrier",
-          "score": 5,
-          "share_pct": 7.7
-        },
-        {
-          "intent_id": "digital",
-          "intent_label": "App / online",
-          "score": 11,
-          "share_pct": 16.9
-        }
-      ],
+      "data_status": "no_data",
+      "dominant_intent": null,
+      "dominant_intent_label": null,
+      "dominant_intent_score": null,
+      "intent_share": [],
       "intents": [
         {
           "intent_id": "promotion",
           "intent_label": "Akció / promóció",
           "keyword": "Lidl akció",
-          "data_status": "ok",
-          "intent_score": 5,
-          "trend_direction": "stable",
-          "avg_last_7": 3.0,
-          "avg_previous_7": 2.86,
-          "avg_last_30": 2.97,
-          "avg_period": 3.11,
-          "peak_period": 5.0,
-          "search_volatility": 22,
-          "error": null
+          "data_status": "no_data",
+          "intent_score": null,
+          "trend_direction": "n.a.",
+          "avg_last_7": null,
+          "avg_previous_7": null,
+          "avg_last_30": null,
+          "avg_period": null,
+          "peak_period": null,
+          "search_volatility": null,
+          "error": "TooManyRequestsError: The request failed: Google returned a response with code 429"
         },
         {
           "intent_id": "store_access",
           "intent_label": "Bolt / nyitvatartás",
           "keyword": "Lidl nyitvatartás",
-          "data_status": "ok",
-          "intent_score": 38,
-          "trend_direction": "stable",
-          "avg_last_7": 19.86,
-          "avg_previous_7": 21.0,
-          "avg_last_30": 24.17,
-          "avg_period": 25.43,
-          "peak_period": 100.0,
-          "search_volatility": 67,
-          "error": null
+          "data_status": "no_data",
+          "intent_score": null,
+          "trend_direction": "n.a.",
+          "avg_last_7": null,
+          "avg_previous_7": null,
+          "avg_last_30": null,
+          "avg_period": null,
+          "peak_period": null,
+          "search_volatility": null,
+          "error": "TooManyRequestsError: The request failed: Google returned a response with code 429"
         },
         {
           "intent_id": "price",
           "intent_label": "Ár / drágulás",
           "keyword": "Lidl ár",
-          "data_status": "ok",
-          "intent_score": 6,
-          "trend_direction": "stable",
-          "avg_last_7": 4.43,
-          "avg_previous_7": 4.29,
-          "avg_last_30": 4.17,
-          "avg_period": 4.58,
-          "peak_period": 7.0,
-          "search_volatility": 21,
-          "error": null
+          "data_status": "no_data",
+          "intent_score": null,
+          "trend_direction": "n.a.",
+          "avg_last_7": null,
+          "avg_previous_7": null,
+          "avg_last_30": null,
+          "avg_period": null,
+          "peak_period": null,
+          "search_volatility": null,
+          "error": "TooManyRequestsError: The request failed: Google returned a response with code 429"
         },
         {
           "intent_id": "jobs",
           "intent_label": "Állás / karrier",
           "keyword": "Lidl állás",
-          "data_status": "ok",
-          "intent_score": 5,
-          "trend_direction": "down",
-          "avg_last_7": 2.0,
-          "avg_previous_7": 2.71,
-          "avg_last_30": 2.33,
-          "avg_period": 2.45,
-          "peak_period": 4.0,
-          "search_volatility": 32,
-          "error": null
+          "data_status": "no_data",
+          "intent_score": null,
+          "trend_direction": "n.a.",
+          "avg_last_7": null,
+          "avg_previous_7": null,
+          "avg_last_30": null,
+          "avg_period": null,
+          "peak_period": null,
+          "search_volatility": null,
+          "error": "TooManyRequestsError: The request failed: Google returned a response with code 429"
         },
         {
           "intent_id": "digital",
           "intent_label": "App / online",
           "keyword": "Lidl app",
-          "data_status": "ok",
-          "intent_score": 11,
-          "trend_direction": "stable",
-          "avg_last_7": 0.0,
-          "avg_previous_7": 0.0,
-          "avg_last_30": 0.67,
-          "avg_period": 0.89,
-          "peak_period": 3.0,
-          "search_volatility": 100,
-          "error": null
+          "data_status": "no_data",
+          "intent_score": null,
+          "trend_direction": "n.a.",
+          "avg_last_7": null,
+          "avg_previous_7": null,
+          "avg_last_30": null,
+          "avg_period": null,
+          "peak_period": null,
+          "search_volatility": null,
+          "error": "TooManyRequestsError: The request failed: Google returned a response with code 429"
         }
       ],
-      "payload_error": null,
-      "interpretation": "Lidl esetében a legerősebb keresési szándék: Bolt / nyitvatartás."
+      "payload_error": "TooManyRequestsError: The request failed: Google returned a response with code 429",
+      "interpretation": "Lidl esetében jelenleg nincs értelmezhető Google Trends keresési szándék adat."
     },
     {
       "id": "aldi",
@@ -140,31 +109,31 @@
           "intent_id": "promotion",
           "intent_label": "Akció / promóció",
           "score": 11,
-          "share_pct": 14.5
+          "share_pct": 14.3
         },
         {
           "intent_id": "store_access",
           "intent_label": "Bolt / nyitvatartás",
           "score": 35,
-          "share_pct": 46.1
+          "share_pct": 45.5
         },
         {
           "intent_id": "price",
           "intent_label": "Ár / drágulás",
-          "score": 9,
-          "share_pct": 11.8
+          "score": 10,
+          "share_pct": 13.0
         },
         {
           "intent_id": "jobs",
           "intent_label": "Állás / karrier",
           "score": 11,
-          "share_pct": 14.5
+          "share_pct": 14.3
         },
         {
           "intent_id": "digital",
           "intent_label": "App / online",
           "score": 10,
-          "share_pct": 13.2
+          "share_pct": 13.0
         }
       ],
       "intents": [
@@ -175,12 +144,12 @@
           "data_status": "ok",
           "intent_score": 11,
           "trend_direction": "up",
-          "avg_last_7": 2.14,
-          "avg_previous_7": 1.29,
-          "avg_last_30": 2.03,
-          "avg_period": 2.02,
+          "avg_last_7": 1.43,
+          "avg_previous_7": 0.43,
+          "avg_last_30": 1.6,
+          "avg_period": 1.83,
           "peak_period": 5.0,
-          "search_volatility": 84,
+          "search_volatility": 90,
           "error": null
         },
         {
@@ -190,12 +159,12 @@
           "data_status": "ok",
           "intent_score": 35,
           "trend_direction": "stable",
-          "avg_last_7": 15.0,
+          "avg_last_7": 14.57,
           "avg_previous_7": 15.57,
-          "avg_last_30": 19.93,
-          "avg_period": 21.94,
+          "avg_last_30": 19.77,
+          "avg_period": 21.92,
           "peak_period": 100.0,
-          "search_volatility": 68,
+          "search_volatility": 69,
           "error": null
         },
         {
@@ -203,14 +172,14 @@
           "intent_label": "Ár / drágulás",
           "keyword": "ALDI ár",
           "data_status": "ok",
-          "intent_score": 9,
-          "trend_direction": "up",
-          "avg_last_7": 1.43,
-          "avg_previous_7": 1.29,
-          "avg_last_30": 1.7,
-          "avg_period": 2.42,
+          "intent_score": 10,
+          "trend_direction": "down",
+          "avg_last_7": 1.57,
+          "avg_previous_7": 2.14,
+          "avg_last_30": 1.67,
+          "avg_period": 2.34,
           "peak_period": 5.0,
-          "search_volatility": 74,
+          "search_volatility": 77,
           "error": null
         },
         {
@@ -219,12 +188,12 @@
           "keyword": "ALDI állás",
           "data_status": "ok",
           "intent_score": 11,
-          "trend_direction": "stable",
-          "avg_last_7": 1.29,
-          "avg_previous_7": 1.43,
-          "avg_last_30": 0.87,
-          "avg_period": 1.15,
-          "peak_period": 4.0,
+          "trend_direction": "up",
+          "avg_last_7": 1.14,
+          "avg_previous_7": 0.43,
+          "avg_last_30": 0.73,
+          "avg_period": 0.94,
+          "peak_period": 5.0,
           "search_volatility": 100,
           "error": null
         },
@@ -238,8 +207,8 @@
           "avg_last_7": 0.0,
           "avg_previous_7": 0.0,
           "avg_last_30": 0.0,
-          "avg_period": 0.06,
-          "peak_period": 3.0,
+          "avg_period": 0.04,
+          "peak_period": 2.0,
           "search_volatility": 100,
           "error": null
         }
@@ -253,19 +222,19 @@
       "data_status": "ok",
       "dominant_intent": "store_access",
       "dominant_intent_label": "Bolt / nyitvatartás",
-      "dominant_intent_score": 36,
+      "dominant_intent_score": 35,
       "intent_share": [
         {
           "intent_id": "promotion",
           "intent_label": "Akció / promóció",
-          "score": 9,
-          "share_pct": 13.2
+          "score": 10,
+          "share_pct": 14.7
         },
         {
           "intent_id": "store_access",
           "intent_label": "Bolt / nyitvatartás",
-          "score": 36,
-          "share_pct": 52.9
+          "score": 35,
+          "share_pct": 51.5
         },
         {
           "intent_id": "price",
@@ -286,14 +255,14 @@
           "intent_label": "Akció / promóció",
           "keyword": "Penny akció",
           "data_status": "ok",
-          "intent_score": 9,
+          "intent_score": 10,
           "trend_direction": "up",
-          "avg_last_7": 2.71,
-          "avg_previous_7": 0.57,
-          "avg_last_30": 2.37,
-          "avg_period": 3.23,
-          "peak_period": 6.0,
-          "search_volatility": 62,
+          "avg_last_7": 3.14,
+          "avg_previous_7": 1.71,
+          "avg_last_30": 2.73,
+          "avg_period": 3.15,
+          "peak_period": 7.0,
+          "search_volatility": 63,
           "error": null
         },
         {
@@ -301,14 +270,14 @@
           "intent_label": "Bolt / nyitvatartás",
           "keyword": "Penny nyitvatartás",
           "data_status": "ok",
-          "intent_score": 36,
+          "intent_score": 35,
           "trend_direction": "stable",
-          "avg_last_7": 15.71,
-          "avg_previous_7": 17.14,
-          "avg_last_30": 21.13,
-          "avg_period": 23.25,
+          "avg_last_7": 15.0,
+          "avg_previous_7": 16.29,
+          "avg_last_30": 21.07,
+          "avg_period": 23.08,
           "peak_period": 100.0,
-          "search_volatility": 70,
+          "search_volatility": 71,
           "error": null
         },
         {
@@ -318,10 +287,10 @@
           "data_status": "ok",
           "intent_score": 12,
           "trend_direction": "up",
-          "avg_last_7": 1.0,
-          "avg_previous_7": 0.43,
-          "avg_last_30": 0.63,
-          "avg_period": 1.26,
+          "avg_last_7": 1.57,
+          "avg_previous_7": 0.0,
+          "avg_last_30": 1.07,
+          "avg_period": 1.36,
           "peak_period": 6.0,
           "search_volatility": 100,
           "error": null
@@ -332,12 +301,12 @@
           "keyword": "Penny állás",
           "data_status": "ok",
           "intent_score": 11,
-          "trend_direction": "up",
-          "avg_last_7": 0.43,
-          "avg_previous_7": 0.0,
-          "avg_last_30": 0.23,
-          "avg_period": 0.64,
-          "peak_period": 4.0,
+          "trend_direction": "down",
+          "avg_last_7": 0.29,
+          "avg_previous_7": 0.57,
+          "avg_last_30": 0.2,
+          "avg_period": 0.47,
+          "peak_period": 6.0,
           "search_volatility": 100,
           "error": null
         },
@@ -407,11 +376,11 @@
           "data_status": "ok",
           "intent_score": 12,
           "trend_direction": "up",
-          "avg_last_7": 1.0,
-          "avg_previous_7": 0.43,
-          "avg_last_30": 1.47,
-          "avg_period": 1.25,
-          "peak_period": 4.0,
+          "avg_last_7": 1.43,
+          "avg_previous_7": 0.0,
+          "avg_last_30": 1.37,
+          "avg_period": 1.28,
+          "peak_period": 5.0,
           "search_volatility": 100,
           "error": null
         },
@@ -422,10 +391,10 @@
           "data_status": "ok",
           "intent_score": 38,
           "trend_direction": "stable",
-          "avg_last_7": 21.57,
-          "avg_previous_7": 21.57,
-          "avg_last_30": 23.7,
-          "avg_period": 25.26,
+          "avg_last_7": 20.86,
+          "avg_previous_7": 22.29,
+          "avg_last_30": 24.17,
+          "avg_period": 25.58,
           "peak_period": 100.0,
           "search_volatility": 59,
           "error": null
@@ -436,13 +405,13 @@
           "keyword": "SPAR ár",
           "data_status": "ok",
           "intent_score": 9,
-          "trend_direction": "stable",
-          "avg_last_7": 2.43,
+          "trend_direction": "up",
+          "avg_last_7": 2.71,
           "avg_previous_7": 2.29,
-          "avg_last_30": 2.2,
+          "avg_last_30": 2.13,
           "avg_period": 2.51,
           "peak_period": 7.0,
-          "search_volatility": 64,
+          "search_volatility": 59,
           "error": null
         },
         {
@@ -452,11 +421,11 @@
           "data_status": "ok",
           "intent_score": 11,
           "trend_direction": "up",
-          "avg_last_7": 0.57,
+          "avg_last_7": 0.43,
           "avg_previous_7": 0.0,
-          "avg_last_30": 0.27,
-          "avg_period": 0.23,
-          "peak_period": 2.0,
+          "avg_last_30": 0.3,
+          "avg_period": 0.28,
+          "peak_period": 3.0,
           "search_volatility": 100,
           "error": null
         },
@@ -466,12 +435,12 @@
           "keyword": "SPAR app",
           "data_status": "ok",
           "intent_score": 10,
-          "trend_direction": "stable",
+          "trend_direction": "down",
           "avg_last_7": 0.0,
-          "avg_previous_7": 0.0,
-          "avg_last_30": 0.0,
-          "avg_period": 0.04,
-          "peak_period": 2.0,
+          "avg_previous_7": 0.43,
+          "avg_last_30": 0.1,
+          "avg_period": 0.09,
+          "peak_period": 3.0,
           "search_volatility": 100,
           "error": null
         }
@@ -491,31 +460,31 @@
           "intent_id": "promotion",
           "intent_label": "Akció / promóció",
           "score": 7,
-          "share_pct": 10.4
+          "share_pct": 10.6
         },
         {
           "intent_id": "store_access",
           "intent_label": "Bolt / nyitvatartás",
           "score": 35,
-          "share_pct": 52.2
+          "share_pct": 53.0
         },
         {
           "intent_id": "price",
           "intent_label": "Ár / drágulás",
           "score": 6,
-          "share_pct": 9.0
+          "share_pct": 9.1
         },
         {
           "intent_id": "jobs",
           "intent_label": "Állás / karrier",
           "score": 10,
-          "share_pct": 14.9
+          "share_pct": 15.2
         },
         {
           "intent_id": "digital",
           "intent_label": "Clubcard / digitális",
-          "score": 9,
-          "share_pct": 13.4
+          "score": 8,
+          "share_pct": 12.1
         }
       ],
       "intents": [
@@ -526,12 +495,12 @@
           "data_status": "ok",
           "intent_score": 7,
           "trend_direction": "up",
-          "avg_last_7": 1.86,
-          "avg_previous_7": 1.14,
-          "avg_last_30": 1.73,
-          "avg_period": 1.91,
+          "avg_last_7": 2.29,
+          "avg_previous_7": 1.29,
+          "avg_last_30": 2.07,
+          "avg_period": 1.96,
           "peak_period": 4.0,
-          "search_volatility": 53,
+          "search_volatility": 50,
           "error": null
         },
         {
@@ -541,10 +510,10 @@
           "data_status": "ok",
           "intent_score": 35,
           "trend_direction": "stable",
-          "avg_last_7": 13.71,
-          "avg_previous_7": 12.71,
-          "avg_last_30": 15.23,
-          "avg_period": 17.87,
+          "avg_last_7": 13.86,
+          "avg_previous_7": 13.14,
+          "avg_last_30": 15.37,
+          "avg_period": 18.02,
           "peak_period": 100.0,
           "search_volatility": 87,
           "error": null
@@ -556,12 +525,12 @@
           "data_status": "ok",
           "intent_score": 6,
           "trend_direction": "up",
-          "avg_last_7": 2.57,
-          "avg_previous_7": 1.43,
+          "avg_last_7": 2.29,
+          "avg_previous_7": 1.86,
           "avg_last_30": 2.2,
-          "avg_period": 2.47,
+          "avg_period": 2.43,
           "peak_period": 5.0,
-          "search_volatility": 38,
+          "search_volatility": 39,
           "error": null
         },
         {
@@ -571,12 +540,12 @@
           "data_status": "ok",
           "intent_score": 10,
           "trend_direction": "up",
-          "avg_last_7": 1.43,
-          "avg_previous_7": 1.14,
-          "avg_last_30": 1.0,
-          "avg_period": 1.17,
-          "peak_period": 4.0,
-          "search_volatility": 86,
+          "avg_last_7": 1.14,
+          "avg_previous_7": 0.71,
+          "avg_last_30": 0.93,
+          "avg_period": 1.13,
+          "peak_period": 3.0,
+          "search_volatility": 84,
           "error": null
         },
         {
@@ -584,14 +553,14 @@
           "intent_label": "Clubcard / digitális",
           "keyword": "Tesco clubcard",
           "data_status": "ok",
-          "intent_score": 9,
+          "intent_score": 8,
           "trend_direction": "up",
-          "avg_last_7": 1.14,
-          "avg_previous_7": 0.43,
+          "avg_last_7": 1.29,
+          "avg_previous_7": 0.57,
           "avg_last_30": 1.4,
           "avg_period": 1.57,
           "peak_period": 4.0,
-          "search_volatility": 70,
+          "search_volatility": 67,
           "error": null
         }
       ],
@@ -604,37 +573,37 @@
       "data_status": "ok",
       "dominant_intent": "store_access",
       "dominant_intent_label": "Bolt / nyitvatartás",
-      "dominant_intent_score": 34,
+      "dominant_intent_score": 35,
       "intent_share": [
         {
           "intent_id": "promotion",
           "intent_label": "Akció / promóció",
-          "score": 12,
-          "share_pct": 13.8
+          "score": 13,
+          "share_pct": 14.8
         },
         {
           "intent_id": "store_access",
           "intent_label": "Bolt / nyitvatartás",
-          "score": 34,
-          "share_pct": 39.1
+          "score": 35,
+          "share_pct": 39.8
         },
         {
           "intent_id": "price",
           "intent_label": "Ár / drágulás",
-          "score": 11,
-          "share_pct": 12.6
+          "score": 10,
+          "share_pct": 11.4
         },
         {
           "intent_id": "jobs",
           "intent_label": "Állás / karrier",
           "score": 11,
-          "share_pct": 12.6
+          "share_pct": 12.5
         },
         {
           "intent_id": "digital",
           "intent_label": "Online / digitális",
           "score": 19,
-          "share_pct": 21.8
+          "share_pct": 21.6
         }
       ],
       "intents": [
@@ -643,12 +612,12 @@
           "intent_label": "Akció / promóció",
           "keyword": "Auchan akció",
           "data_status": "ok",
-          "intent_score": 12,
-          "trend_direction": "down",
-          "avg_last_7": 1.14,
-          "avg_previous_7": 2.0,
-          "avg_last_30": 1.77,
-          "avg_period": 1.91,
+          "intent_score": 13,
+          "trend_direction": "up",
+          "avg_last_7": 2.57,
+          "avg_previous_7": 0.43,
+          "avg_last_30": 2.33,
+          "avg_period": 2.09,
           "peak_period": 8.0,
           "search_volatility": 100,
           "error": null
@@ -658,14 +627,14 @@
           "intent_label": "Bolt / nyitvatartás",
           "keyword": "Auchan nyitvatartás",
           "data_status": "ok",
-          "intent_score": 34,
+          "intent_score": 35,
           "trend_direction": "up",
-          "avg_last_7": 14.0,
-          "avg_previous_7": 11.71,
-          "avg_last_30": 15.23,
-          "avg_period": 17.72,
+          "avg_last_7": 15.0,
+          "avg_previous_7": 12.43,
+          "avg_last_30": 15.63,
+          "avg_period": 17.77,
           "peak_period": 100.0,
-          "search_volatility": 82,
+          "search_volatility": 81,
           "error": null
         },
         {
@@ -673,14 +642,14 @@
           "intent_label": "Ár / drágulás",
           "keyword": "Auchan ár",
           "data_status": "ok",
-          "intent_score": 11,
+          "intent_score": 10,
           "trend_direction": "up",
-          "avg_last_7": 4.0,
-          "avg_previous_7": 3.14,
-          "avg_last_30": 3.27,
-          "avg_period": 3.72,
+          "avg_last_7": 4.43,
+          "avg_previous_7": 4.0,
+          "avg_last_30": 3.9,
+          "avg_period": 3.91,
           "peak_period": 10.0,
-          "search_volatility": 65,
+          "search_volatility": 57,
           "error": null
         },
         {
@@ -690,11 +659,11 @@
           "data_status": "ok",
           "intent_score": 11,
           "trend_direction": "up",
-          "avg_last_7": 0.43,
+          "avg_last_7": 0.29,
           "avg_previous_7": 0.0,
-          "avg_last_30": 0.3,
-          "avg_period": 0.26,
-          "peak_period": 5.0,
+          "avg_last_30": 0.17,
+          "avg_period": 0.15,
+          "peak_period": 3.0,
           "search_volatility": 100,
           "error": null
         },
@@ -705,12 +674,12 @@
           "data_status": "ok",
           "intent_score": 19,
           "trend_direction": "up",
-          "avg_last_7": 15.14,
-          "avg_previous_7": 10.71,
-          "avg_last_30": 13.83,
-          "avg_period": 15.68,
-          "peak_period": 32.0,
-          "search_volatility": 30,
+          "avg_last_7": 15.57,
+          "avg_previous_7": 11.14,
+          "avg_last_30": 14.03,
+          "avg_period": 15.55,
+          "peak_period": 33.0,
+          "search_volatility": 27,
           "error": null
         }
       ],
