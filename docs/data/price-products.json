@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:00:00Z",
+  "updated_at": "2026-12-11T20:14:24Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "basket_size": 25,
@@ -318,14 +318,24 @@
       "category": "Tejtermék",
       "expected_unit": "kg",
       "prices": {
+        "SPAR": 1836.0,
         "ALDI": 1836.0,
         "Lidl": 1836.0,
-        "SPAR": 1956.0,
-        "Penny": 2060.0,
+        "Penny": 1836.0,
         "Auchan": 2388.0,
         "Tesco": 2395.0
       },
       "selected_products": {
+        "SPAR": {
+          "source_product_id": "5999033896252",
+          "source_product_name": "S-Budget vaj 250 g",
+          "amount": 459.0,
+          "unit_amount": 1836.0,
+          "unit": "kg",
+          "unit_title": "db",
+          "packaging": "0.25",
+          "price_type": "NORMAL"
+        },
         "ALDI": {
           "source_product_id": "aldi-740220",
           "source_product_name": "Desira márkázott vaj 250g",
@@ -346,21 +356,11 @@
           "packaging": "0.25",
           "price_type": "NORMAL"
         },
-        "SPAR": {
-          "source_product_id": "5999033896252",
-          "source_product_name": "S-Budget vaj 250 g",
-          "amount": 489.0,
-          "unit_amount": 1956.0,
-          "unit": "kg",
-          "unit_title": "db",
-          "packaging": "0.25",
-          "price_type": "NORMAL"
-        },
         "Penny": {
           "source_product_id": "penny-20029",
           "source_product_name": "Milkeria márkázott vaj",
-          "amount": 515.0,
-          "unit_amount": 2060.0,
+          "amount": 459.0,
+          "unit_amount": 1836.0,
           "unit": "kg",
           "unit_title": "db",
           "packaging": "0.25",
@@ -475,9 +475,9 @@
         "Auchan": 1179.0,
         "Tesco": 1284.0,
         "Lidl": 1365.0,
+        "Penny": 1365.0,
         "SPAR": 1365.0,
-        "ALDI": 1369.0,
-        "Penny": 1369.0
+        "ALDI": 1369.0
       },
       "selected_products": {
         "Auchan": {
@@ -510,6 +510,16 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
+        "Penny": {
+          "source_product_id": "penny-150",
+          "source_product_name": "Kedvenc Hentese sertéscomb csont nélk. kg",
+          "amount": 1365.0,
+          "unit_amount": 1365.0,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "SPAR": {
           "source_product_id": "spar-343064004",
           "source_product_name": "REGNUM sertéscomb csont nélkül lédig",
@@ -527,16 +537,6 @@
           "unit_amount": 1369.0,
           "unit": "kg",
           "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Penny": {
-          "source_product_id": "penny-150",
-          "source_product_name": "Kedvenc Hentese sertéscomb csont nélk. kg",
-          "amount": 1369.0,
-          "unit_amount": 1369.0,
-          "unit": "kg",
-          "unit_title": "csomag",
           "packaging": "1",
           "price_type": "NORMAL"
         }
@@ -781,10 +781,10 @@
       "expected_unit": "kg",
       "prices": {
         "Tesco": 311.0,
+        "SPAR": 479.0,
         "ALDI": 319.0,
         "Lidl": 319.0,
         "Auchan": 405.0,
-        "SPAR": 479.0,
         "Penny": 499.0
       },
       "selected_products": {
@@ -793,6 +793,16 @@
           "source_product_name": "IDARED ALMA LÉDIG QQ",
           "amount": 311.0,
           "unit_amount": 311.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
+        "SPAR": {
+          "source_product_id": "66573005",
+          "source_product_name": "Idared alma lédig",
+          "amount": 479.0,
+          "unit_amount": 479.0,
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
@@ -828,16 +838,6 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
-        "SPAR": {
-          "source_product_id": "8585015404613",
-          "source_product_name": "Idared alma lédig",
-          "amount": 479.0,
-          "unit_amount": 479.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
         "Penny": {
           "source_product_id": "penny-102",
           "source_product_name": "Idared alma lédig kg",
@@ -857,14 +857,24 @@
       "category": "Gyümölcs",
       "expected_unit": "kg",
       "prices": {
+        "Auchan": 379.0,
         "Tesco": 739.0,
         "SPAR": 699.0,
         "ALDI": 699.0,
         "Lidl": 699.0,
-        "Penny": 699.0,
-        "Auchan": 749.0
+        "Penny": 699.0
       },
       "selected_products": {
+        "Auchan": {
+          "source_product_id": "2188370000009",
+          "source_product_name": "Banán Ft/kg",
+          "amount": 379.0,
+          "unit_amount": 379.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "Tesco": {
           "source_product_id": "2870100000000",
           "source_product_name": "Banán lédig    ",
@@ -914,16 +924,6 @@
           "unit_title": "kg",
           "packaging": "1",
           "price_type": "NORMAL"
-        },
-        "Auchan": {
-          "source_product_id": "2188370000009",
-          "source_product_name": "Banán Ft/kg",
-          "amount": 749.0,
-          "unit_amount": 749.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
         }
       },
       "coverage": 6
@@ -934,14 +934,24 @@
       "category": "Gyümölcs",
       "expected_unit": "kg",
       "prices": {
+        "Auchan": 555.0,
         "Lidl": 555.0,
         "SPAR": 799.0,
         "ALDI": 799.0,
-        "Auchan": 899.0,
         "Tesco": 899.0,
         "Penny": 1199.0
       },
       "selected_products": {
+        "Auchan": {
+          "source_product_id": "2188440000007",
+          "source_product_name": "Citrom Ft/kg",
+          "amount": 555.0,
+          "unit_amount": 555.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "Lidl": {
           "source_product_id": "lidl-0080160",
           "source_product_name": "Citrom lédig",
@@ -967,16 +977,6 @@
           "source_product_name": "Citrom lédig",
           "amount": 799.0,
           "unit_amount": 799.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Auchan": {
-          "source_product_id": "2188440000007",
-          "source_product_name": "Citrom Ft/kg",
-          "amount": 899.0,
-          "unit_amount": 899.0,
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
@@ -1770,21 +1770,21 @@
       "category": "Háztartás",
       "expected_unit": "db",
       "prices": {
-        "SPAR": 63.5,
+        "SPAR": 91.0,
         "Auchan": 41.0,
-        "Tesco": 124.938,
+        "Tesco": 118.625,
         "ALDI": 121.5,
         "Penny": 124.75
       },
       "selected_products": {
         "SPAR": {
-          "source_product_id": "5998648709339",
-          "source_product_name": "Ooops! Everyday Peach toalettpapír 3 rétegű 40 tekercs",
-          "amount": 2540.0,
-          "unit_amount": 63.5,
+          "source_product_id": "8004260012768",
+          "source_product_name": "Ecoring toalettpapír, 4 tekercs, 2 rétegű, 4 db",
+          "amount": 364.0,
+          "unit_amount": 91.0,
           "unit": "db",
           "unit_title": "csomag",
-          "packaging": "40",
+          "packaging": "4",
           "price_type": "NORMAL"
         },
         "Auchan": {
@@ -1798,13 +1798,13 @@
           "price_type": "NORMAL"
         },
         "Tesco": {
-          "source_product_id": "3838952028189",
-          "source_product_name": "PALOMA EXCLUSIVE D&P TOALETTPAPÍR 3 RÉ. 16 TEKERCS",
-          "amount": 1999.0,
-          "unit_amount": 124.938,
+          "source_product_id": "5059944689296",
+          "source_product_name": "SPRINGFORCE TOALETTPAP. ALOE 2 RÉT. 8 TEKERCS",
+          "amount": 949.0,
+          "unit_amount": 118.625,
           "unit": "db",
           "unit_title": "csomag",
-          "packaging": "16",
+          "packaging": "8",
           "price_type": "NORMAL"
         },
         "ALDI": {
