@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:14:24Z",
+  "updated_at": "2026-12-12T19:00:48Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "basket_size": 25,
@@ -70,7 +70,7 @@
         },
         "Penny": {
           "source_product_id": "penny-21206",
-          "source_product_name": "Sissy ESL tej 1,5% 1l",
+          "source_product_name": "Sissy ESL tej 1,5% 1l ",
           "amount": 279.0,
           "unit_amount": 279.0,
           "unit": "l",
@@ -147,7 +147,7 @@
         },
         "Penny": {
           "source_product_id": "penny-21240",
-          "source_product_name": "Sissy ESL tej 2,8% 1l",
+          "source_product_name": "Sissy ESL tej 2,8% 1l ",
           "amount": 295.0,
           "unit_amount": 295.0,
           "unit": "l",
@@ -435,7 +435,7 @@
         },
         "SPAR": {
           "source_product_id": "5999139409547",
-          "source_product_name": "S-budget tojás 10db ¨s¨",
+          "source_product_name": "S-Budget mélyalmos tojás S 10 db",
           "amount": 529.0,
           "unit_amount": 52.9,
           "unit": "db",
@@ -550,7 +550,7 @@
       "expected_unit": "kg",
       "prices": {
         "SPAR": 1954.44,
-        "Penny": 1744.55,
+        "Penny": 1735.45,
         "Auchan": 1699.0,
         "Lidl": 1732.67,
         "Tesco": 1748.75,
@@ -570,8 +570,8 @@
         "Penny": {
           "source_product_id": "penny-104895",
           "source_product_name": "Kedvenc Hentese xxl sertés  darálthús 30%",
-          "amount": 1919.0,
-          "unit_amount": 1744.55,
+          "amount": 1909.0,
+          "unit_amount": 1735.45,
           "unit": "kg",
           "unit_title": "csomag",
           "packaging": "1.1",
@@ -626,14 +626,24 @@
       "category": "Húsáru",
       "expected_unit": "kg",
       "prices": {
+        "Penny": 1859.0,
         "Tesco": 1779.0,
         "Lidl": 1859.0,
-        "Penny": 1859.0,
         "Auchan": 1953.0,
         "SPAR": 1974.0,
         "ALDI": 1979.0
       },
       "selected_products": {
+        "Penny": {
+          "source_product_id": "penny-1028",
+          "source_product_name": "Friss csirkemell csík kg",
+          "amount": 1859.0,
+          "unit_amount": 1859.0,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "Tesco": {
           "source_product_id": "2856090000000",
           "source_product_name": "CSIRKE MELLFILÉ VÁKUMCS Ft/kg",
@@ -651,16 +661,6 @@
           "unit_amount": 1859.0,
           "unit": "kg",
           "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Penny": {
-          "source_product_id": "penny-1028",
-          "source_product_name": "Friss csirkemell csík kg",
-          "amount": 1859.0,
-          "unit_amount": 1859.0,
-          "unit": "kg",
-          "unit_title": "csomag",
           "packaging": "1",
           "price_type": "NORMAL"
         },
@@ -858,10 +858,10 @@
       "expected_unit": "kg",
       "prices": {
         "Auchan": 379.0,
-        "Tesco": 739.0,
+        "Tesco": 729.0,
+        "Lidl": 599.0,
         "SPAR": 699.0,
         "ALDI": 699.0,
-        "Lidl": 699.0,
         "Penny": 699.0
       },
       "selected_products": {
@@ -878,8 +878,18 @@
         "Tesco": {
           "source_product_id": "2870100000000",
           "source_product_name": "Banán lédig    ",
-          "amount": 739.0,
-          "unit_amount": 739.0,
+          "amount": 729.0,
+          "unit_amount": 729.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
+        "Lidl": {
+          "source_product_id": "lidl-0080000",
+          "source_product_name": "Banán kg",
+          "amount": 599.0,
+          "unit_amount": 599.0,
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
@@ -898,16 +908,6 @@
         "ALDI": {
           "source_product_id": "aldi-166908",
           "source_product_name": "Banán lédig",
-          "amount": 699.0,
-          "unit_amount": 699.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Lidl": {
-          "source_product_id": "lidl-0080000",
-          "source_product_name": "Banán kg",
           "amount": 699.0,
           "unit_amount": 699.0,
           "unit": "kg",
