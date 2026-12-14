@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:29:07+00:00",
+  "updated_at": "2026-12-14T20:15:57+00:00",
   "status": "ok",
   "source_file": "docs/data/employer-review-texts.json",
   "method": "employee_reputation_index_v1_keyword_and_sentiment_based",
@@ -105,16 +105,16 @@
     {
       "company": "Lidl",
       "review_count": 44,
-      "employee_reputation_index": 75,
+      "employee_reputation_index": 72,
       "index_level": "kedvező",
-      "positive_pct": 55,
-      "neutral_pct": 34,
+      "positive_pct": 52,
+      "neutral_pct": 36,
       "negative_pct": 11,
-      "positive_count": 24,
-      "neutral_count": 15,
+      "positive_count": 23,
+      "neutral_count": 16,
       "negative_count": 5,
       "stress_risk": {
-        "score": 83,
+        "score": 73,
         "level": "magas"
       },
       "salary_risk": {
@@ -131,9 +131,9 @@
       },
       "dimension_scores": {
         "salary": {
-          "mention_count": 19,
-          "mention_share_pct": 43,
-          "positive_count": 9,
+          "mention_count": 17,
+          "mention_share_pct": 39,
+          "positive_count": 7,
           "negative_count": 2,
           "risk_score": 50,
           "risk_level": "közepes"
@@ -171,11 +171,11 @@
           "risk_level": "alacsony"
         },
         "workplace_climate": {
-          "mention_count": 3,
-          "mention_share_pct": 7,
+          "mention_count": 4,
+          "mention_share_pct": 9,
           "positive_count": 0,
           "negative_count": 3,
-          "risk_score": 83,
+          "risk_score": 73,
           "risk_level": "magas"
         },
         "benefits": {
@@ -198,8 +198,8 @@
       "topic_distribution": [
         {
           "topic": "bérezés",
-          "count": 19,
-          "share_pct": 43
+          "count": 17,
+          "share_pct": 39
         },
         {
           "topic": "juttatások",
@@ -217,12 +217,17 @@
           "share_pct": 9
         },
         {
+          "topic": "munkahelyi légkör",
+          "count": 4,
+          "share_pct": 9
+        },
+        {
           "topic": "munkaterhelés",
           "count": 4,
           "share_pct": 9
         },
         {
-          "topic": "munkahelyi légkör",
+          "topic": "általános munkáltatói tapasztalat",
           "count": 3,
           "share_pct": 7
         },
@@ -230,11 +235,6 @@
           "topic": "beosztás",
           "count": 3,
           "share_pct": 7
-        },
-        {
-          "topic": "általános munkáltatói tapasztalat",
-          "count": 2,
-          "share_pct": 5
         },
         {
           "topic": "előrelépés",
@@ -256,12 +256,27 @@
       ],
       "sample_quotes": [
         {
+          "id": "fc2bc2d9e38cb24d",
+          "company": "Lidl",
+          "source": "profession_direct_review_page",
+          "source_url": "https://www.profession.hu/cegek/lidl-magyarorszag-bt/velemenyek",
+          "published_or_found_date": "",
+          "date_collected": "2026-12-14T20:08:47+00:00",
+          "topic": "általános munkáltatói tapasztalat",
+          "sentiment": "positive",
+          "quote": "Pozitívumok Semmi pozitívat nem lehet mondani erről a munkahelyről, szörnyen bánnak az emberrel. Negatívumok Lekezelő s",
+          "length": 119,
+          "review_signal_score": 16,
+          "confidence": "high",
+          "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
+        },
+        {
           "id": "98593f22bede3800",
           "company": "Lidl",
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/lidl-magyarorszag-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:22:09+00:00",
+          "date_collected": "2026-12-14T20:08:47+00:00",
           "topic": "juttatások",
           "sentiment": "positive",
           "quote": "Pozitívumok Évközbeni juttatások, sajnos más pozitívat nemtudok felhozni. Negatívumok Betanítás",
@@ -276,7 +291,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/lidl-magyarorszag-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:22:09+00:00",
+          "date_collected": "2026-12-14T20:08:47+00:00",
           "topic": "bérezés",
           "sentiment": "positive",
           "quote": "Pozitívumok Vezetőség támogató és kedves. Bérezés arányaiban jó a hasonló helyekhez képest. Ajánlaná ismerőseinek Negatívumok Fizikai és",
@@ -291,7 +306,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/lidl-magyarorszag-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:22:09+00:00",
+          "date_collected": "2026-12-14T20:08:47+00:00",
           "topic": "csapat",
           "sentiment": "positive",
           "quote": "Pozitívumok összetartó csapat, kellemes munkakörnyezet segítőkész kollégák f Ajánlaná ismerőseinek Negatívumok korai munk",
@@ -306,27 +321,12 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/lidl-magyarorszag-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:22:09+00:00",
+          "date_collected": "2026-12-14T20:08:47+00:00",
           "topic": "bérezés",
           "sentiment": "positive",
           "quote": "Pozitívumok Jó bérezés, extra juttatások, folyamatos fejlődési lehetőség Ajánlaná ismerőseinek Negatívumok Alkalmatla",
           "length": 117,
           "review_signal_score": 20,
-          "confidence": "high",
-          "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
-        },
-        {
-          "id": "31cd22e675cde87f",
-          "company": "Lidl",
-          "source": "profession_direct_review_page",
-          "source_url": "https://www.profession.hu/cegek/lidl-magyarorszag-bt/velemenyek",
-          "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:22:09+00:00",
-          "topic": "vezetés",
-          "sentiment": "positive",
-          "quote": "Pozitívumok Sokat lehet fejlődni, kommunikáció logikus gondolkozás és idő nyomás alatt történő munkavégzésben. Negatívumok Nem ismeri",
-          "length": 133,
-          "review_signal_score": 14,
           "confidence": "high",
           "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
         }
@@ -476,7 +476,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/aldi-magyarorszag-elelmiszer-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:23:26+00:00",
+          "date_collected": "2026-12-14T20:10:10+00:00",
           "topic": "bérezés",
           "sentiment": "positive",
           "quote": "Pozitívumok Munkatársak segítőkészek. Ingyen zöldség-gyümölcs, kv. Negatívumok Bérezés ni",
@@ -491,7 +491,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/aldi-magyarorszag-elelmiszer-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:23:26+00:00",
+          "date_collected": "2026-12-14T20:10:10+00:00",
           "topic": "bérezés",
           "sentiment": "neutral",
           "quote": "Pozitívumok A bérezés átlag feletti. Az iroda az M6, M0 felől könnyen megközelíthető. Negatívumok rossz komm",
@@ -506,7 +506,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/aldi-magyarorszag-elelmiszer-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:23:26+00:00",
+          "date_collected": "2026-12-14T20:10:10+00:00",
           "topic": "bérezés",
           "sentiment": "positive",
           "quote": "Pozitívumok összetartó csapat remek bérezés könnyen elsajátítható Ajánlaná ismerőseinek Negatívumok nem tapasz",
@@ -521,7 +521,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/aldi-magyarorszag-elelmiszer-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:23:26+00:00",
+          "date_collected": "2026-12-14T20:10:10+00:00",
           "topic": "juttatások",
           "sentiment": "neutral",
           "quote": "Pozitívumok Ingyenes a zöldség és a gyümölcs fogyasztás,a kávé is Negatívumok Kevés léts",
@@ -536,7 +536,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/aldi-magyarorszag-elelmiszer-bt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:23:26+00:00",
+          "date_collected": "2026-12-14T20:10:10+00:00",
           "topic": "csapat",
           "sentiment": "positive",
           "quote": "Pozitívumok nagy létszámú csapatban együtt dolgozás . Ajánlaná ismerőseinek Negatívumok vásárló vi",
@@ -550,20 +550,20 @@
     {
       "company": "Penny",
       "review_count": 28,
-      "employee_reputation_index": 52,
+      "employee_reputation_index": 54,
       "index_level": "vegyes",
       "positive_pct": 50,
-      "neutral_pct": 18,
-      "negative_pct": 32,
+      "neutral_pct": 21,
+      "negative_pct": 29,
       "positive_count": 14,
-      "neutral_count": 5,
-      "negative_count": 9,
+      "neutral_count": 6,
+      "negative_count": 8,
       "stress_risk": {
-        "score": 79,
+        "score": 78,
         "level": "magas"
       },
       "salary_risk": {
-        "score": 40,
+        "score": 39,
         "level": "alacsony"
       },
       "leadership_risk": {
@@ -576,11 +576,11 @@
       },
       "dimension_scores": {
         "salary": {
-          "mention_count": 5,
-          "mention_share_pct": 18,
-          "positive_count": 3,
+          "mention_count": 6,
+          "mention_share_pct": 21,
+          "positive_count": 4,
           "negative_count": 1,
-          "risk_score": 40,
+          "risk_score": 39,
           "risk_level": "alacsony"
         },
         "workload": {
@@ -616,11 +616,11 @@
           "risk_level": "alacsony"
         },
         "workplace_climate": {
-          "mention_count": 8,
-          "mention_share_pct": 29,
-          "positive_count": 1,
-          "negative_count": 6,
-          "risk_score": 79,
+          "mention_count": 7,
+          "mention_share_pct": 25,
+          "positive_count": 0,
+          "negative_count": 5,
+          "risk_score": 78,
           "risk_level": "magas"
         },
         "benefits": {
@@ -643,13 +643,13 @@
       "topic_distribution": [
         {
           "topic": "munkahelyi légkör",
-          "count": 8,
-          "share_pct": 29
+          "count": 7,
+          "share_pct": 25
         },
         {
           "topic": "bérezés",
-          "count": 5,
-          "share_pct": 18
+          "count": 6,
+          "share_pct": 21
         },
         {
           "topic": "általános munkáltatói tapasztalat",
@@ -691,12 +691,27 @@
       ],
       "sample_quotes": [
         {
+          "id": "43427bbccbe633ca",
+          "company": "Penny",
+          "source": "profession_direct_review_page",
+          "source_url": "https://www.profession.hu/cegek/penny-market-kft/velemenyek",
+          "published_or_found_date": "",
+          "date_collected": "2026-12-14T20:11:27+00:00",
+          "topic": "bérezés",
+          "sentiment": "positive",
+          "quote": "Pozitívumok Az üzletvezető a munkaruhák kényelme és a bérezés a pozitívum. Negatívumok Rugalmas v",
+          "length": 97,
+          "review_signal_score": 18,
+          "confidence": "high",
+          "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
+        },
+        {
           "id": "0c48ff0920fc5ae3",
           "company": "Penny",
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/penny-market-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:24:35+00:00",
+          "date_collected": "2026-12-14T20:11:27+00:00",
           "topic": "általános munkáltatói tapasztalat",
           "sentiment": "positive",
           "quote": "Pozitívumok az árút szállító kamionosok jó fejek,pozitív személyek. Negatívumok borzasztó",
@@ -711,7 +726,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/penny-market-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:24:35+00:00",
+          "date_collected": "2026-12-14T20:11:27+00:00",
           "topic": "csapat",
           "sentiment": "positive",
           "quote": "Pozitívumok összetartó csapat, munka-magánélet nincs egyensúlyban Negatívumok közepes bé",
@@ -726,7 +741,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/penny-market-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:24:35+00:00",
+          "date_collected": "2026-12-14T20:11:27+00:00",
           "topic": "vezetés",
           "sentiment": "positive",
           "quote": "Pozitívumok Legalább a vezetőhelyettesek ember módjára viselkednek. Negatívumok alkalmatla",
@@ -741,26 +756,11 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/penny-market-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:24:35+00:00",
+          "date_collected": "2026-12-14T20:11:27+00:00",
           "topic": "bérezés",
           "sentiment": "positive",
           "quote": "Pozitívumok Jó munkakörnyezet, jó dolgozói csapat, elfogadható fizetés. Negatívumok Tervezhete",
           "length": 94,
-          "review_signal_score": 16,
-          "confidence": "high",
-          "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
-        },
-        {
-          "id": "7fb1899c80dac3a0",
-          "company": "Penny",
-          "source": "profession_direct_review_page",
-          "source_url": "https://www.profession.hu/cegek/penny-market-kft/velemenyek",
-          "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:24:35+00:00",
-          "topic": "csapat",
-          "sentiment": "neutral",
-          "quote": "Pozitívumok nem minden kolléga egy forma, volt aki normális volt Negatívumok alacsony b",
-          "length": 87,
           "review_signal_score": 16,
           "confidence": "high",
           "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
@@ -911,7 +911,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/spar-magyarorszag-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:26:10+00:00",
+          "date_collected": "2026-12-14T20:13:03+00:00",
           "topic": "bérezés",
           "sentiment": "positive",
           "quote": "Pozitívumok Nem sok pozitívum van, de a bér ami félig meddig megállja a helyét, bár ezért a munkáért keveslem. Negatívumok A vezetősé",
@@ -926,7 +926,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/spar-magyarorszag-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:26:10+00:00",
+          "date_collected": "2026-12-14T20:13:03+00:00",
           "topic": "csapat",
           "sentiment": "positive",
           "quote": "Pozitívumok Összetartó csapatban szeretek dolgozni,aki segítenek és támogatnak engem Ajánlaná ismerőseinek Negatívumok Nem tapasz",
@@ -941,7 +941,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/spar-magyarorszag-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:26:10+00:00",
+          "date_collected": "2026-12-14T20:13:03+00:00",
           "topic": "csapat",
           "sentiment": "positive",
           "quote": "Pozitívumok Családias környezet, nyugodt munkavégzési hely, kedves, diszkrét kollegák. Ajánlaná ismerőseinek Negatívumok 2 év alatt",
@@ -956,7 +956,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/spar-magyarorszag-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:26:10+00:00",
+          "date_collected": "2026-12-14T20:13:03+00:00",
           "topic": "csapat",
           "sentiment": "positive",
           "quote": "Pozitívumok A csapat összetartó, jó az alaphangulat . Ide sajnos ennyit tudok írni. Negatívumok Nem kiszám",
@@ -971,7 +971,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/spar-magyarorszag-kft/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:26:10+00:00",
+          "date_collected": "2026-12-14T20:13:03+00:00",
           "topic": "általános munkáltatói tapasztalat",
           "sentiment": "positive",
           "quote": "Pozitívumok Jól lehet keresni. Modern új, megbízható teherautó flotta! Negatívumok Rugalmatla",
@@ -1002,7 +1002,7 @@
         "level": "alacsony"
       },
       "leadership_risk": {
-        "score": 45,
+        "score": 46,
         "level": "közepes"
       },
       "team_strength": {
@@ -1027,11 +1027,11 @@
           "risk_level": "alacsony"
         },
         "leadership": {
-          "mention_count": 11,
-          "mention_share_pct": 24,
-          "positive_count": 7,
+          "mention_count": 10,
+          "mention_share_pct": 22,
+          "positive_count": 6,
           "negative_count": 3,
-          "risk_score": 45,
+          "risk_score": 46,
           "risk_level": "közepes"
         },
         "team": {
@@ -1043,11 +1043,11 @@
           "risk_level": "alacsony"
         },
         "schedule": {
-          "mention_count": 4,
-          "mention_share_pct": 9,
-          "positive_count": 2,
+          "mention_count": 6,
+          "mention_share_pct": 13,
+          "positive_count": 4,
           "negative_count": 1,
-          "risk_score": 40,
+          "risk_score": 35,
           "risk_level": "alacsony"
         },
         "workplace_climate": {
@@ -1078,8 +1078,8 @@
       "topic_distribution": [
         {
           "topic": "vezetés",
-          "count": 11,
-          "share_pct": 24
+          "count": 10,
+          "share_pct": 22
         },
         {
           "topic": "csapat",
@@ -1092,9 +1092,14 @@
           "share_pct": 16
         },
         {
-          "topic": "általános munkáltatói tapasztalat",
+          "topic": "beosztás",
           "count": 6,
           "share_pct": 13
+        },
+        {
+          "topic": "általános munkáltatói tapasztalat",
+          "count": 5,
+          "share_pct": 11
         },
         {
           "topic": "munkahelyi légkör",
@@ -1103,11 +1108,6 @@
         },
         {
           "topic": "előrelépés",
-          "count": 4,
-          "share_pct": 9
-        },
-        {
-          "topic": "beosztás",
           "count": 4,
           "share_pct": 9
         },
@@ -1131,12 +1131,27 @@
       ],
       "sample_quotes": [
         {
+          "id": "f43e2d74f189ac8f",
+          "company": "Tesco",
+          "source": "profession_direct_review_page",
+          "source_url": "https://www.profession.hu/cegek/tesco-zrt/velemenyek",
+          "published_or_found_date": "",
+          "date_collected": "2026-12-14T20:14:17+00:00",
+          "topic": "beosztás",
+          "sentiment": "positive",
+          "quote": "Pozitívumok akkor adnak szabadnapot amikor arra szükséged van. Ajánlaná ismerőseinek Negatívumok aki nem bi",
+          "length": 107,
+          "review_signal_score": 16,
+          "confidence": "high",
+          "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
+        },
+        {
           "id": "93287433d16c30bf",
           "company": "Tesco",
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/tesco-zrt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:27:22+00:00",
+          "date_collected": "2026-12-14T20:14:17+00:00",
           "topic": "csapat",
           "sentiment": "positive",
           "quote": "Pozitívumok összetartó csapat, kedves kollegák, remek időbeosztás Ajánlaná ismerőseinek Negatívumok Alacsony b",
@@ -1151,7 +1166,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/tesco-zrt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:27:22+00:00",
+          "date_collected": "2026-12-14T20:14:17+00:00",
           "topic": "előrelépés",
           "sentiment": "positive",
           "quote": "Pozitívumok Jók a fejlődési lehetőségek, cégen belül több munkakörben is kipróbálhatja magát az ember. Technikai eszközök kiválóak. Kötetlen munkarend. Változatos juttatások. Ajánlaná ismerőseinek Negatívumok Munka és m",
@@ -1166,7 +1181,7 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/tesco-zrt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:27:22+00:00",
+          "date_collected": "2026-12-14T20:14:17+00:00",
           "topic": "vezetés",
           "sentiment": "positive",
           "quote": "Pozitívumok összetartó csapat kellemes munka hej, fejlődés és előre lehetőségeket, támogatott vezetőség.k Ajánlaná ismerőseinek Negatívumok közepes bé",
@@ -1181,27 +1196,12 @@
           "source": "profession_direct_review_page",
           "source_url": "https://www.profession.hu/cegek/tesco-zrt/velemenyek",
           "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:27:22+00:00",
+          "date_collected": "2026-12-14T20:14:17+00:00",
           "topic": "általános munkáltatói tapasztalat",
           "sentiment": "positive",
           "quote": "Pozitívumok Diákoknak kiváló diákmunka lehet ha birjak a porgest Ajánlaná ismerőseinek Negatívumok Keves a pi",
           "length": 109,
           "review_signal_score": 16,
-          "confidence": "high",
-          "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
-        },
-        {
-          "id": "b35ee6244d4edd63",
-          "company": "Tesco",
-          "source": "profession_direct_review_page",
-          "source_url": "https://www.profession.hu/cegek/tesco-zrt/velemenyek",
-          "published_or_found_date": "",
-          "date_collected": "2026-12-07T14:27:22+00:00",
-          "topic": "vezetés",
-          "sentiment": "positive",
-          "quote": "Pozitívumok Összetett csapat,jó körülményeket biztosító,rugalmas vezetőség Ajánlaná ismerőseinek Negatívumok Fizetés ke",
-          "length": 119,
-          "review_signal_score": 20,
           "confidence": "high",
           "privacy_note": "Személyes adatok automatikusan eltávolítva, ha felismerhetőek voltak."
         }
@@ -1220,21 +1220,21 @@
     },
     {
       "rank": 2,
-      "company": "Lidl",
-      "employee_reputation_index": 75,
-      "index_level": "kedvező",
-      "review_count": 44,
-      "positive_pct": 55,
-      "negative_pct": 11
-    },
-    {
-      "rank": 3,
       "company": "Aldi",
       "employee_reputation_index": 73,
       "index_level": "kedvező",
       "review_count": 20,
       "positive_pct": 70,
       "negative_pct": 15
+    },
+    {
+      "rank": 3,
+      "company": "Lidl",
+      "employee_reputation_index": 72,
+      "index_level": "kedvező",
+      "review_count": 44,
+      "positive_pct": 52,
+      "negative_pct": 11
     },
     {
       "rank": 4,
@@ -1248,11 +1248,11 @@
     {
       "rank": 5,
       "company": "Penny",
-      "employee_reputation_index": 52,
+      "employee_reputation_index": 54,
       "index_level": "vegyes",
       "review_count": 28,
       "positive_pct": 50,
-      "negative_pct": 32
+      "negative_pct": 29
     },
     {
       "rank": 6,
