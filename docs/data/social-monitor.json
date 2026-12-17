@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-16T21:17:54.602552+00:00",
+  "updated_at": "2026-12-17T06:20:44.628970+00:00",
   "version": "social-signal-layer-v1.4-quality-topic-sentiment",
   "scope": "Hungarian FMCG retail chains",
   "method_note": "Ez social signal réteg, nem teljes social analytics. A mutató friss, nyílt forrású említésekből készül, company-profiles.json alapú magyar piaci relevancia-szűréssel. A V1.4 verzió csak dashboard és background relevanciájú elemeket számol az indexbe.",
   "intelligence_summary": {
-    "updated_at": "2026-12-16T21:17:54.602552+00:00",
+    "updated_at": "2026-12-17T06:20:44.628970+00:00",
     "leader_social": "Lidl",
-    "leader_social_index": 33,
+    "leader_social_index": 20,
     "dominant_social_topic": "árak és akciók",
     "overall_social_sentiment": "neutral"
   },
   "items": [
     {
       "company": "Lidl",
-      "social_mentions": 6,
-      "raw_social_mentions": 6,
+      "social_mentions": 4,
+      "raw_social_mentions": 4,
       "dashboard_mentions": 1,
-      "background_mentions": 5,
+      "background_mentions": 3,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 3.5,
+      "weighted_social_mentions": 2.5,
       "hu_relevant_mentions": 1,
-      "social_index": 33,
+      "social_index": 20,
       "social_sources": {
         "reddit": 0,
         "youtube": 1,
-        "mastodon": 5
+        "mastodon": 3
       },
       "raw_social_sources": {
         "reddit": 0,
         "youtube": 1,
-        "mastodon": 5
+        "mastodon": 3
       },
       "dominant_social_topic": "digitalizáció és önkiszolgálás",
       "top_social_topics": [
         {
           "topic": "digitalizáció és önkiszolgálás",
-          "score": 2.0
+          "score": 1.0
         },
         {
           "topic": "árak és akciók",
@@ -64,7 +64,7 @@
         },
         "digitalizáció és önkiszolgálás": {
           "positive": 0.0,
-          "neutral": 2.0,
+          "neutral": 1.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
@@ -146,37 +146,11 @@
           "hu_relevance": 0.5,
           "relevance_bucket": "background",
           "item_sentiment": "neutral"
-        },
-        {
-          "id": "f84f28f337895477",
-          "source": "mastodon",
-          "company": "Lidl",
-          "title": "",
-          "summary": "Tortillas Toque du chef rappelées chez Lidl pour botulisme : les codes-barres à vérifier et que faire ➡️ https://www. actu-alt-plus.com/r/47842/epsi lon # IdeesSolutions # Alimentation # Consommation # Lidl",
-          "url": "https://epsilon.social/@ActuAltPlus/117778829387127334",
-          "published": "Sun, 13 Dec 2026 11:45:13 +0000",
-          "query": "#lidl",
-          "hu_relevance": 0.5,
-          "relevance_bucket": "background",
-          "item_sentiment": "neutral"
-        },
-        {
-          "id": "06423072f644e7bc",
-          "source": "mastodon",
-          "company": "Lidl",
-          "title": "",
-          "summary": "Tortillas Toque du chef rappelées chez Lidl pour botulisme : les codes-barres à vérifier et que faire ➡️ https://www. actu-alt-plus.com/r/47842/ms # IdeesSolutions # Alimentation # Consommation # Lidl",
-          "url": "https://mastodon.social/@actualtplus/117778829137382015",
-          "published": "Sun, 13 Dec 2026 11:45:09 +0000",
-          "query": "#lidl",
-          "hu_relevance": 0.5,
-          "relevance_bucket": "background",
-          "item_sentiment": "neutral"
         }
       ],
       "quality_summary": {
         "dashboard_items": 1,
-        "background_items": 5,
+        "background_items": 3,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
         "background_relevance_threshold": 0.5
@@ -434,35 +408,35 @@
     },
     {
       "company": "CBA",
-      "social_mentions": 4,
-      "raw_social_mentions": 4,
-      "dashboard_mentions": 4,
+      "social_mentions": 3,
+      "raw_social_mentions": 3,
+      "dashboard_mentions": 3,
       "background_mentions": 0,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 4.0,
-      "hu_relevant_mentions": 4,
-      "social_index": 29,
+      "weighted_social_mentions": 3.0,
+      "hu_relevant_mentions": 3,
+      "social_index": 16,
       "social_sources": {
         "reddit": 0,
-        "youtube": 4,
+        "youtube": 3,
         "mastodon": 0
       },
       "raw_social_sources": {
         "reddit": 0,
-        "youtube": 4,
+        "youtube": 3,
         "mastodon": 0
       },
       "dominant_social_topic": "árak és akciók",
       "top_social_topics": [
         {
           "topic": "árak és akciók",
-          "score": 3.0
+          "score": 2.0
         }
       ],
       "topic_sentiment": {
         "árak és akciók": {
           "positive": 0.0,
-          "neutral": 3.0,
+          "neutral": 2.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "neutral"
@@ -497,19 +471,6 @@
           "item_sentiment": "neutral"
         },
         {
-          "id": "5fa2de8e22bc8d24",
-          "source": "youtube",
-          "company": "CBA",
-          "title": "CBA Príma akciós újság 11.12. - 11.18. - YouTube",
-          "summary": "CBA Príma akciós újság 11.12. - 11.18. YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJVmdKUUd0VUxVWnZObWhEWFRMRUx3MkFqS0pjanBnOGpvU2YzX3lqZ1JNcFFySVdqTEpxZy16RVZabk45OVJrVlBTcEM1WnhPc0FNLUZR?oc=5",
-          "published": "Mon, 09 Nov 2026 13:57:42 GMT",
-          "query": "site:youtube.com \"CBA Prima\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
-          "hu_relevance": 1.0,
-          "relevance_bucket": "dashboard",
-          "item_sentiment": "neutral"
-        },
-        {
           "id": "924455cbd5c79007",
           "source": "youtube",
           "company": "CBA",
@@ -525,7 +486,7 @@
       ],
       "background_items": [],
       "quality_summary": {
-        "dashboard_items": 4,
+        "dashboard_items": 3,
         "background_items": 0,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
