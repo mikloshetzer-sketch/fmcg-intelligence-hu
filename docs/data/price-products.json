@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:38:38Z",
+  "updated_at": "2026-12-18T10:07:28Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "basket_size": 25,
@@ -397,10 +397,10 @@
       "prices": {
         "Penny": 49.83,
         "Lidl": 49.9,
+        "Auchan": 54.0,
         "ALDI": 51.63,
         "SPAR": 52.9,
-        "Tesco": 57.1667,
-        "Auchan": 60.0
+        "Tesco": 57.1667
       },
       "selected_products": {
         "Penny": {
@@ -415,9 +415,19 @@
         },
         "Lidl": {
           "source_product_id": "5997877301505",
-          "source_product_name": "Friss Tojás 10 db, S-es ",
+          "source_product_name": "Farm Tojás farm tojás S 10 db",
           "amount": 499.0,
           "unit_amount": 49.9,
+          "unit": "db",
+          "unit_title": "doboz",
+          "packaging": "10",
+          "price_type": "NORMAL"
+        },
+        "Auchan": {
+          "source_product_id": "5997877301505",
+          "source_product_name": "Farm Tojás farm tojás S 10 db",
+          "amount": 539.0,
+          "unit_amount": 54.0,
           "unit": "db",
           "unit_title": "doboz",
           "packaging": "10",
@@ -451,16 +461,6 @@
           "unit": "db",
           "unit_title": "doboz",
           "packaging": "30",
-          "price_type": "NORMAL"
-        },
-        "Auchan": {
-          "source_product_id": "5999086467058",
-          "source_product_name": "Auchan Tipp friss tojás A osztály S méret 10 db",
-          "amount": 604.0,
-          "unit_amount": 60.0,
-          "unit": "db",
-          "unit_title": "doboz",
-          "packaging": "10",
           "price_type": "NORMAL"
         }
       },
@@ -847,8 +847,8 @@
       "expected_unit": "kg",
       "prices": {
         "Lidl": 599.0,
+        "SPAR": 683.56,
         "Tesco": 699.0,
-        "SPAR": 699.0,
         "ALDI": 699.0,
         "Penny": 699.0,
         "Auchan": 749.0
@@ -864,19 +864,19 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
+        "SPAR": {
+          "source_product_id": "5999139405501",
+          "source_product_name": "S-budget bandázsolt banán 5 db",
+          "amount": 499.0,
+          "unit_amount": 683.56,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "0.73",
+          "price_type": "NORMAL"
+        },
         "Tesco": {
           "source_product_id": "2870100000000",
           "source_product_name": "Banán lédig    ",
-          "amount": 699.0,
-          "unit_amount": 699.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "SPAR": {
-          "source_product_id": "8591189960848",
-          "source_product_name": "Banán lédig",
           "amount": 699.0,
           "unit_amount": 699.0,
           "unit": "kg",
@@ -1001,10 +1001,10 @@
       "expected_unit": "kg",
       "prices": {
         "Lidl": 499.0,
+        "Penny": 745.0,
         "Auchan": 796.0,
-        "Penny": 799.0,
         "ALDI": 899.0,
-        "SPAR": 1099.0,
+        "SPAR": 999.0,
         "Tesco": 1199.0
       },
       "selected_products": {
@@ -1018,6 +1018,16 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
+        "Penny": {
+          "source_product_id": "penny-298",
+          "source_product_name": "Magyar fürtös paradicsom lé  kg",
+          "amount": 745.0,
+          "unit_amount": 745.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "Auchan": {
           "source_product_id": "5998985599686",
           "source_product_name": "Paradicsom 1 kg",
@@ -1025,16 +1035,6 @@
           "unit_amount": 796.0,
           "unit": "kg",
           "unit_title": "csomag",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Penny": {
-          "source_product_id": "penny-298",
-          "source_product_name": "Magyar fürtös paradicsom lé  kg",
-          "amount": 799.0,
-          "unit_amount": 799.0,
-          "unit": "kg",
-          "unit_title": "kg",
           "packaging": "1",
           "price_type": "NORMAL"
         },
@@ -1051,8 +1051,8 @@
         "SPAR": {
           "source_product_id": "5999559680304",
           "source_product_name": "Fürtös paradicsom lédig",
-          "amount": 1099.0,
-          "unit_amount": 1099.0,
+          "amount": 999.0,
+          "unit_amount": 999.0,
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
@@ -1579,7 +1579,7 @@
         },
         "Penny": {
           "source_product_id": "5998571525020",
-          "source_product_name": "Diamant Kristálycukor 1kg",
+          "source_product_name": "Diamant kristálycukor",
           "amount": 315.0,
           "unit_amount": 315.0,
           "unit": "kg",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:38:38Z",
+  "updated_at": "2026-12-18T10:07:28Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "method": "product-level price leadership and spread analysis",
@@ -32,7 +32,7 @@
   "most_expensive_count": [
     {
       "company": "Tesco",
-      "count": 10
+      "count": 11
     },
     {
       "company": "Penny",
@@ -40,7 +40,7 @@
     },
     {
       "company": "Auchan",
-      "count": 4
+      "count": 3
     },
     {
       "company": "SPAR",
@@ -64,8 +64,8 @@
     },
     {
       "company": "Lidl",
-      "price_index": 95,
-      "value_score": 105,
+      "price_index": 96,
+      "value_score": 104,
       "index_coverage": 24
     },
     {
@@ -88,8 +88,8 @@
     },
     {
       "company": "Penny",
-      "price_index": 108,
-      "value_score": 92,
+      "price_index": 107,
+      "value_score": 93,
       "index_coverage": 25
     }
   ],
@@ -134,36 +134,36 @@
     {
       "category": "Frissáru",
       "leader": "Lidl",
-      "leader_index": 93,
+      "leader_index": 95,
       "ranking": [
         {
           "company": "Lidl",
-          "category_index": 93,
+          "category_index": 95,
           "coverage": 1
         },
         {
           "company": "Penny",
-          "category_index": 93,
+          "category_index": 95,
           "coverage": 1
         },
         {
           "company": "ALDI",
-          "category_index": 96,
+          "category_index": 98,
           "coverage": 1
         },
         {
           "company": "SPAR",
-          "category_index": 99,
-          "coverage": 1
-        },
-        {
-          "company": "Tesco",
-          "category_index": 107,
+          "category_index": 101,
           "coverage": 1
         },
         {
           "company": "Auchan",
-          "category_index": 112,
+          "category_index": 103,
+          "coverage": 1
+        },
+        {
+          "company": "Tesco",
+          "category_index": 109,
           "coverage": 1
         }
       ]
@@ -185,7 +185,7 @@
         },
         {
           "company": "SPAR",
-          "category_index": 96,
+          "category_index": 95,
           "coverage": 2
         },
         {
@@ -365,27 +365,27 @@
         },
         {
           "company": "Auchan",
-          "category_index": 93,
+          "category_index": 94,
           "coverage": 4
         },
         {
           "company": "ALDI",
-          "category_index": 101,
-          "coverage": 4
-        },
-        {
-          "company": "Tesco",
-          "category_index": 103,
+          "category_index": 102,
           "coverage": 4
         },
         {
           "company": "Penny",
+          "category_index": 103,
+          "coverage": 4
+        },
+        {
+          "company": "Tesco",
           "category_index": 104,
           "coverage": 4
         },
         {
           "company": "SPAR",
-          "category_index": 113,
+          "category_index": 111,
           "coverage": 4
         }
       ]
@@ -423,7 +423,7 @@
       "cheapest_price": 499.0,
       "most_expensive_company": "Tesco",
       "most_expensive_price": 1199.0,
-      "average_price": 881.83,
+      "average_price": 856.17,
       "spread_pct": 140.28,
       "competition_intensity": "nagy árszórás",
       "coverage": 6
@@ -507,7 +507,7 @@
       "cheapest_price": 599.0,
       "most_expensive_company": "Auchan",
       "most_expensive_price": 749.0,
-      "average_price": 690.67,
+      "average_price": 688.09,
       "spread_pct": 25.04,
       "competition_intensity": "nagy árszórás",
       "coverage": 6
@@ -521,18 +521,6 @@
       "most_expensive_price": 1222.67,
       "average_price": 1145.67,
       "spread_pct": 22.43,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 6
-    },
-    {
-      "product": "Tojás",
-      "category": "Frissáru",
-      "cheapest_company": "Penny",
-      "cheapest_price": 49.83,
-      "most_expensive_company": "Auchan",
-      "most_expensive_price": 60.0,
-      "average_price": 53.57,
-      "spread_pct": 20.41,
       "competition_intensity": "nagy árszórás",
       "coverage": 6
     },
@@ -570,6 +558,18 @@
       "average_price": 1320.5,
       "spread_pct": 15.78,
       "competition_intensity": "nagy árszórás",
+      "coverage": 6
+    },
+    {
+      "product": "Tojás",
+      "category": "Frissáru",
+      "cheapest_company": "Penny",
+      "cheapest_price": 49.83,
+      "most_expensive_company": "Tesco",
+      "most_expensive_price": 57.17,
+      "average_price": 52.57,
+      "spread_pct": 14.72,
+      "competition_intensity": "közepes árverseny",
       "coverage": 6
     },
     {
@@ -772,13 +772,6 @@
       "coverage": 6
     },
     {
-      "product": "Tojás",
-      "category": "Frissáru",
-      "spread_pct": 20.41,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 6
-    },
-    {
       "product": "Csirkemellfilé",
       "category": "Húsáru",
       "spread_pct": 18.57,
@@ -797,6 +790,13 @@
       "category": "Húsáru",
       "spread_pct": 15.78,
       "competition_intensity": "nagy árszórás",
+      "coverage": 6
+    },
+    {
+      "product": "Tojás",
+      "category": "Frissáru",
+      "spread_pct": 14.72,
+      "competition_intensity": "közepes árverseny",
       "coverage": 6
     },
     {
