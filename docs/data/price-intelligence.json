@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:41:57Z",
+  "updated_at": "2026-12-20T09:47:07Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "method": "unit-filtered product-level relative price index",
@@ -7,37 +7,30 @@
     {
       "company": "Auchan",
       "price_index": 94,
-      "basket_price_huf": 19878.0,
+      "basket_price_huf": 19919.0,
       "covered_products": 25,
       "index_coverage": 25
     },
     {
-      "company": "Lidl",
-      "price_index": 96,
-      "basket_price_huf": 19744.06,
+      "company": "ALDI",
+      "price_index": 99,
+      "basket_price_huf": 19557.47,
       "covered_products": 24,
       "index_coverage": 24
     },
     {
-      "company": "ALDI",
+      "company": "SPAR",
       "price_index": 100,
-      "basket_price_huf": 19557.47,
+      "basket_price_huf": 20332.29,
       "covered_products": 24,
       "index_coverage": 24
     },
     {
       "company": "Tesco",
       "price_index": 101,
-      "basket_price_huf": 21113.16,
+      "basket_price_huf": 21119.48,
       "covered_products": 25,
       "index_coverage": 25
-    },
-    {
-      "company": "SPAR",
-      "price_index": 103,
-      "basket_price_huf": 20625.29,
-      "covered_products": 24,
-      "index_coverage": 24
     },
     {
       "company": "Penny",
@@ -45,12 +38,19 @@
       "basket_price_huf": 20631.02,
       "covered_products": 25,
       "index_coverage": 25
+    },
+    {
+      "company": "Lidl",
+      "price_index": null,
+      "basket_price_huf": 0,
+      "covered_products": 0,
+      "index_coverage": 0
     }
   ],
   "weekly_change": [
     {
       "company": "ALDI",
-      "change_pct": 1.01
+      "change_pct": -1.0
     },
     {
       "company": "Auchan",
@@ -58,15 +58,15 @@
     },
     {
       "company": "Lidl",
-      "change_pct": 0.0
+      "change_pct": null
     },
     {
       "company": "Penny",
-      "change_pct": -1.87
+      "change_pct": 0.0
     },
     {
       "company": "SPAR",
-      "change_pct": 0.0
+      "change_pct": -2.91
     },
     {
       "company": "Tesco",
