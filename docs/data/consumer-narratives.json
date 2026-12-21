@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:27:14Z",
+  "updated_at": "2026-12-21T16:46:57Z",
   "status": "ok",
   "source": "local_fmcg_osint_layers",
   "method": "keyword_weighted_consumer_narrative_engine_v1",
@@ -18,8 +18,8 @@
     "digital_attention": "Digitális / app / online"
   },
   "leader": {
-    "id": "aldi",
-    "company": "ALDI",
+    "id": "lidl",
+    "company": "Lidl",
     "confidence": "high",
     "dominant_narrative": "price_sensitivity",
     "dominant_narrative_label": "Árérzékenység",
@@ -68,17 +68,75 @@
       }
     },
     "evidence_counts": {
-      "news_texts": 3,
+      "news_texts": 11,
       "social_texts": 1,
       "linkedin_texts": 1,
       "jobs_texts": 0
     },
-    "interpretation": "ALDI esetében a legerősebb fogyasztói narratíva: Árérzékenység."
+    "interpretation": "Lidl esetében a legerősebb fogyasztói narratíva: Árérzékenység."
   },
   "companies": [
     {
       "id": "lidl",
       "company": "Lidl",
+      "confidence": "high",
+      "dominant_narrative": "price_sensitivity",
+      "dominant_narrative_label": "Árérzékenység",
+      "scores": {
+        "promotion_attention": 0,
+        "price_sensitivity": 100,
+        "employment_attention": 0,
+        "customer_experience": 0,
+        "digital_attention": 0
+      },
+      "raw_scores": {
+        "promotion_attention": 0.0,
+        "price_sensitivity": 3.0,
+        "employment_attention": 0.0,
+        "customer_experience": 0.0,
+        "digital_attention": 0.0
+      },
+      "source_scores": {
+        "news": {
+          "promotion_attention": 0.0,
+          "price_sensitivity": 0.0,
+          "employment_attention": 0.0,
+          "customer_experience": 0.0,
+          "digital_attention": 0.0
+        },
+        "social": {
+          "promotion_attention": 0.0,
+          "price_sensitivity": 3.0,
+          "employment_attention": 0.0,
+          "customer_experience": 0.0,
+          "digital_attention": 0.0
+        },
+        "linkedin": {
+          "promotion_attention": 0.0,
+          "price_sensitivity": 0.0,
+          "employment_attention": 0.0,
+          "customer_experience": 0.0,
+          "digital_attention": 0.0
+        },
+        "jobs": {
+          "promotion_attention": 0.0,
+          "price_sensitivity": 0.0,
+          "employment_attention": 0.0,
+          "customer_experience": 0.0,
+          "digital_attention": 0.0
+        }
+      },
+      "evidence_counts": {
+        "news_texts": 11,
+        "social_texts": 1,
+        "linkedin_texts": 1,
+        "jobs_texts": 0
+      },
+      "interpretation": "Lidl esetében a legerősebb fogyasztói narratíva: Árérzékenység."
+    },
+    {
+      "id": "aldi",
+      "company": "ALDI",
       "confidence": "high",
       "dominant_narrative": null,
       "dominant_narrative_label": null,
@@ -127,70 +185,12 @@
         }
       },
       "evidence_counts": {
-        "news_texts": 7,
-        "social_texts": 1,
-        "linkedin_texts": 1,
-        "jobs_texts": 0
-      },
-      "interpretation": "Lidl esetében jelenleg nincs elegendő fogyasztói narratíva-jel."
-    },
-    {
-      "id": "aldi",
-      "company": "ALDI",
-      "confidence": "high",
-      "dominant_narrative": "price_sensitivity",
-      "dominant_narrative_label": "Árérzékenység",
-      "scores": {
-        "promotion_attention": 0,
-        "price_sensitivity": 100,
-        "employment_attention": 0,
-        "customer_experience": 0,
-        "digital_attention": 0
-      },
-      "raw_scores": {
-        "promotion_attention": 0.0,
-        "price_sensitivity": 3.0,
-        "employment_attention": 0.0,
-        "customer_experience": 0.0,
-        "digital_attention": 0.0
-      },
-      "source_scores": {
-        "news": {
-          "promotion_attention": 0.0,
-          "price_sensitivity": 0.0,
-          "employment_attention": 0.0,
-          "customer_experience": 0.0,
-          "digital_attention": 0.0
-        },
-        "social": {
-          "promotion_attention": 0.0,
-          "price_sensitivity": 3.0,
-          "employment_attention": 0.0,
-          "customer_experience": 0.0,
-          "digital_attention": 0.0
-        },
-        "linkedin": {
-          "promotion_attention": 0.0,
-          "price_sensitivity": 0.0,
-          "employment_attention": 0.0,
-          "customer_experience": 0.0,
-          "digital_attention": 0.0
-        },
-        "jobs": {
-          "promotion_attention": 0.0,
-          "price_sensitivity": 0.0,
-          "employment_attention": 0.0,
-          "customer_experience": 0.0,
-          "digital_attention": 0.0
-        }
-      },
-      "evidence_counts": {
         "news_texts": 3,
         "social_texts": 1,
         "linkedin_texts": 1,
         "jobs_texts": 0
       },
-      "interpretation": "ALDI esetében a legerősebb fogyasztói narratíva: Árérzékenység."
+      "interpretation": "ALDI esetében jelenleg nincs elegendő fogyasztói narratíva-jel."
     },
     {
       "id": "penny",
@@ -200,14 +200,14 @@
       "dominant_narrative_label": "Vásárlói élmény",
       "scores": {
         "promotion_attention": 0,
-        "price_sensitivity": 66,
+        "price_sensitivity": 0,
         "employment_attention": 0,
         "customer_experience": 100,
         "digital_attention": 0
       },
       "raw_scores": {
         "promotion_attention": 0.0,
-        "price_sensitivity": 6.3,
+        "price_sensitivity": 0.0,
         "employment_attention": 0.0,
         "customer_experience": 9.6,
         "digital_attention": 0.0
@@ -215,14 +215,14 @@
       "source_scores": {
         "news": {
           "promotion_attention": 0.0,
-          "price_sensitivity": 4.8,
+          "price_sensitivity": 0.0,
           "employment_attention": 0.0,
           "customer_experience": 9.6,
           "digital_attention": 0.0
         },
         "social": {
           "promotion_attention": 0.0,
-          "price_sensitivity": 1.5,
+          "price_sensitivity": 0.0,
           "employment_attention": 0.0,
           "customer_experience": 0.0,
           "digital_attention": 0.0
@@ -243,7 +243,7 @@
         }
       },
       "evidence_counts": {
-        "news_texts": 13,
+        "news_texts": 11,
         "social_texts": 1,
         "linkedin_texts": 1,
         "jobs_texts": 0
@@ -254,20 +254,20 @@
       "id": "spar",
       "company": "SPAR",
       "confidence": "high",
-      "dominant_narrative": "price_sensitivity",
-      "dominant_narrative_label": "Árérzékenység",
+      "dominant_narrative": "customer_experience",
+      "dominant_narrative_label": "Vásárlói élmény",
       "scores": {
         "promotion_attention": 0,
-        "price_sensitivity": 100,
+        "price_sensitivity": 0,
         "employment_attention": 0,
-        "customer_experience": 0,
+        "customer_experience": 100,
         "digital_attention": 0
       },
       "raw_scores": {
         "promotion_attention": 0.0,
-        "price_sensitivity": 3.0,
+        "price_sensitivity": 0.0,
         "employment_attention": 0.0,
-        "customer_experience": 0.0,
+        "customer_experience": 4.8,
         "digital_attention": 0.0
       },
       "source_scores": {
@@ -275,12 +275,12 @@
           "promotion_attention": 0.0,
           "price_sensitivity": 0.0,
           "employment_attention": 0.0,
-          "customer_experience": 0.0,
+          "customer_experience": 4.8,
           "digital_attention": 0.0
         },
         "social": {
           "promotion_attention": 0.0,
-          "price_sensitivity": 3.0,
+          "price_sensitivity": 0.0,
           "employment_attention": 0.0,
           "customer_experience": 0.0,
           "digital_attention": 0.0
@@ -301,12 +301,12 @@
         }
       },
       "evidence_counts": {
-        "news_texts": 9,
+        "news_texts": 11,
         "social_texts": 1,
         "linkedin_texts": 1,
         "jobs_texts": 0
       },
-      "interpretation": "SPAR esetében a legerősebb fogyasztói narratíva: Árérzékenység."
+      "interpretation": "SPAR esetében a legerősebb fogyasztói narratíva: Vásárlói élmény."
     },
     {
       "id": "tesco",
