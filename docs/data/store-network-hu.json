@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:11:45.797734+00:00",
+  "updated_at": "2026-12-21T10:32:00.429516+00:00",
   "version": "store-network-hu-v2.0-non-lidl-osm",
   "scope": "Hungarian FMCG store network from OSM + optional overrides",
   "method_note": "Ez a verzió Lidl nélkül építi a bolthálózatot. ALDI, SPAR, Tesco, Auchan és Penny OSM/Overpass alapján frissül. Ha egy láncra 0 találat jön, a script megtartja a korábbi store-network-hu.json adott láncra vonatkozó adatait. Lidl külön, saját üzletlista alapján kerül majd be.",
@@ -2322,8 +2322,8 @@
       "area": "Kecskemét",
       "region": "Dél-Alföld",
       "address": "6000 Kecskemét, Szent István körút 30",
-      "lat": 46.911112,
-      "lon": 19.719531,
+      "lat": 46.911159,
+      "lon": 19.719541,
       "source": "openstreetmap_overpass",
       "osm_type": "way",
       "osm_id": 475381689,
@@ -3960,8 +3960,8 @@
       "area": "Üllő",
       "region": "n.a.",
       "address": "2225 Üllő, K-Sped körút 368",
-      "lat": 47.374107,
-      "lon": 19.364404,
+      "lat": 47.374135,
+      "lon": 19.364408,
       "source": "openstreetmap_overpass",
       "osm_type": "way",
       "osm_id": 626446702,
@@ -5003,6 +5003,27 @@
       ]
     },
     {
+      "store_id": "penny_budapest_penny_14423254528",
+      "company": "Penny",
+      "name": "Penny",
+      "city": "Budapest",
+      "area": "Budapest",
+      "region": "Közép-Magyarország",
+      "address": "1035 Budapest, Vihar utca 17",
+      "lat": 47.546242,
+      "lon": 19.038193,
+      "source": "openstreetmap_overpass",
+      "osm_type": "node",
+      "osm_id": 14423254528,
+      "brand": "Penny",
+      "operator": "",
+      "keywords": [
+        "Penny",
+        "Penny Budapest",
+        "1035 Budapest, Vihar utca 17"
+      ]
+    },
+    {
       "store_id": "penny_budapest_penny_27056405",
       "company": "Penny",
       "name": "Penny",
@@ -5231,6 +5252,27 @@
         "Penny",
         "Penny Budapest",
         "1203 Budapest, Topánka utca 7"
+      ]
+    },
+    {
+      "store_id": "penny_budapest_penny_261038038",
+      "company": "Penny",
+      "name": "Penny",
+      "city": "Budapest",
+      "area": "Budapest",
+      "region": "Közép-Magyarország",
+      "address": "1083 Budapest, Baross utca 111",
+      "lat": 47.488527,
+      "lon": 19.083077,
+      "source": "openstreetmap_overpass",
+      "osm_type": "way",
+      "osm_id": 261038038,
+      "brand": "Penny",
+      "operator": "",
+      "keywords": [
+        "Penny",
+        "Penny Budapest",
+        "1083 Budapest, Baross utca 111"
       ]
     },
     {
@@ -6893,6 +6935,27 @@
       ]
     },
     {
+      "store_id": "penny_siofok_penny_13339304583",
+      "company": "Penny",
+      "name": "Penny",
+      "city": "Siófok",
+      "area": "Siófok",
+      "region": "Dél-Dunántúl",
+      "address": "8600 Siófok, Fő tér 6",
+      "lat": 46.906268,
+      "lon": 18.051714,
+      "source": "openstreetmap_overpass",
+      "osm_type": "node",
+      "osm_id": 13339304583,
+      "brand": "Penny",
+      "operator": "Penny-Market Kft.",
+      "keywords": [
+        "Penny",
+        "Penny Siófok",
+        "8600 Siófok, Fő tér 6"
+      ]
+    },
+    {
       "store_id": "penny_solt_penny_231256060",
       "company": "Penny",
       "name": "Penny",
@@ -8146,27 +8209,6 @@
       "osm_id": 12809508311,
       "brand": "Penny",
       "operator": "",
-      "keywords": [
-        "Penny",
-        "Penny n.a.",
-        "n.a."
-      ]
-    },
-    {
-      "store_id": "penny_na_penny_13339304583",
-      "company": "Penny",
-      "name": "Penny",
-      "city": "n.a.",
-      "area": "n.a.",
-      "region": "n.a.",
-      "address": "n.a.",
-      "lat": 46.906268,
-      "lon": 18.051714,
-      "source": "openstreetmap_overpass",
-      "osm_type": "node",
-      "osm_id": 13339304583,
-      "brand": "Penny",
-      "operator": "Penny-Market Kft.",
       "keywords": [
         "Penny",
         "Penny n.a.",
