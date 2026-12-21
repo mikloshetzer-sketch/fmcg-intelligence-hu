@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:05:03Z",
+  "updated_at": "2026-12-21T13:23:29Z",
   "status": "ok",
   "source": "linkedin_public_jobs_search",
   "method": "non_login_public_search_best_effort",
@@ -8,12 +8,12 @@
     {
       "id": "auchan",
       "company": "Auchan",
-      "linkedin_active_ads_hint": 7,
+      "linkedin_active_ads_hint": 6,
       "category_scores": {
         "store": 0,
         "warehouse": 2,
         "management": 3,
-        "office": 7,
+        "office": 8,
         "expansion": 0
       },
       "dominant_signal": "logistics_recruitment_signal",
@@ -24,7 +24,7 @@
           "query": "Auchan Magyarország",
           "url": "https://www.linkedin.com/jobs/search/?keywords=Auchan+Magyarorsz%C3%A1g&location=Hungary",
           "status": "fetched",
-          "count_hint": 7,
+          "count_hint": 6,
           "category_scores": {
             "store": 0,
             "warehouse": 1,
@@ -42,7 +42,7 @@
             "store": 0,
             "warehouse": 1,
             "management": 2,
-            "office": 4,
+            "office": 5,
             "expansion": 0
           }
         }
@@ -51,41 +51,6 @@
     {
       "id": "lidl",
       "company": "Lidl",
-      "linkedin_active_ads_hint": 788,
-      "category_scores": {
-        "store": 1,
-        "warehouse": 3,
-        "management": 2,
-        "office": 5,
-        "expansion": 0
-      },
-      "dominant_signal": "logistics_recruitment_signal",
-      "source_confidence": "medium",
-      "source_note": "Publikus LinkedIn Jobs keresési oldal alapján. Nem belépett scraping, nem hivatalos API. Blokkolás esetén a jel alacsony megbízhatóságú.",
-      "queries": [
-        {
-          "query": "Lidl Magyarország",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=Lidl+Magyarorsz%C3%A1g&location=Hungary",
-          "status": "fetched",
-          "count_hint": 788,
-          "category_scores": {
-            "store": 1,
-            "warehouse": 3,
-            "management": 2,
-            "office": 5,
-            "expansion": 0
-          }
-        },
-        {
-          "query": "Lidl Hungary",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=Lidl+Hungary&location=Hungary",
-          "status": "fetch_failed"
-        }
-      ]
-    },
-    {
-      "id": "aldi",
-      "company": "ALDI",
       "linkedin_active_ads_hint": null,
       "category_scores": {
         "store": 0,
@@ -99,24 +64,24 @@
       "source_note": "Publikus LinkedIn Jobs keresési oldal alapján. Nem belépett scraping, nem hivatalos API. Blokkolás esetén a jel alacsony megbízhatóságú.",
       "queries": [
         {
-          "query": "ALDI Magyarország",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=ALDI+Magyarorsz%C3%A1g&location=Hungary",
+          "query": "Lidl Magyarország",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Lidl+Magyarorsz%C3%A1g&location=Hungary",
           "status": "fetch_failed"
         },
         {
-          "query": "ALDI Hungary",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=ALDI+Hungary&location=Hungary",
+          "query": "Lidl Hungary",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Lidl+Hungary&location=Hungary",
           "status": "fetch_failed"
         }
       ]
     },
     {
-      "id": "spar",
-      "company": "SPAR",
-      "linkedin_active_ads_hint": 3,
+      "id": "aldi",
+      "company": "ALDI",
+      "linkedin_active_ads_hint": 927,
       "category_scores": {
         "store": 0,
-        "warehouse": 1,
+        "warehouse": 0,
         "management": 2,
         "office": 4,
         "expansion": 0
@@ -126,9 +91,52 @@
       "source_note": "Publikus LinkedIn Jobs keresési oldal alapján. Nem belépett scraping, nem hivatalos API. Blokkolás esetén a jel alacsony megbízhatóságú.",
       "queries": [
         {
+          "query": "ALDI Magyarország",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=ALDI+Magyarorsz%C3%A1g&location=Hungary",
+          "status": "fetch_failed"
+        },
+        {
+          "query": "ALDI Hungary",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=ALDI+Hungary&location=Hungary",
+          "status": "fetched",
+          "count_hint": 927,
+          "category_scores": {
+            "store": 0,
+            "warehouse": 0,
+            "management": 2,
+            "office": 4,
+            "expansion": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "spar",
+      "company": "SPAR",
+      "linkedin_active_ads_hint": 4,
+      "category_scores": {
+        "store": 1,
+        "warehouse": 2,
+        "management": 4,
+        "office": 7,
+        "expansion": 0
+      },
+      "dominant_signal": "logistics_recruitment_signal",
+      "source_confidence": "medium",
+      "source_note": "Publikus LinkedIn Jobs keresési oldal alapján. Nem belépett scraping, nem hivatalos API. Blokkolás esetén a jel alacsony megbízhatóságú.",
+      "queries": [
+        {
           "query": "SPAR Magyarország",
           "url": "https://www.linkedin.com/jobs/search/?keywords=SPAR+Magyarorsz%C3%A1g&location=Hungary",
-          "status": "fetch_failed"
+          "status": "fetched",
+          "count_hint": 4,
+          "category_scores": {
+            "store": 1,
+            "warehouse": 1,
+            "management": 2,
+            "office": 3,
+            "expansion": 0
+          }
         },
         {
           "query": "SPAR Hungary",
@@ -150,20 +158,28 @@
       "company": "Tesco",
       "linkedin_active_ads_hint": 1,
       "category_scores": {
-        "store": 1,
-        "warehouse": 1,
-        "management": 1,
-        "office": 5,
+        "store": 0,
+        "warehouse": 2,
+        "management": 2,
+        "office": 10,
         "expansion": 0
       },
-      "dominant_signal": "weak_signal",
+      "dominant_signal": "logistics_recruitment_signal",
       "source_confidence": "medium",
       "source_note": "Publikus LinkedIn Jobs keresési oldal alapján. Nem belépett scraping, nem hivatalos API. Blokkolás esetén a jel alacsony megbízhatóságú.",
       "queries": [
         {
           "query": "Tesco Magyarország",
           "url": "https://www.linkedin.com/jobs/search/?keywords=Tesco+Magyarorsz%C3%A1g&location=Hungary",
-          "status": "fetch_failed"
+          "status": "fetched",
+          "count_hint": 1,
+          "category_scores": {
+            "store": 0,
+            "warehouse": 1,
+            "management": 1,
+            "office": 5,
+            "expansion": 0
+          }
         },
         {
           "query": "Tesco Hungary",
@@ -171,7 +187,7 @@
           "status": "fetched",
           "count_hint": 1,
           "category_scores": {
-            "store": 1,
+            "store": 0,
             "warehouse": 1,
             "management": 1,
             "office": 5,
@@ -183,16 +199,16 @@
     {
       "id": "penny",
       "company": "Penny",
-      "linkedin_active_ads_hint": 2,
+      "linkedin_active_ads_hint": null,
       "category_scores": {
-        "store": 1,
+        "store": 0,
         "warehouse": 0,
-        "management": 3,
-        "office": 4,
+        "management": 0,
+        "office": 0,
         "expansion": 0
       },
-      "dominant_signal": "management_recruitment_signal",
-      "source_confidence": "medium",
+      "dominant_signal": "no_signal",
+      "source_confidence": "low",
       "source_note": "Publikus LinkedIn Jobs keresési oldal alapján. Nem belépett scraping, nem hivatalos API. Blokkolás esetén a jel alacsony megbízhatóságú.",
       "queries": [
         {
@@ -203,15 +219,7 @@
         {
           "query": "Penny Market Hungary",
           "url": "https://www.linkedin.com/jobs/search/?keywords=Penny+Market+Hungary&location=Hungary",
-          "status": "fetched",
-          "count_hint": 2,
-          "category_scores": {
-            "store": 1,
-            "warehouse": 0,
-            "management": 3,
-            "office": 4,
-            "expansion": 0
-          }
+          "status": "fetch_failed"
         }
       ]
     }
