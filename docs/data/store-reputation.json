@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:37:48.446136+00:00",
+  "updated_at": "2026-12-23T06:31:33.003846+00:00",
   "version": "store-reputation-layer-v1.1-fast",
   "scope": "Hungarian FMCG store-level reputation signal",
   "method_note": "Áruházi reputációs jelzőréteg. Nyílt Google News RSS keresések alapján dolgozik. Nem Google Reviews scraping és nem teljes vásárlói értékelési adatbázis.",
@@ -7,8 +7,8 @@
     {
       "company": "Auchan",
       "stores": 5,
-      "store_mentions": 3,
-      "review_signal_index": 8.0,
+      "store_mentions": 4,
+      "review_signal_index": 11.0,
       "negative_stores": 1,
       "positive_stores": 0,
       "dominant_store_topic": "árak és akciók"
@@ -110,17 +110,33 @@
       "area": "Maglód",
       "lat": 47.4462,
       "lon": 19.3528,
-      "store_mentions": 2,
-      "review_signal_index": 25,
+      "store_mentions": 3,
+      "review_signal_index": 40,
       "review_sentiment": "negative",
       "dominant_store_topic": "árak és akciók",
       "top_store_topics": [
         {
           "topic": "árak és akciók",
+          "score": 2
+        },
+        {
+          "topic": "kassza és várakozás",
           "score": 1
         }
       ],
       "latest_items": [
+        {
+          "id": "ecae389a2f5d2331",
+          "source": "google_news_rss",
+          "store_id": "auchan_maglod",
+          "company": "Auchan",
+          "store_name": "Auchan Maglód",
+          "title": "Vár az Auchan Korzó Autósmozi Maglódon: Ingyenes vetítés és popcorn a csillagos ég alatt - BudaPestkörnyéke.hu",
+          "summary": "Vár az Auchan Korzó Autósmozi Maglódon: Ingyenes vetítés és popcorn a csillagos ég alatt BudaPestkörnyéke.hu",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlNoMUJwd2RDV2FuY2hOQlpSaUZrRUotcC0xQVdFMHp4WUR1anZkd0JzYUNweGNISWNCWjVkNlFiZkNKZmF1Sm1LRGFQTGdiYUhaLU55eF9sRFlTcU5KWGJ1WUVhUEFZSk11THpHWVRYRjhlaEJGSXNEeEwtX2lCLTFRUXd1MWllckJwVndwaDM2RjBCTmRKblBmQzh0Nm83czhhdmhENE5fSGwyZFl3bFV0eHZzc03SAbwBQVVfeXFMUGlacmpTWm1nMFJDRDFCa0wtOWJUc2Y4MDNfNnQ0SGNRaXZySjNETlV6aWNYOWdTcWZuNGdxeEpqbXlydGNPNHVVX2tCdVk3bVhNY0F6UkJDTFZqaFpaQ0g4VEFfTC1iR1JoenNIVXdHckxFaHNRWWU4YWl0TUNvSklNUm9UeWJEQW4yZnYzX2pCVEVDb2FVaDUxLW9sWEVCWTZUeVFaREhZUjRGNWN5YzgwYnhIS1kycFl4THU?oc=5",
+          "published": "Tue, 11 Aug 2026 07:00:00 GMT",
+          "query": "\"Auchan Maglód\" vélemény"
+        },
         {
           "id": "e805f69778c44e11",
           "source": "google_news_rss",
@@ -134,16 +150,16 @@
           "query": "\"Auchan Maglód\" vélemény"
         },
         {
-          "id": "ecae389a2f5d2331",
+          "id": "ead447378abbd8e9",
           "source": "google_news_rss",
           "store_id": "auchan_maglod",
           "company": "Auchan",
           "store_name": "Auchan Maglód",
-          "title": "Vár az Auchan Korzó Autósmozi Maglódon: Ingyenes vetítés és popcorn a csillagos ég alatt - BudaPestkörnyéke.hu",
-          "summary": "Vár az Auchan Korzó Autósmozi Maglódon: Ingyenes vetítés és popcorn a csillagos ég alatt BudaPestkörnyéke.hu",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlNoMUJwd2RDV2FuY2hOQlpSaUZrRUotcC0xQVdFMHp4WUR1anZkd0JzYUNweGNISWNCWjVkNlFiZkNKZmF1Sm1LRGFQTGdiYUhaLU55eF9sRFlTcU5KWGJ1WUVhUEFZSk11THpHWVRYRjhlaEJGSXNEeEwtX2lCLTFRUXd1MWllckJwVndwaDM2RjBCTmRKblBmQzh0Nm83czhhdmhENE5fSGwyZFl3bFV0eHZzc03SAbwBQVVfeXFMUGlacmpTWm1nMFJDRDFCa0wtOWJUc2Y4MDNfNnQ0SGNRaXZySjNETlV6aWNYOWdTcWZuNGdxeEpqbXlydGNPNHVVX2tCdVk3bVhNY0F6UkJDTFZqaFpaQ0g4VEFfTC1iR1JoenNIVXdHckxFaHNRWWU4YWl0TUNvSklNUm9UeWJEQW4yZnYzX2pCVEVDb2FVaDUxLW9sWEVCWTZUeVFaREhZUjRGNWN5YzgwYnhIS1kycFl4THU?oc=5",
-          "published": "Tue, 11 Aug 2026 07:00:00 GMT",
-          "query": "\"Auchan Maglód\" vélemény"
+          "title": "Rosszul lett a pénztárnál és meghalt egy idős férfi a maglódi Auchanban – a helyszínre mentőhelikopter érkezett - BudaPestkörnyéke.hu",
+          "summary": "Rosszul lett a pénztárnál és meghalt egy idős férfi a maglódi Auchanban – a helyszínre mentőhelikopter érkezett BudaPestkörnyéke.hu",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQy13X3RnV20tM3ZVc0FDVy1QNDBsRWFUQS1NMERwOFoyQS0xc2pNUWNiLWtER2NULXREaW9WRTVXY1YwdG5DQkFJYm4xcGJ4R1g5VDNmMzU0eVozSmVFSzI3SVJtVkpBdmpqZDBSMXFJR0czYVhQU1FjT0VtaU4xQXhKQ3dsbjFENnBqM3FHQm5EZ2VXWGR3Y3hPdG1Ic2NIdzNhcGhrQ3drT0JGMVpQRVA3YllkOGNOUWNfSW1RcllZaVhUWEIwS2E0OGEybm9RVGJwNNIB2gFBVV95cUxNUXNXN2xuMjY1Q1RxLXZfalZFenktR3JBcG5KRWJGUi01UlNHdDV3MWNqUnlVeUE5c2VtWTZ1YXY3QmlQWTRGbndRMlh5OGM1Q1M0WUVkOG9jbkozOGhFVnFCdDltNzBzZE5IQ1hGdG1DNUFJZnhzb2dueDhZMUJOZkhVaHI0bjVVd0J3QXNneFFwQ01Id1dXZHZrV3JYQUctY2pQaUVDM2xDandLSnVfLThPdHY5Q014T3ZBRDVwQURFeVdEZzNVX09NR0tNOTZpZGQ3aFJOTFU3dw?oc=5",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "query": "\"Auchan Maglod\" vélemény"
         }
       ],
       "method_note": "Áruházi reputációs jelzőréteg nyílt Google News RSS keresésekből. Nem Google Reviews scraping, nem teljes vásárlói review-adatbázis.",
