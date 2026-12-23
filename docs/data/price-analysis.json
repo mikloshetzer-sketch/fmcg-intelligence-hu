@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T10:52:50Z",
+  "updated_at": "2026-12-23T11:00:02Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "method": "product-level price leadership and spread analysis",
   "cheapest_count": [
     {
       "company": "Auchan",
-      "count": 10
+      "count": 9
     },
     {
       "company": "Lidl",
@@ -22,7 +22,7 @@
     },
     {
       "company": "Penny",
-      "count": 2
+      "count": 3
     },
     {
       "company": "Tesco",
@@ -58,8 +58,8 @@
   "value_scores": [
     {
       "company": "Lidl",
-      "price_index": 92,
-      "value_score": 108,
+      "price_index": 93,
+      "value_score": 107,
       "index_coverage": 24
     },
     {
@@ -70,15 +70,15 @@
     },
     {
       "company": "ALDI",
-      "price_index": 99,
-      "value_score": 101,
+      "price_index": 100,
+      "value_score": 100,
       "index_coverage": 24
     },
     {
       "company": "SPAR",
       "price_index": 102,
       "value_score": 98,
-      "index_coverage": 23
+      "index_coverage": 24
     },
     {
       "company": "Tesco",
@@ -88,8 +88,8 @@
     },
     {
       "company": "Penny",
-      "price_index": 109,
-      "value_score": 91,
+      "price_index": 108,
+      "value_score": 92,
       "index_coverage": 25
     }
   ],
@@ -180,27 +180,27 @@
         },
         {
           "company": "Auchan",
-          "category_index": 97,
+          "category_index": 98,
           "coverage": 3
         },
         {
           "company": "SPAR",
-          "category_index": 97,
+          "category_index": 99,
           "coverage": 2
         },
         {
           "company": "ALDI",
-          "category_index": 100,
-          "coverage": 3
-        },
-        {
-          "company": "Tesco",
           "category_index": 101,
           "coverage": 3
         },
         {
+          "company": "Tesco",
+          "category_index": 102,
+          "coverage": 3
+        },
+        {
           "company": "Penny",
-          "category_index": 124,
+          "category_index": 119,
           "coverage": 3
         }
       ]
@@ -253,29 +253,29 @@
           "coverage": 4
         },
         {
-          "company": "Lidl",
-          "category_index": 96,
-          "coverage": 4
-        },
-        {
           "company": "ALDI",
           "category_index": 97,
           "coverage": 4
         },
         {
+          "company": "Lidl",
+          "category_index": 99,
+          "coverage": 4
+        },
+        {
           "company": "Tesco",
-          "category_index": 101,
+          "category_index": 100,
           "coverage": 4
         },
         {
           "company": "Penny",
-          "category_index": 103,
+          "category_index": 102,
           "coverage": 4
         },
         {
           "company": "SPAR",
-          "category_index": 111,
-          "coverage": 3
+          "category_index": 107,
+          "coverage": 4
         }
       ]
     },
@@ -318,9 +318,14 @@
     },
     {
       "category": "Tejtermék",
-      "leader": "SPAR",
+      "leader": "Penny",
       "leader_index": 97,
       "ranking": [
+        {
+          "company": "Penny",
+          "category_index": 97,
+          "coverage": 5
+        },
         {
           "company": "SPAR",
           "category_index": 97,
@@ -333,11 +338,6 @@
         },
         {
           "company": "Lidl",
-          "category_index": 98,
-          "coverage": 5
-        },
-        {
-          "company": "Penny",
           "category_index": 98,
           "coverage": 5
         },
@@ -435,7 +435,7 @@
       "cheapest_price": 399.0,
       "most_expensive_company": "Auchan",
       "most_expensive_price": 749.0,
-      "average_price": 654.76,
+      "average_price": 638.09,
       "spread_pct": 87.72,
       "competition_intensity": "nagy árszórás",
       "coverage": 6
@@ -459,7 +459,7 @@
       "cheapest_price": 1249.0,
       "most_expensive_company": "SPAR",
       "most_expensive_price": 1954.44,
-      "average_price": 1647.61,
+      "average_price": 1686.55,
       "spread_pct": 56.48,
       "competition_intensity": "nagy árszórás",
       "coverage": 6
@@ -573,6 +573,18 @@
       "coverage": 6
     },
     {
+      "product": "Trappista sajt",
+      "category": "Tejtermék",
+      "cheapest_company": "Penny",
+      "cheapest_price": 2199.0,
+      "most_expensive_company": "Tesco",
+      "most_expensive_price": 2570.0,
+      "average_price": 2382.67,
+      "spread_pct": 16.87,
+      "competition_intensity": "nagy árszórás",
+      "coverage": 6
+    },
+    {
       "product": "Tojás",
       "category": "Frissáru",
       "cheapest_company": "Penny",
@@ -593,18 +605,6 @@
       "most_expensive_price": 296.0,
       "average_price": 289.17,
       "spread_pct": 11.7,
-      "competition_intensity": "közepes árverseny",
-      "coverage": 6
-    },
-    {
-      "product": "Trappista sajt",
-      "category": "Tejtermék",
-      "cheapest_company": "Auchan",
-      "cheapest_price": 2357.0,
-      "most_expensive_company": "Tesco",
-      "most_expensive_price": 2570.0,
-      "average_price": 2414.5,
-      "spread_pct": 9.04,
       "competition_intensity": "közepes árverseny",
       "coverage": 6
     },
@@ -651,10 +651,10 @@
       "cheapest_price": 2882.0,
       "most_expensive_company": "Tesco",
       "most_expensive_price": 3000.0,
-      "average_price": 2975.8,
+      "average_price": 2979.46,
       "spread_pct": 4.09,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 6
     },
     {
       "product": "Étolaj",
@@ -800,6 +800,13 @@
       "coverage": 6
     },
     {
+      "product": "Trappista sajt",
+      "category": "Tejtermék",
+      "spread_pct": 16.87,
+      "competition_intensity": "nagy árszórás",
+      "coverage": 6
+    },
+    {
       "product": "Tojás",
       "category": "Frissáru",
       "spread_pct": 14.72,
@@ -810,13 +817,6 @@
       "product": "ESL tej 2,8%",
       "category": "Tejtermék",
       "spread_pct": 11.7,
-      "competition_intensity": "közepes árverseny",
-      "coverage": 6
-    },
-    {
-      "product": "Trappista sajt",
-      "category": "Tejtermék",
-      "spread_pct": 9.04,
       "competition_intensity": "közepes árverseny",
       "coverage": 6
     },
@@ -846,7 +846,7 @@
       "category": "Húsáru",
       "spread_pct": 4.09,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 6
     },
     {
       "product": "Étolaj",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:52:50Z",
+  "updated_at": "2026-12-23T11:00:02Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "basket_size": 25,
@@ -242,7 +242,7 @@
       "expected_unit": "kg",
       "prices": {
         "SPAR": 2390.0,
-        "Penny": 2390.0,
+        "Penny": 2199.0,
         "Auchan": 2357.0,
         "ALDI": 2390.0,
         "Lidl": 2390.0,
@@ -262,8 +262,8 @@
         "Penny": {
           "source_product_id": "penny-1251",
           "source_product_name": "Sissy trappista sajt egész kg",
-          "amount": 2390.0,
-          "unit_amount": 2390.0,
+          "amount": 2199.0,
+          "unit_amount": 2199.0,
           "unit": "kg",
           "unit_title": "db",
           "packaging": "1",
@@ -550,9 +550,9 @@
       "expected_unit": "kg",
       "prices": {
         "ALDI": 1249.0,
-        "Lidl": 1499.0,
         "SPAR": 1954.44,
         "Auchan": 1699.0,
+        "Lidl": 1732.67,
         "Penny": 1735.45,
         "Tesco": 1748.75
       },
@@ -564,16 +564,6 @@
           "unit_amount": 1249.0,
           "unit": "kg",
           "unit_title": "csomag",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Lidl": {
-          "source_product_id": "lidl-0005545",
-          "source_product_name": "Húsfarm XXL Sertés darálthús 30%,  1000g",
-          "amount": 1499.0,
-          "unit_amount": 1499.0,
-          "unit": "kg",
-          "unit_title": "kg",
           "packaging": "1",
           "price_type": "NORMAL"
         },
@@ -595,6 +585,16 @@
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
+          "price_type": "NORMAL"
+        },
+        "Lidl": {
+          "source_product_id": "lidl-0201483",
+          "source_product_name": "Metzgerfrisch Friss sertés darálthús 30%  zsírtartalommal, 1500g",
+          "amount": 2599.0,
+          "unit_amount": 1732.67,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1.5",
           "price_type": "NORMAL"
         },
         "Penny": {
@@ -704,8 +704,9 @@
       "expected_unit": "kg",
       "prices": {
         "Auchan": 2882.0,
-        "Lidl": 2999.0,
+        "SPAR": 2997.78,
         "ALDI": 2999.0,
+        "Lidl": 2999.0,
         "Penny": 2999.0,
         "Tesco": 3000.0
       },
@@ -720,9 +721,19 @@
           "packaging": "0.45",
           "price_type": "NORMAL"
         },
-        "Lidl": {
-          "source_product_id": "2884940000000",
-          "source_product_name": "Pulykamell  kg",
+        "SPAR": {
+          "source_product_id": "5995885813959",
+          "source_product_name": "Gallio pulykamellfilé 450 g",
+          "amount": 1349.0,
+          "unit_amount": 2997.78,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "0.45",
+          "price_type": "NORMAL"
+        },
+        "ALDI": {
+          "source_product_id": "aldi-467447",
+          "source_product_name": "Húsmester pulykamellfilé kg vákuumcsomagolt",
           "amount": 2999.0,
           "unit_amount": 2999.0,
           "unit": "kg",
@@ -730,9 +741,9 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
-        "ALDI": {
-          "source_product_id": "aldi-467447",
-          "source_product_name": "Húsmester pulykamellfilé kg vákuumcsomagolt",
+        "Lidl": {
+          "source_product_id": "lidl-0006908",
+          "source_product_name": "Húsfarm Friss pulykamellfilé csont és bőr nélkül , kg ",
           "amount": 2999.0,
           "unit_amount": 2999.0,
           "unit": "kg",
@@ -761,7 +772,7 @@
           "price_type": "NORMAL"
         }
       },
-      "coverage": 5
+      "coverage": 6
     },
     {
       "id": "28",
@@ -836,10 +847,10 @@
       "expected_unit": "kg",
       "prices": {
         "Lidl": 399.0,
+        "Penny": 599.0,
         "SPAR": 683.56,
         "Tesco": 699.0,
         "ALDI": 699.0,
-        "Penny": 699.0,
         "Auchan": 749.0
       },
       "selected_products": {
@@ -848,6 +859,16 @@
           "source_product_name": "Banán kg",
           "amount": 399.0,
           "unit_amount": 399.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
+        "Penny": {
+          "source_product_id": "penny-302",
+          "source_product_name": "Banán lédig kg",
+          "amount": 599.0,
+          "unit_amount": 599.0,
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
@@ -876,16 +897,6 @@
         "ALDI": {
           "source_product_id": "aldi-166908",
           "source_product_name": "Banán lédig",
-          "amount": 699.0,
-          "unit_amount": 699.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Penny": {
-          "source_product_id": "penny-302",
-          "source_product_name": "Banán lédig kg",
           "amount": 699.0,
           "unit_amount": 699.0,
           "unit": "kg",
@@ -1039,7 +1050,7 @@
         },
         "Penny": {
           "source_product_id": "penny-298",
-          "source_product_name": "Magyar fürtös paradicsom lé  kg",
+          "source_product_name": "Fürtös paradicsom lédig kg",
           "amount": 899.0,
           "unit_amount": 899.0,
           "unit": "kg",
@@ -1568,7 +1579,7 @@
         },
         "Penny": {
           "source_product_id": "5998571525020",
-          "source_product_name": "Diamant Kristálycukor 1kg",
+          "source_product_name": "Diamant kristálycukor",
           "amount": 315.0,
           "unit_amount": 315.0,
           "unit": "kg",
