@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T11:00:06Z",
+  "updated_at": "2026-12-25T11:10:52Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "method": "product-level price leadership and spread analysis",
   "cheapest_count": [
     {
       "company": "Auchan",
-      "count": 11
+      "count": 10
     },
     {
       "company": "Lidl",
@@ -14,80 +14,80 @@
     },
     {
       "company": "Tesco",
-      "count": 4
+      "count": 5
     },
     {
       "company": "ALDI",
-      "count": 3
-    },
-    {
-      "company": "SPAR",
-      "count": 2
+      "count": 4
     },
     {
       "company": "Penny",
+      "count": 0
+    },
+    {
+      "company": "SPAR",
       "count": 0
     }
   ],
   "most_expensive_count": [
     {
       "company": "Tesco",
-      "count": 8
-    },
-    {
-      "company": "SPAR",
-      "count": 7
-    },
-    {
-      "company": "ALDI",
-      "count": 5
+      "count": 12
     },
     {
       "company": "Auchan",
+      "count": 5
+    },
+    {
+      "company": "ALDI",
       "count": 4
     },
     {
       "company": "Lidl",
-      "count": 1
+      "count": 3
     },
     {
       "company": "Penny",
+      "count": 0
+    },
+    {
+      "company": "SPAR",
       "count": 0
     }
   ],
   "value_scores": [
     {
       "company": "Lidl",
-      "price_index": 91,
-      "value_score": 109,
+      "price_index": 95,
+      "value_score": 105,
       "index_coverage": 24
     },
     {
       "company": "Auchan",
-      "price_index": 94,
-      "value_score": 106,
-      "index_coverage": 25
+      "price_index": 101,
+      "value_score": 99,
+      "index_coverage": 24
     },
     {
       "company": "ALDI",
-      "price_index": 98,
-      "value_score": 102,
+      "price_index": 102,
+      "value_score": 98,
       "index_coverage": 23
     },
     {
       "company": "Tesco",
-      "price_index": 102,
-      "value_score": 98,
-      "index_coverage": 25
-    },
-    {
-      "company": "SPAR",
-      "price_index": 120,
-      "value_score": 80,
-      "index_coverage": 18
+      "price_index": 103,
+      "value_score": 97,
+      "index_coverage": 24
     },
     {
       "company": "Penny",
+      "price_index": null,
+      "value_score": null,
+      "index_coverage": 0
+    },
+    {
+      "company": "SPAR",
       "price_index": null,
       "value_score": null,
       "index_coverage": 0
@@ -96,32 +96,27 @@
   "category_leaders": [
     {
       "category": "Alapélelmiszer",
-      "leader": "ALDI",
+      "leader": "Lidl",
       "leader_index": 99,
       "ranking": [
-        {
-          "company": "ALDI",
-          "category_index": 99,
-          "coverage": 4
-        },
-        {
-          "company": "Auchan",
-          "category_index": 99,
-          "coverage": 5
-        },
         {
           "company": "Lidl",
           "category_index": 99,
           "coverage": 5
         },
         {
-          "company": "Tesco",
+          "company": "ALDI",
+          "category_index": 100,
+          "coverage": 4
+        },
+        {
+          "company": "Auchan",
           "category_index": 100,
           "coverage": 5
         },
         {
-          "company": "SPAR",
-          "category_index": 103,
+          "company": "Tesco",
+          "category_index": 101,
           "coverage": 5
         }
       ]
@@ -129,31 +124,26 @@
     {
       "category": "Frissáru",
       "leader": "Lidl",
-      "leader_index": 82,
+      "leader_index": 94,
       "ranking": [
         {
           "company": "Lidl",
-          "category_index": 82,
-          "coverage": 1
-        },
-        {
-          "company": "ALDI",
-          "category_index": 85,
-          "coverage": 1
-        },
-        {
-          "company": "Auchan",
-          "category_index": 89,
-          "coverage": 1
-        },
-        {
-          "company": "Tesco",
           "category_index": 94,
           "coverage": 1
         },
         {
-          "company": "SPAR",
-          "category_index": 149,
+          "company": "ALDI",
+          "category_index": 97,
+          "coverage": 1
+        },
+        {
+          "company": "Auchan",
+          "category_index": 102,
+          "coverage": 1
+        },
+        {
+          "company": "Tesco",
+          "category_index": 108,
           "coverage": 1
         }
       ]
@@ -170,13 +160,8 @@
         },
         {
           "company": "Auchan",
-          "category_index": 103,
+          "category_index": 104,
           "coverage": 3
-        },
-        {
-          "company": "SPAR",
-          "category_index": 103,
-          "coverage": 2
         },
         {
           "company": "ALDI",
@@ -185,40 +170,35 @@
         },
         {
           "company": "Tesco",
-          "category_index": 105,
+          "category_index": 106,
           "coverage": 3
         }
       ]
     },
     {
       "category": "Háztartás",
-      "leader": "Auchan",
-      "leader_index": 47,
+      "leader": "Tesco",
+      "leader_index": 55,
       "ranking": [
         {
-          "company": "Auchan",
-          "category_index": 47,
-          "coverage": 2
+          "company": "Tesco",
+          "category_index": 55,
+          "coverage": 1
         },
         {
           "company": "ALDI",
-          "category_index": 48,
+          "category_index": 105,
+          "coverage": 1
+        },
+        {
+          "company": "Auchan",
+          "category_index": 108,
           "coverage": 1
         },
         {
           "company": "Lidl",
-          "category_index": 60,
+          "category_index": 132,
           "coverage": 1
-        },
-        {
-          "company": "Tesco",
-          "category_index": 81,
-          "coverage": 2
-        },
-        {
-          "company": "SPAR",
-          "category_index": 218,
-          "coverage": 2
         }
       ]
     },
@@ -270,11 +250,6 @@
           "coverage": 1
         },
         {
-          "company": "SPAR",
-          "category_index": 100,
-          "coverage": 1
-        },
-        {
           "company": "Tesco",
           "category_index": 100,
           "coverage": 1
@@ -284,31 +259,26 @@
     {
       "category": "Tejtermék",
       "leader": "ALDI",
-      "leader_index": 95,
+      "leader_index": 97,
       "ranking": [
         {
           "company": "ALDI",
-          "category_index": 95,
-          "coverage": 5
-        },
-        {
-          "company": "Lidl",
-          "category_index": 95,
-          "coverage": 5
-        },
-        {
-          "company": "Auchan",
           "category_index": 97,
           "coverage": 5
         },
         {
-          "company": "SPAR",
-          "category_index": 106,
+          "company": "Lidl",
+          "category_index": 97,
+          "coverage": 5
+        },
+        {
+          "company": "Auchan",
+          "category_index": 98,
           "coverage": 5
         },
         {
           "company": "Tesco",
-          "category_index": 106,
+          "category_index": 108,
           "coverage": 5
         }
       ]
@@ -316,31 +286,26 @@
     {
       "category": "Zöldség",
       "leader": "Lidl",
-      "leader_index": 81,
+      "leader_index": 79,
       "ranking": [
         {
           "company": "Lidl",
-          "category_index": 81,
-          "coverage": 4
-        },
-        {
-          "company": "Auchan",
-          "category_index": 96,
+          "category_index": 79,
           "coverage": 4
         },
         {
           "company": "ALDI",
+          "category_index": 104,
+          "coverage": 4
+        },
+        {
+          "company": "Auchan",
           "category_index": 107,
           "coverage": 4
         },
         {
-          "company": "SPAR",
-          "category_index": 111,
-          "coverage": 2
-        },
-        {
           "company": "Tesco",
-          "category_index": 111,
+          "category_index": 110,
           "coverage": 4
         }
       ]
@@ -348,40 +313,28 @@
   ],
   "product_leaders": [
     {
-      "product": "Folyékony mosószer",
-      "category": "Háztartás",
-      "cheapest_company": "Tesco",
-      "cheapest_price": 174.96,
-      "most_expensive_company": "SPAR",
-      "most_expensive_price": 2229.05,
-      "average_price": 698.87,
-      "spread_pct": 1174.07,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Toalettpapír",
-      "category": "Háztartás",
-      "cheapest_company": "Auchan",
-      "cheapest_price": 41.0,
-      "most_expensive_company": "Tesco",
-      "most_expensive_price": 124.94,
-      "average_price": 90.73,
-      "spread_pct": 204.73,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 3
-    },
-    {
       "product": "Paradicsom",
       "category": "Zöldség",
       "cheapest_company": "Lidl",
       "cheapest_price": 499.0,
       "most_expensive_company": "Tesco",
       "most_expensive_price": 1319.0,
-      "average_price": 902.4,
+      "average_price": 878.25,
       "spread_pct": 164.33,
       "competition_intensity": "nagy árszórás",
-      "coverage": 5
+      "coverage": 4
+    },
+    {
+      "product": "Folyékony mosószer",
+      "category": "Háztartás",
+      "cheapest_company": "Tesco",
+      "cheapest_price": 174.96,
+      "most_expensive_company": "Lidl",
+      "most_expensive_price": 416.25,
+      "average_price": 316.33,
+      "spread_pct": 137.92,
+      "competition_intensity": "nagy árszórás",
+      "coverage": 4
     },
     {
       "product": "Banán",
@@ -390,22 +343,10 @@
       "cheapest_price": 399.0,
       "most_expensive_company": "Auchan",
       "most_expensive_price": 749.0,
-      "average_price": 649.0,
+      "average_price": 636.5,
       "spread_pct": 87.72,
       "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Tojás",
-      "category": "Frissáru",
-      "cheapest_company": "Lidl",
-      "cheapest_price": 49.9,
-      "most_expensive_company": "SPAR",
-      "most_expensive_price": 89.9,
-      "average_price": 60.52,
-      "spread_pct": 80.16,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Vöröshagyma",
@@ -422,62 +363,26 @@
     {
       "product": "Étkezési burgonya",
       "category": "Zöldség",
-      "cheapest_company": "Auchan",
-      "cheapest_price": 185.0,
-      "most_expensive_company": "ALDI",
-      "most_expensive_price": 275.0,
-      "average_price": 212.25,
-      "spread_pct": 48.65,
+      "cheapest_company": "Tesco",
+      "cheapest_price": 194.5,
+      "most_expensive_company": "Auchan",
+      "most_expensive_price": 293.0,
+      "average_price": 239.25,
+      "spread_pct": 50.64,
       "competition_intensity": "nagy árszórás",
       "coverage": 4
     },
     {
-      "product": "ESL tej 2,8%",
-      "category": "Tejtermék",
-      "cheapest_company": "Auchan",
-      "cheapest_price": 265.0,
-      "most_expensive_company": "SPAR",
-      "most_expensive_price": 379.0,
-      "average_price": 306.0,
-      "spread_pct": 43.02,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
       "product": "Vaj",
       "category": "Tejtermék",
-      "cheapest_company": "SPAR",
+      "cheapest_company": "ALDI",
       "cheapest_price": 1836.0,
       "most_expensive_company": "Tesco",
       "most_expensive_price": 2395.0,
-      "average_price": 2019.8,
+      "average_price": 2065.75,
       "spread_pct": 30.45,
       "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Zöldpaprika",
-      "category": "Zöldség",
-      "cheapest_company": "ALDI",
-      "cheapest_price": 998.67,
-      "most_expensive_company": "SPAR",
-      "most_expensive_price": 1299.0,
-      "average_price": 1161.27,
-      "spread_pct": 30.07,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Trappista sajt",
-      "category": "Tejtermék",
-      "cheapest_company": "Auchan",
-      "cheapest_price": 2357.0,
-      "most_expensive_company": "SPAR",
-      "most_expensive_price": 2905.71,
-      "average_price": 2522.54,
-      "spread_pct": 23.28,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Csirkemellfilé",
@@ -504,28 +409,28 @@
       "coverage": 4
     },
     {
+      "product": "Zöldpaprika",
+      "category": "Zöldség",
+      "cheapest_company": "ALDI",
+      "cheapest_price": 998.67,
+      "most_expensive_company": "Lidl",
+      "most_expensive_price": 1198.67,
+      "average_price": 1126.84,
+      "spread_pct": 20.03,
+      "competition_intensity": "nagy árszórás",
+      "coverage": 4
+    },
+    {
       "product": "Natúr joghurt",
       "category": "Tejtermék",
       "cheapest_company": "ALDI",
       "cheapest_price": 428.57,
       "most_expensive_company": "Tesco",
       "most_expensive_price": 506.67,
-      "average_price": 450.16,
+      "average_price": 448.2,
       "spread_pct": 18.22,
       "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Száraztészta",
-      "category": "Alapélelmiszer",
-      "cheapest_company": "Auchan",
-      "cheapest_price": 610.0,
-      "most_expensive_company": "SPAR",
-      "most_expensive_price": 710.0,
-      "average_price": 645.6,
-      "spread_pct": 16.39,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Alma",
@@ -540,28 +445,64 @@
       "coverage": 4
     },
     {
+      "product": "Tojás",
+      "category": "Frissáru",
+      "cheapest_company": "Lidl",
+      "cheapest_price": 49.9,
+      "most_expensive_company": "Tesco",
+      "most_expensive_price": 57.17,
+      "average_price": 53.17,
+      "spread_pct": 14.56,
+      "competition_intensity": "közepes árverseny",
+      "coverage": 4
+    },
+    {
       "product": "Citrom",
       "category": "Gyümölcs",
-      "cheapest_company": "SPAR",
+      "cheapest_company": "Auchan",
       "cheapest_price": 799.0,
       "most_expensive_company": "ALDI",
       "most_expensive_price": 899.0,
-      "average_price": 819.0,
+      "average_price": 824.0,
       "spread_pct": 12.52,
       "competition_intensity": "közepes árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
-      "product": "Finomliszt",
+      "product": "ESL tej 2,8%",
+      "category": "Tejtermék",
+      "cheapest_company": "Auchan",
+      "cheapest_price": 265.0,
+      "most_expensive_company": "Tesco",
+      "most_expensive_price": 296.0,
+      "average_price": 287.75,
+      "spread_pct": 11.7,
+      "competition_intensity": "közepes árverseny",
+      "coverage": 4
+    },
+    {
+      "product": "Trappista sajt",
+      "category": "Tejtermék",
+      "cheapest_company": "Auchan",
+      "cheapest_price": 2357.0,
+      "most_expensive_company": "Tesco",
+      "most_expensive_price": 2570.0,
+      "average_price": 2426.75,
+      "spread_pct": 9.04,
+      "competition_intensity": "közepes árverseny",
+      "coverage": 4
+    },
+    {
+      "product": "Száraztészta",
       "category": "Alapélelmiszer",
       "cheapest_company": "Auchan",
-      "cheapest_price": 177.0,
-      "most_expensive_company": "SPAR",
-      "most_expensive_price": 196.0,
-      "average_price": 181.6,
-      "spread_pct": 10.73,
+      "cheapest_price": 610.0,
+      "most_expensive_company": "Tesco",
+      "most_expensive_price": 650.0,
+      "average_price": 629.5,
+      "spread_pct": 6.56,
       "competition_intensity": "közepes árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Kristálycukor",
@@ -570,10 +511,10 @@
       "cheapest_price": 313.0,
       "most_expensive_company": "Tesco",
       "most_expensive_price": 326.0,
-      "average_price": 316.8,
+      "average_price": 317.25,
       "spread_pct": 4.15,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Pulykamellfilé",
@@ -606,8 +547,20 @@
       "cheapest_price": 399.0,
       "most_expensive_company": "Auchan",
       "most_expensive_price": 409.0,
-      "average_price": 401.5,
+      "average_price": 402.33,
       "spread_pct": 2.51,
+      "competition_intensity": "erős árverseny",
+      "coverage": 3
+    },
+    {
+      "product": "Finomliszt",
+      "category": "Alapélelmiszer",
+      "cheapest_company": "Auchan",
+      "cheapest_price": 177.0,
+      "most_expensive_company": "Tesco",
+      "most_expensive_price": 181.0,
+      "average_price": 178.0,
+      "spread_pct": 2.26,
       "competition_intensity": "erős árverseny",
       "coverage": 4
     },
@@ -618,10 +571,10 @@
       "cheapest_price": 709.0,
       "most_expensive_company": "Auchan",
       "most_expensive_price": 719.0,
-      "average_price": 711.0,
+      "average_price": 711.5,
       "spread_pct": 1.41,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "ESL tej 1,5%",
@@ -633,7 +586,7 @@
       "average_price": 279.0,
       "spread_pct": 0.0,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Ásványvíz",
@@ -645,44 +598,30 @@
       "average_price": 66.0,
       "spread_pct": 0.0,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 4
     }
   ],
   "product_spreads": [
-    {
-      "product": "Folyékony mosószer",
-      "category": "Háztartás",
-      "spread_pct": 1174.07,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Toalettpapír",
-      "category": "Háztartás",
-      "spread_pct": 204.73,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 3
-    },
     {
       "product": "Paradicsom",
       "category": "Zöldség",
       "spread_pct": 164.33,
       "competition_intensity": "nagy árszórás",
-      "coverage": 5
+      "coverage": 4
+    },
+    {
+      "product": "Folyékony mosószer",
+      "category": "Háztartás",
+      "spread_pct": 137.92,
+      "competition_intensity": "nagy árszórás",
+      "coverage": 4
     },
     {
       "product": "Banán",
       "category": "Gyümölcs",
       "spread_pct": 87.72,
       "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Tojás",
-      "category": "Frissáru",
-      "spread_pct": 80.16,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Vöröshagyma",
@@ -694,37 +633,16 @@
     {
       "product": "Étkezési burgonya",
       "category": "Zöldség",
-      "spread_pct": 48.65,
+      "spread_pct": 50.64,
       "competition_intensity": "nagy árszórás",
       "coverage": 4
-    },
-    {
-      "product": "ESL tej 2,8%",
-      "category": "Tejtermék",
-      "spread_pct": 43.02,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
     },
     {
       "product": "Vaj",
       "category": "Tejtermék",
       "spread_pct": 30.45,
       "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Zöldpaprika",
-      "category": "Zöldség",
-      "spread_pct": 30.07,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Trappista sajt",
-      "category": "Tejtermék",
-      "spread_pct": 23.28,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Csirkemellfilé",
@@ -741,18 +659,18 @@
       "coverage": 4
     },
     {
+      "product": "Zöldpaprika",
+      "category": "Zöldség",
+      "spread_pct": 20.03,
+      "competition_intensity": "nagy árszórás",
+      "coverage": 4
+    },
+    {
       "product": "Natúr joghurt",
       "category": "Tejtermék",
       "spread_pct": 18.22,
       "competition_intensity": "nagy árszórás",
-      "coverage": 5
-    },
-    {
-      "product": "Száraztészta",
-      "category": "Alapélelmiszer",
-      "spread_pct": 16.39,
-      "competition_intensity": "nagy árszórás",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Alma",
@@ -762,25 +680,46 @@
       "coverage": 4
     },
     {
+      "product": "Tojás",
+      "category": "Frissáru",
+      "spread_pct": 14.56,
+      "competition_intensity": "közepes árverseny",
+      "coverage": 4
+    },
+    {
       "product": "Citrom",
       "category": "Gyümölcs",
       "spread_pct": 12.52,
       "competition_intensity": "közepes árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
-      "product": "Finomliszt",
-      "category": "Alapélelmiszer",
-      "spread_pct": 10.73,
+      "product": "ESL tej 2,8%",
+      "category": "Tejtermék",
+      "spread_pct": 11.7,
       "competition_intensity": "közepes árverseny",
-      "coverage": 5
+      "coverage": 4
+    },
+    {
+      "product": "Trappista sajt",
+      "category": "Tejtermék",
+      "spread_pct": 9.04,
+      "competition_intensity": "közepes árverseny",
+      "coverage": 4
+    },
+    {
+      "product": "Száraztészta",
+      "category": "Alapélelmiszer",
+      "spread_pct": 6.56,
+      "competition_intensity": "közepes árverseny",
+      "coverage": 4
     },
     {
       "product": "Kristálycukor",
       "category": "Alapélelmiszer",
       "spread_pct": 4.15,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Pulykamellfilé",
@@ -801,6 +740,13 @@
       "category": "Alapélelmiszer",
       "spread_pct": 2.51,
       "competition_intensity": "erős árverseny",
+      "coverage": 3
+    },
+    {
+      "product": "Finomliszt",
+      "category": "Alapélelmiszer",
+      "spread_pct": 2.26,
+      "competition_intensity": "erős árverseny",
       "coverage": 4
     },
     {
@@ -808,21 +754,21 @@
       "category": "Alapélelmiszer",
       "spread_pct": 1.41,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "ESL tej 1,5%",
       "category": "Tejtermék",
       "spread_pct": 0.0,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 4
     },
     {
       "product": "Ásványvíz",
       "category": "Ital",
       "spread_pct": 0.0,
       "competition_intensity": "erős árverseny",
-      "coverage": 5
+      "coverage": 4
     }
   ]
 }
