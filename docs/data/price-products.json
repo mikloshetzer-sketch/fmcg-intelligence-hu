@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:46:02Z",
+  "updated_at": "2026-12-28T12:35:17Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "basket_size": 25,
@@ -472,14 +472,24 @@
       "category": "Húsáru",
       "expected_unit": "kg",
       "prices": {
+        "Penny": 1365.0,
         "ALDI": 1109.0,
         "Auchan": 1129.0,
         "Tesco": 1284.0,
         "Lidl": 1365.0,
-        "Penny": 1365.0,
         "SPAR": 1365.0
       },
       "selected_products": {
+        "Penny": {
+          "source_product_id": "penny-150",
+          "source_product_name": "Kedvenc Hentese sertéscomb csont nélkül kg",
+          "amount": 1365.0,
+          "unit_amount": 1365.0,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "ALDI": {
           "source_product_id": "aldi-322198",
           "source_product_name": "Húsmester sertéscomb darabolt kg vákuumcsomagolt",
@@ -520,16 +530,6 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
-        "Penny": {
-          "source_product_id": "penny-150",
-          "source_product_name": "Kedvenc Hentese sertéscomb csont nélkül kg",
-          "amount": 1365.0,
-          "unit_amount": 1365.0,
-          "unit": "kg",
-          "unit_title": "csomag",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
         "SPAR": {
           "source_product_id": "spar-343064004",
           "source_product_name": "REGNUM sertéscomb csont nélkül lédig",
@@ -549,14 +549,24 @@
       "category": "Húsáru",
       "expected_unit": "kg",
       "prices": {
+        "Penny": 1735.45,
         "ALDI": 1398.0,
         "SPAR": 1954.44,
         "Tesco": 1748.75,
         "Auchan": 1699.0,
-        "Lidl": 1549.0,
-        "Penny": 1735.45
+        "Lidl": 1718.0
       },
       "selected_products": {
+        "Penny": {
+          "source_product_id": "penny-104895",
+          "source_product_name": "Kedvenc Hentese xxl sertés  darálthús 30%",
+          "amount": 1909.0,
+          "unit_amount": 1735.45,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1.1",
+          "price_type": "NORMAL"
+        },
         "ALDI": {
           "source_product_id": "aldi-320850",
           "source_product_name": "Darált sertéshús 30% 500g",
@@ -598,23 +608,13 @@
           "price_type": "NORMAL"
         },
         "Lidl": {
-          "source_product_id": "lidl-0005545",
-          "source_product_name": "Húsfarm XXL Sertés darálthús 30%,  1000g",
-          "amount": 1549.0,
-          "unit_amount": 1549.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Penny": {
-          "source_product_id": "penny-104895",
-          "source_product_name": "Kedvenc Hentese xxl sertés  darálthús 30%",
-          "amount": 1909.0,
-          "unit_amount": 1735.45,
+          "source_product_id": "lidl-0001592",
+          "source_product_name": "Húsfarm Sertés darálthús 20%,  500g ",
+          "amount": 859.0,
+          "unit_amount": 1718.0,
           "unit": "kg",
           "unit_title": "csomag",
-          "packaging": "1.1",
+          "packaging": "0.5",
           "price_type": "NORMAL"
         }
       },
@@ -846,34 +846,14 @@
       "category": "Gyümölcs",
       "expected_unit": "kg",
       "prices": {
-        "Lidl": 399.0,
-        "Penny": 699.0,
         "SPAR": 683.56,
         "Tesco": 699.0,
         "ALDI": 699.0,
+        "Lidl": 699.0,
+        "Penny": 699.0,
         "Auchan": 749.0
       },
       "selected_products": {
-        "Lidl": {
-          "source_product_id": "lidl-0080000",
-          "source_product_name": "Banán kg",
-          "amount": 399.0,
-          "unit_amount": 399.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Penny": {
-          "source_product_id": "penny-302",
-          "source_product_name": "Banán lédig kg",
-          "amount": 699.0,
-          "unit_amount": 699.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
         "SPAR": {
           "source_product_id": "5999139405501",
           "source_product_name": "S-budget bandázsolt banán 5 db",
@@ -904,6 +884,26 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
+        "Lidl": {
+          "source_product_id": "lidl-0080000",
+          "source_product_name": "Banán kg",
+          "amount": 699.0,
+          "unit_amount": 699.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
+        "Penny": {
+          "source_product_id": "penny-302",
+          "source_product_name": "Banán lédig kg",
+          "amount": 699.0,
+          "unit_amount": 699.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
         "Auchan": {
           "source_product_id": "2188370000009",
           "source_product_name": "Banán Ft/kg",
@@ -923,7 +923,7 @@
       "category": "Gyümölcs",
       "expected_unit": "kg",
       "prices": {
-        "Tesco": 799.0,
+        "Tesco": 839.0,
         "SPAR": 799.0,
         "Auchan": 799.0,
         "Lidl": 799.0,
@@ -934,8 +934,8 @@
         "Tesco": {
           "source_product_id": "2850160000000",
           "source_product_name": "Citrom lédig    ",
-          "amount": 799.0,
-          "unit_amount": 799.0,
+          "amount": 839.0,
+          "unit_amount": 839.0,
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
@@ -1079,10 +1079,10 @@
       "prices": {
         "ALDI": 998.67,
         "Tesco": 1123.0,
-        "SPAR": 1144.0,
         "Auchan": 1149.0,
         "Lidl": 1198.67,
-        "Penny": 1249.0
+        "Penny": 1249.0,
+        "SPAR": 1299.0
       },
       "selected_products": {
         "ALDI": {
@@ -1103,16 +1103,6 @@
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "SPAR": {
-          "source_product_id": "5999515651393",
-          "source_product_name": "S-Budget lecsópaprika",
-          "amount": 858.0,
-          "unit_amount": 1144.0,
-          "unit": "kg",
-          "unit_title": "csomag",
-          "packaging": "0.75",
           "price_type": "NORMAL"
         },
         "Auchan": {
@@ -1144,6 +1134,16 @@
           "unit_title": "kg",
           "packaging": "1",
           "price_type": "NORMAL"
+        },
+        "SPAR": {
+          "source_product_id": "29141005",
+          "source_product_name": "Étkezési paprika lédig",
+          "amount": 1299.0,
+          "unit_amount": 1299.0,
+          "unit": "kg",
+          "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
         }
       },
       "coverage": 6
@@ -1154,27 +1154,27 @@
       "category": "Zöldség",
       "expected_unit": "kg",
       "prices": {
-        "Lidl": 129.0,
         "Tesco": 189.5,
+        "Lidl": 189.5,
         "Auchan": 195.0,
         "ALDI": 195.0,
         "Penny": 195.0,
         "SPAR": 216.0
       },
       "selected_products": {
-        "Lidl": {
-          "source_product_id": "lidl-0083325",
-          "source_product_name": "Vöröshagyma lédig",
-          "amount": 129.0,
-          "unit_amount": 129.0,
-          "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
         "Tesco": {
           "source_product_id": "5995034201545",
           "source_product_name": "GH VÖRÖSHAGYMA 2 KG ",
+          "amount": 379.0,
+          "unit_amount": 189.5,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "2",
+          "price_type": "NORMAL"
+        },
+        "Lidl": {
+          "source_product_id": "lidl-0083333",
+          "source_product_name": "Vöröshagyma 2kg",
           "amount": 379.0,
           "unit_amount": 189.5,
           "unit": "kg",
@@ -1759,21 +1759,21 @@
       "category": "Háztartás",
       "expected_unit": "db",
       "prices": {
-        "SPAR": 105.83,
+        "SPAR": 102.5,
         "Auchan": 41.0,
-        "Tesco": 118.625,
+        "Tesco": 118.063,
         "ALDI": 121.5,
         "Penny": 124.75
       },
       "selected_products": {
         "SPAR": {
-          "source_product_id": "6414301080601",
-          "source_product_name": "Tento Family Delicate illatmentes toalettpapír 3 rétegű 24 tekercs",
-          "amount": 2540.0,
-          "unit_amount": 105.83,
+          "source_product_id": "8004260013154",
+          "source_product_name": "Regina Delicate Refreshing Aloe toalettpapír 3 rétegű 16 tekercs",
+          "amount": 1640.0,
+          "unit_amount": 102.5,
           "unit": "db",
           "unit_title": "csomag",
-          "packaging": "24",
+          "packaging": "16",
           "price_type": "NORMAL"
         },
         "Auchan": {
@@ -1787,13 +1787,13 @@
           "price_type": "NORMAL"
         },
         "Tesco": {
-          "source_product_id": "5059944689296",
-          "source_product_name": "SPRINGFORCE TOALETTPAP. ALOE 2 RÉT. 8 TEKERCS",
-          "amount": 949.0,
-          "unit_amount": 118.625,
+          "source_product_id": "5059944689289",
+          "source_product_name": "SPRINGFORCE TOALETTPAPÍR 2 RÉT. 16 TEKERCS",
+          "amount": 1889.0,
+          "unit_amount": 118.063,
           "unit": "db",
           "unit_title": "csomag",
-          "packaging": "8",
+          "packaging": "16",
           "price_type": "NORMAL"
         },
         "ALDI": {
