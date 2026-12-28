@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:32:00.429516+00:00",
+  "updated_at": "2026-12-28T11:28:01.825917+00:00",
   "status": "ok",
   "version": "store-network-hu-v2.0-non-lidl-osm",
   "source": "openstreetmap_overpass_non_lidl_plus_fallback_plus_optional_overrides",
@@ -17,16 +17,16 @@
   "companies": [
     {
       "company": "ALDI",
-      "source": "openstreetmap_overpass",
-      "status": "ok",
+      "source": "fallback_previous_store_network",
+      "status": "fallback_previous",
       "stores": 189,
       "brand_values": [
         "ALDI",
         "Aldi"
       ],
       "notes": [
-        "exact_brand_error=Expecting value: line 1 column 1 (char 0)",
-        "regex_brand=189 via https://overpass-api.de/api/interpreter"
+        "exact_brand_error=504 Server Error: Gateway Timeout for url: https://overpass.kumi.systems/api/interpreter",
+        "regex_brand_error=504 Server Error: Gateway Timeout for url: https://overpass.kumi.systems/api/interpreter"
       ]
     },
     {
@@ -41,36 +41,36 @@
         "Interspar"
       ],
       "notes": [
-        "exact_brand=522 via https://overpass-api.de/api/interpreter",
-        "regex_brand=522 via https://overpass-api.de/api/interpreter"
+        "exact_brand=522 via https://overpass.kumi.systems/api/interpreter",
+        "regex_brand_error=504 Server Error: Gateway Timeout for url: https://overpass.kumi.systems/api/interpreter"
       ]
     },
     {
       "company": "Tesco",
-      "source": "fallback_previous_store_network",
-      "status": "fallback_previous",
+      "source": "openstreetmap_overpass",
+      "status": "ok",
       "stores": 196,
       "brand_values": [
         "Tesco",
         "TESCO"
       ],
       "notes": [
-        "exact_brand_error=Expecting value: line 1 column 1 (char 0)",
-        "regex_brand_error=Expecting value: line 1 column 1 (char 0)"
+        "exact_brand_error=504 Server Error: Gateway Timeout for url: https://overpass.kumi.systems/api/interpreter",
+        "regex_brand=196 via https://overpass.kumi.systems/api/interpreter"
       ]
     },
     {
       "company": "Auchan",
-      "source": "openstreetmap_overpass",
-      "status": "ok",
+      "source": "fallback_previous_store_network",
+      "status": "fallback_previous",
       "stores": 25,
       "brand_values": [
         "Auchan",
         "AUCHAN"
       ],
       "notes": [
-        "exact_brand_error=Expecting value: line 1 column 1 (char 0)",
-        "regex_brand=25 via https://overpass-api.de/api/interpreter"
+        "exact_brand_error=504 Server Error: Gateway Timeout for url: https://overpass.kumi.systems/api/interpreter",
+        "regex_brand_error=504 Server Error: Gateway Timeout for url: https://overpass.kumi.systems/api/interpreter"
       ]
     },
     {
@@ -85,8 +85,8 @@
         "PENNY Market"
       ],
       "notes": [
-        "exact_brand=245 via https://overpass-api.de/api/interpreter",
-        "regex_brand_error=Expecting value: line 1 column 1 (char 0)"
+        "exact_brand_error=504 Server Error: Gateway Timeout for url: https://overpass.kumi.systems/api/interpreter",
+        "regex_brand=245 via https://overpass.kumi.systems/api/interpreter"
       ]
     }
   ],
