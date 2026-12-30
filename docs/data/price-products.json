@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:46:40Z",
+  "updated_at": "2026-12-30T11:23:01Z",
   "source": "GVH Árfigyelő API",
   "status": "ok",
   "basket_size": 25,
@@ -87,29 +87,29 @@
       "category": "Tejtermék",
       "expected_unit": "l",
       "prices": {
-        "Auchan": 265.0,
         "Tesco": 296.0,
+        "Auchan": 289.0,
         "SPAR": 295.0,
         "ALDI": 295.0,
         "Lidl": 295.0,
         "Penny": 295.0
       },
       "selected_products": {
-        "Auchan": {
-          "source_product_id": "5998200560347",
-          "source_product_name": "Riska ESL tej 2,8% 1 l",
-          "amount": 265.0,
-          "unit_amount": 265.0,
-          "unit": "l",
-          "unit_title": "db",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
         "Tesco": {
           "source_product_id": "5999561314051",
           "source_product_name": "Kunsági ESL tej 2.8% 1 L QQ",
           "amount": 296.0,
           "unit_amount": 296.0,
+          "unit": "l",
+          "unit_title": "db",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
+        "Auchan": {
+          "source_product_id": "5999086458261",
+          "source_product_name": "Auchan Kedvenc pasztőrözött tej 2,8% 1 l",
+          "amount": 289.0,
+          "unit_amount": 289.0,
           "unit": "l",
           "unit_title": "db",
           "packaging": "1",
@@ -397,7 +397,7 @@
       "prices": {
         "Penny": 49.83,
         "Lidl": 49.9,
-        "Auchan": 54.0,
+        "Auchan": 50.0,
         "ALDI": 51.63,
         "SPAR": 52.9,
         "Tesco": 57.1667
@@ -426,8 +426,8 @@
         "Auchan": {
           "source_product_id": "5997877301505",
           "source_product_name": "Farm Tojás farm tojás S 10 db",
-          "amount": 539.0,
-          "unit_amount": 54.0,
+          "amount": 499.0,
+          "unit_amount": 50.0,
           "unit": "db",
           "unit_title": "doboz",
           "packaging": "10",
@@ -551,8 +551,8 @@
       "prices": {
         "Penny": 1735.45,
         "ALDI": 1398.0,
+        "Lidl": 1466.0,
         "SPAR": 1954.44,
-        "Lidl": 1498.0,
         "Tesco": 1748.75,
         "Auchan": 1699.0
       },
@@ -577,6 +577,16 @@
           "packaging": "0.5",
           "price_type": "NORMAL"
         },
+        "Lidl": {
+          "source_product_id": "lidl-0201483",
+          "source_product_name": "Metzgerfrisch Friss sertés darálthús 30%  zsírtartalommal, 1500g",
+          "amount": 2199.0,
+          "unit_amount": 1466.0,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1.5",
+          "price_type": "NORMAL"
+        },
         "SPAR": {
           "source_product_id": "5999033810241",
           "source_product_name": "S-Budget sertés darálthús 900 g",
@@ -585,16 +595,6 @@
           "unit": "kg",
           "unit_title": "csomag",
           "packaging": "0.9",
-          "price_type": "NORMAL"
-        },
-        "Lidl": {
-          "source_product_id": "lidl-0001694",
-          "source_product_name": "Húsfarm Sertés darálthús 30%,  500g",
-          "amount": 749.0,
-          "unit_amount": 1498.0,
-          "unit": "kg",
-          "unit_title": "csomag",
-          "packaging": "0.5",
           "price_type": "NORMAL"
         },
         "Tesco": {
@@ -783,7 +783,7 @@
         "ALDI": 319.0,
         "Lidl": 319.0,
         "Tesco": 369.0,
-        "Auchan": 405.0,
+        "Auchan": 398.0,
         "Penny": 449.0
       },
       "selected_products": {
@@ -818,13 +818,13 @@
           "price_type": "NORMAL"
         },
         "Auchan": {
-          "source_product_id": "2158990000000",
-          "source_product_name": "Kalodás piros alma Ft/kg",
-          "amount": 405.0,
-          "unit_amount": 405.0,
+          "source_product_id": "5901085028208",
+          "source_product_name": "Piros alma csomagolt 2 kg",
+          "amount": 796.0,
+          "unit_amount": 398.0,
           "unit": "kg",
-          "unit_title": "kg",
-          "packaging": "1",
+          "unit_title": "csomag",
+          "packaging": "2",
           "price_type": "NORMAL"
         },
         "Penny": {
@@ -926,8 +926,8 @@
         "Tesco": 849.0,
         "SPAR": 799.0,
         "Auchan": 799.0,
-        "ALDI": 899.0,
         "Lidl": 899.0,
+        "ALDI": 899.0,
         "Penny": 1199.0
       },
       "selected_products": {
@@ -961,8 +961,8 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
-        "ALDI": {
-          "source_product_id": "aldi-572871",
+        "Lidl": {
+          "source_product_id": "lidl-0080160",
           "source_product_name": "Citrom lédig",
           "amount": 899.0,
           "unit_amount": 899.0,
@@ -971,8 +971,8 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
-        "Lidl": {
-          "source_product_id": "lidl-0080160",
+        "ALDI": {
+          "source_product_id": "aldi-572871",
           "source_product_name": "Citrom lédig",
           "amount": 899.0,
           "unit_amount": 899.0,
@@ -1001,8 +1001,8 @@
       "expected_unit": "kg",
       "prices": {
         "Lidl": 499.0,
-        "Auchan": 684.0,
         "SPAR": 745.0,
+        "Auchan": 796.0,
         "ALDI": 899.0,
         "Penny": 999.0,
         "Tesco": 1319.0
@@ -1018,16 +1018,6 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
-        "Auchan": {
-          "source_product_id": "5998985599686",
-          "source_product_name": "Paradicsom 1 kg",
-          "amount": 684.0,
-          "unit_amount": 684.0,
-          "unit": "kg",
-          "unit_title": "csomag",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
         "SPAR": {
           "source_product_id": "spar-357243006",
           "source_product_name": "Paradicsom kg",
@@ -1035,6 +1025,16 @@
           "unit_amount": 745.0,
           "unit": "kg",
           "unit_title": "kg",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
+        "Auchan": {
+          "source_product_id": "5998985599686",
+          "source_product_name": "Paradicsom 1 kg",
+          "amount": 796.0,
+          "unit_amount": 796.0,
+          "unit": "kg",
+          "unit_title": "csomag",
           "packaging": "1",
           "price_type": "NORMAL"
         },
@@ -1079,7 +1079,7 @@
       "prices": {
         "ALDI": 998.67,
         "Tesco": 1123.0,
-        "Auchan": 1131.0,
+        "Auchan": 1149.0,
         "Lidl": 1198.67,
         "Penny": 1249.0,
         "SPAR": 1299.0
@@ -1106,12 +1106,12 @@
           "price_type": "NORMAL"
         },
         "Auchan": {
-          "source_product_id": "5999886964221",
-          "source_product_name": "Étkezési paprika 1 kg",
-          "amount": 1131.0,
-          "unit_amount": 1131.0,
+          "source_product_id": "2182050000006",
+          "source_product_name": "Étkezési paprika Ft/kg",
+          "amount": 1149.0,
+          "unit_amount": 1149.0,
           "unit": "kg",
-          "unit_title": "csomag",
+          "unit_title": "kg",
           "packaging": "1",
           "price_type": "NORMAL"
         },
@@ -1156,10 +1156,10 @@
       "prices": {
         "Tesco": 189.5,
         "Lidl": 189.5,
+        "Auchan": 190.0,
         "ALDI": 195.0,
         "Penny": 195.0,
-        "SPAR": 216.0,
-        "Auchan": 237.0
+        "SPAR": 216.0
       },
       "selected_products": {
         "Tesco": {
@@ -1177,6 +1177,16 @@
           "source_product_name": "Vöröshagyma 2kg",
           "amount": 379.0,
           "unit_amount": 189.5,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "2",
+          "price_type": "NORMAL"
+        },
+        "Auchan": {
+          "source_product_id": "5999860959144",
+          "source_product_name": "Vöröshagyma hálóban 2 kg",
+          "amount": 379.0,
+          "unit_amount": 190.0,
           "unit": "kg",
           "unit_title": "csomag",
           "packaging": "2",
@@ -1210,16 +1220,6 @@
           "unit": "kg",
           "unit_title": "kg",
           "packaging": "1",
-          "price_type": "NORMAL"
-        },
-        "Auchan": {
-          "source_product_id": "5999860959144",
-          "source_product_name": "Vöröshagyma hálóban 2 kg",
-          "amount": 473.0,
-          "unit_amount": 237.0,
-          "unit": "kg",
-          "unit_title": "csomag",
-          "packaging": "2",
           "price_type": "NORMAL"
         }
       },
@@ -1579,7 +1579,7 @@
         },
         "Penny": {
           "source_product_id": "5998571525020",
-          "source_product_name": "Diamant kristálycukor",
+          "source_product_name": "Diamant Kristálycukor 1kg",
           "amount": 315.0,
           "unit_amount": 315.0,
           "unit": "kg",
@@ -1694,15 +1694,25 @@
       "expected_unit": "kg",
       "prices": {
         "Tesco": 399.0,
+        "Auchan": 399.0,
         "SPAR": 399.0,
         "Lidl": 399.0,
-        "Auchan": 409.0,
         "Penny": 549.0
       },
       "selected_products": {
         "Tesco": {
           "source_product_id": "5051007090148",
           "source_product_name": "HEARTY FOOD RIZS 1KG ",
+          "amount": 399.0,
+          "unit_amount": 399.0,
+          "unit": "kg",
+          "unit_title": "csomag",
+          "packaging": "1",
+          "price_type": "NORMAL"
+        },
+        "Auchan": {
+          "source_product_id": "5999086469731",
+          "source_product_name": "Auchan Tipp \"B\" minőségű rizs 1 kg",
           "amount": 399.0,
           "unit_amount": 399.0,
           "unit": "kg",
@@ -1730,16 +1740,6 @@
           "packaging": "1",
           "price_type": "NORMAL"
         },
-        "Auchan": {
-          "source_product_id": "5999086469731",
-          "source_product_name": "Auchan Tipp \"B\" minőségű rizs 1 kg",
-          "amount": 409.0,
-          "unit_amount": 409.0,
-          "unit": "kg",
-          "unit_title": "csomag",
-          "packaging": "1",
-          "price_type": "NORMAL"
-        },
         "Penny": {
           "source_product_id": "penny-27554",
           "source_product_name": "B rizs",
@@ -1761,7 +1761,7 @@
       "prices": {
         "SPAR": 102.5,
         "Auchan": 41.0,
-        "Tesco": 118.063,
+        "Tesco": 118.625,
         "ALDI": 121.5,
         "Penny": 124.75
       },
@@ -1787,13 +1787,13 @@
           "price_type": "NORMAL"
         },
         "Tesco": {
-          "source_product_id": "5059944689289",
-          "source_product_name": "SPRINGFORCE TOALETTPAPÍR 2 RÉT. 16 TEKERCS",
-          "amount": 1889.0,
-          "unit_amount": 118.063,
+          "source_product_id": "5051007154383",
+          "source_product_name": "SF TOALETTPAPÍR 2RÉT 8TK FEHÉR .",
+          "amount": 949.0,
+          "unit_amount": 118.625,
           "unit": "db",
           "unit_title": "csomag",
-          "packaging": "16",
+          "packaging": "8",
           "price_type": "NORMAL"
         },
         "ALDI": {
@@ -1826,7 +1826,7 @@
       "expected_unit": "l",
       "prices": {
         "Tesco": 174.955,
-        "Auchan": 341.0,
+        "Auchan": 526.0,
         "ALDI": 333.1,
         "Penny": 674.75,
         "Lidl": 416.25,
@@ -1846,8 +1846,8 @@
         "Auchan": {
           "source_product_id": "5998147323968",
           "source_product_name": "Floren XXXL Color folyékony mosószer 70 mosás 4,75 l",
-          "amount": 1619.0,
-          "unit_amount": 341.0,
+          "amount": 2499.0,
+          "unit_amount": 526.0,
           "unit": "l",
           "unit_title": "db",
           "packaging": "4.75",
