@@ -1,45 +1,45 @@
 {
-  "updated_at": "2027-01-01T07:26:23.214327+00:00",
+  "updated_at": "2027-01-01T20:14:07.660655+00:00",
   "version": "social-signal-layer-v1.4-quality-topic-sentiment",
   "scope": "Hungarian FMCG retail chains",
   "method_note": "Ez social signal réteg, nem teljes social analytics. A mutató friss, nyílt forrású említésekből készül, company-profiles.json alapú magyar piaci relevancia-szűréssel. A V1.4 verzió csak dashboard és background relevanciájú elemeket számol az indexbe.",
   "intelligence_summary": {
-    "updated_at": "2027-01-01T07:26:23.214327+00:00",
-    "leader_social": "Lidl",
-    "leader_social_index": 33,
+    "updated_at": "2027-01-01T20:14:07.660655+00:00",
+    "leader_social": "CBA",
+    "leader_social_index": 29,
     "dominant_social_topic": "árak és akciók",
     "overall_social_sentiment": "neutral"
   },
   "items": [
     {
       "company": "Lidl",
-      "social_mentions": 5,
-      "raw_social_mentions": 5,
-      "dashboard_mentions": 3,
+      "social_mentions": 4,
+      "raw_social_mentions": 4,
+      "dashboard_mentions": 2,
       "background_mentions": 2,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 4.0,
-      "hu_relevant_mentions": 3,
-      "social_index": 33,
+      "weighted_social_mentions": 3.0,
+      "hu_relevant_mentions": 2,
+      "social_index": 20,
       "social_sources": {
         "reddit": 0,
-        "youtube": 3,
+        "youtube": 2,
         "mastodon": 2
       },
       "raw_social_sources": {
         "reddit": 0,
-        "youtube": 3,
+        "youtube": 2,
         "mastodon": 2
       },
       "dominant_social_topic": "árak és akciók",
       "top_social_topics": [
         {
           "topic": "árak és akciók",
-          "score": 4.0
+          "score": 3.0
         },
         {
           "topic": "bolti élmény",
-          "score": 2.5
+          "score": 1.5
         },
         {
           "topic": "digitalizáció és önkiszolgálás",
@@ -49,10 +49,10 @@
       "topic_sentiment": {
         "bolti élmény": {
           "positive": 1.0,
-          "neutral": 1.5,
+          "neutral": 0.5,
           "negative": 0.0,
           "mixed": 0.0,
-          "dominant": "neutral"
+          "dominant": "positive"
         },
         "digitalizáció és önkiszolgálás": {
           "positive": 1.0,
@@ -63,7 +63,7 @@
         },
         "árak és akciók": {
           "positive": 1.0,
-          "neutral": 1.0,
+          "neutral": 0.0,
           "negative": 0.0,
           "mixed": 0.0,
           "dominant": "positive"
@@ -96,19 +96,6 @@
           "hu_relevance": 1.0,
           "relevance_bucket": "dashboard",
           "item_sentiment": "positive"
-        },
-        {
-          "id": "374481422cb4cfb8",
-          "source": "youtube",
-          "company": "Lidl",
-          "title": "Ugyanaz a karácsonyi bevásárlás a Lidlben, az Aldiban, a Tescóban és a Sparban: ennyi a különbség - YouTube",
-          "summary": "Ugyanaz a karácsonyi bevásárlás a Lidlben, az Aldiban, a Tescóban és a Sparban: ennyi a különbség YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQmFnSDZKaURkWEZJcFpCSWMyZnJlWlQwQk9tVndxWlBVZ2JrWUdUb1E3Q05fOC1BY2ZHZ0loZTRnbld0WFp6b2ZsbHdHWGNCWU5SdUl3?oc=5",
-          "published": "Thu, 17 Dec 2026 07:00:23 GMT",
-          "query": "site:youtube.com \"Lidl Magyarország\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
-          "hu_relevance": 1.0,
-          "relevance_bucket": "dashboard",
-          "item_sentiment": "neutral"
         }
       ],
       "background_items": [
@@ -140,7 +127,7 @@
         }
       ],
       "quality_summary": {
-        "dashboard_items": 3,
+        "dashboard_items": 2,
         "background_items": 2,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
@@ -399,22 +386,22 @@
     },
     {
       "company": "CBA",
-      "social_mentions": 5,
-      "raw_social_mentions": 5,
-      "dashboard_mentions": 5,
+      "social_mentions": 4,
+      "raw_social_mentions": 4,
+      "dashboard_mentions": 4,
       "background_mentions": 0,
       "discarded_mentions": 0,
-      "weighted_social_mentions": 5.0,
-      "hu_relevant_mentions": 5,
+      "weighted_social_mentions": 4.0,
+      "hu_relevant_mentions": 4,
       "social_index": 29,
       "social_sources": {
         "reddit": 0,
-        "youtube": 5,
+        "youtube": 4,
         "mastodon": 0
       },
       "raw_social_sources": {
         "reddit": 0,
-        "youtube": 5,
+        "youtube": 4,
         "mastodon": 0
       },
       "dominant_social_topic": "árak és akciók",
@@ -444,19 +431,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CX09RcEJBclJkTjlIUFFYWkg0QVBrb05xNTduTU05aVdCbWJSQmpnZ3dFSkdRYmpKWlhudENXSTJjZUhuYlFhYUhzOFFKNVRnY09aSg?oc=5",
           "published": "Mon, 14 Dec 2026 18:38:58 GMT",
           "query": "site:youtube.com \"CBA Príma\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
-          "hu_relevance": 1.0,
-          "relevance_bucket": "dashboard",
-          "item_sentiment": "neutral"
-        },
-        {
-          "id": "7a3d91db65bb63e1",
-          "source": "youtube",
-          "company": "CBA",
-          "title": "CBA Magyarország - YouTube",
-          "summary": "CBA Magyarország YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZckQweTZtbUpkN3JINXV3ZmFpcWx1R2ROUDhJeWw3em13d3hVOXpXR2pCQ3RuLW0yb2hQMzFEZTN2SlY5YTBJb0taeU1ELWVLbEtDUXhCSkwtRl9SQV9TcA?oc=5",
-          "published": "Thu, 10 Dec 2026 00:03:35 GMT",
-          "query": "site:youtube.com \"CBA Magyarország\" (review OR panasz OR akció OR vásárlás OR bolt OR üzlet)",
           "hu_relevance": 1.0,
           "relevance_bucket": "dashboard",
           "item_sentiment": "neutral"
@@ -503,7 +477,7 @@
       ],
       "background_items": [],
       "quality_summary": {
-        "dashboard_items": 5,
+        "dashboard_items": 4,
         "background_items": 0,
         "discarded_items": 0,
         "dashboard_relevance_threshold": 0.8,
